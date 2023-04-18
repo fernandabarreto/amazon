@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 6.1a1 (Python 3.11.3 on win32)" generated="20230418 16:08:57.299" rpa="false" schemaversion="4">
+<suite id="s1" name="Extrajudicial" source="C:\POUPEX\RobotFramework\Extrajudicial\extrajudicial-robot\testcase\extrajudicial.robot">
+<test id="s1-t1" name="CT01 - Login do Sistema de Execução Extrajudicial" line="6">
+<kw name="Dado que eu acesse a URL do Sistema de Execução Extrajudicial" library="extrajudicialService">
+<kw name="Abrir URL" library="extrajudicialDAO">
+<kw name="Open Browser" library="SeleniumLibrary">
+<arg>https://extrajudicialhomologa.hml.cloud.poupex/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<msg timestamp="20230418 16:08:57.565" level="INFO">Opening browser 'chrome' to base url 'https://extrajudicialhomologa.hml.cloud.poupex/'.</msg>
+<status status="PASS" starttime="20230418 16:08:57.564" endtime="20230418 16:09:09.155"/>
+</kw>
+<kw name="Maximize Browser Window" library="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" starttime="20230418 16:09:09.156" endtime="20230418 16:09:09.299"/>
+</kw>
+<status status="PASS" starttime="20230418 16:08:57.564" endtime="20230418 16:09:09.299"/>
+</kw>
+<status status="PASS" starttime="20230418 16:08:57.564" endtime="20230418 16:09:09.299"/>
+</kw>
+<kw name="Quando eu inserir o CPF" library="extrajudicialService">
+<kw name="Inserir o cpf" library="extrajudicialDAO">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>id:cpf</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20230418 16:09:09.311" endtime="20230418 16:09:10.334"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>id:cpf</arg>
+<arg>71225919134</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20230418 16:09:10.335" level="INFO">Typing text '71225919134' into text field 'id:cpf'.</msg>
+<status status="PASS" starttime="20230418 16:09:10.334" endtime="20230418 16:09:10.425"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>css:button[value="Entrar"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20230418 16:09:10.426" level="INFO">Clicking element 'css:button[value="Entrar"]'.</msg>
+<status status="PASS" starttime="20230418 16:09:10.425" endtime="20230418 16:09:11.756"/>
+</kw>
+<status status="PASS" starttime="20230418 16:09:09.310" endtime="20230418 16:09:11.756"/>
+</kw>
+<status status="PASS" starttime="20230418 16:09:09.310" endtime="20230418 16:09:11.756"/>
+</kw>
+<kw name="Então acesso o Sistema de Execução Extrajudicial" library="extrajudicialService">
+<kw name="Validar o acesso" library="extrajudicialDAO">
+<kw name="Sleep" library="BuiltIn">
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20230418 16:09:16.760" level="INFO">Slept 5 seconds</msg>
+<status status="PASS" starttime="20230418 16:09:11.758" endtime="20230418 16:09:16.760"/>
+</kw>
+<kw name="Location Should Be" library="SeleniumLibrary">
+<arg>https://extrajudicialhomologa.hml.cloud.poupex/execucao-extra-judicial</arg>
+<doc>Verifies that the current URL is exactly ``url``.</doc>
+<msg timestamp="20230418 16:09:16.770" level="INFO">Current location is 'https://extrajudicialhomologa.hml.cloud.poupex/execucao-extra-judicial'.</msg>
+<status status="PASS" starttime="20230418 16:09:16.760" endtime="20230418 16:09:16.770"/>
+</kw>
+<status status="PASS" starttime="20230418 16:09:11.758" endtime="20230418 16:09:16.770"/>
+</kw>
+<status status="PASS" starttime="20230418 16:09:11.756" endtime="20230418 16:09:16.770"/>
+</kw>
+<tag>login</tag>
+<status status="PASS" starttime="20230418 16:08:57.563" endtime="20230418 16:09:16.771"/>
+</test>
+<status status="PASS" starttime="20230418 16:08:57.303" endtime="20230418 16:09:16.773"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">login</stat>
+</tag>
+<suite>
+<stat pass="1" fail="0" skip="0" id="s1" name="Extrajudicial">Extrajudicial</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
