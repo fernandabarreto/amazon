@@ -1,19 +1,45 @@
 *** Settings ***
 Resource    ../../resources/commons/global.robot
 
-*** Keywords ***
-Abrir URL
-    Open Browser    https://extrajudicialhomologa.hml.cloud.poupex/    chrome 
-    Maximize Browser Window  
 
-Inserir o cpf
-    Wait Until Element Is Visible    id:cpf 
-    Input Text       id:cpf          71225919134
-    Click Element    css:button[value="Entrar"]
+*** Keywords ***
+ Validar URL
+     Sleep    3
+     Location Should Be                ${URL_F5}
+ Inserir o cpf do perfil analista
+    #Wait Until Element Is Visible    ${INPUT_CPF_DO_USUÁRIO}
+    Input Text                       ${INPUT_CPF_DO_USUÁRIO}         ${CPF_DO_ANALISTA}
+    Click Element                   ${BUTTON_LOGIN_ENTRAR}  
 
 Validar o acesso
     Sleep    5
     Location Should Be    https://extrajudicialhomologa.hml.cloud.poupex/execucao-extra-judicial
+
+Inserir o cpf do perfil gerente
+    Wait Until Element Is Visible    ${INPUT_CPF_DO_USUÁRIO}
+    Input Text                       ${INPUT_CPF_DO_USUÁRIO}         ${CPF_DO_GERENTE}
+    Click Element                    ${BUTTON_LOGIN_ENTRAR}  
+
+Inserir o cpf do perfil da terceirizada
+    Wait Until Element Is Visible    ${INPUT_CPF_DO_USUÁRIO}
+    Input Text                       ${INPUT_CPF_DO_USUÁRIO}         ${CPF_DA_TERCERIZADA} 
+    Click Element                    ${BUTTON_LOGIN_ENTRAR} 
+
+Acionar o botão de seleção
+    Click Element                    ${BUTTON_SELECAO_MEUS_DADOS} 
+
+Acionar o item "Meus Dados"
+    Click Element                    ${MENU_MEUS_DADOS} 
+
+Visualizar o nome do perfil "Execução Análise"
+    Click Element                    ${PERFIL_DO_USUÁRIO_EXECUCAO_ANALISE}  
+
+Visualizar o nome do perfil "Gerente de Divisão Extrajudicial"
+    Click Element                    ${PERFIL_DO_USUÁRIO_GERENTE_DE_DIVISAO_EXTRAJUDICIAL}
+
+Visualizar o nome do perfil "Execução Alienação Fiduciária"
+    Click Element                    ${PERFIL_DO_USUÁRIO_EXECUCAO_ALIENACAO_FIDUCIARIA}    
+
     
      
 
