@@ -22,7 +22,7 @@ ${CPF_DO_ANALISTA}       71225919134
 ${CPF_DO_GERENTE}        01075947146
 ${CPF_DA_TERCERIZADA}    03485932108
 ${MENU_MEUS_DADOS}    (//span[contains(.,'Meus dados')])[1]
-${PERFIL_DO_USUÁRIO_EXECUCAO_ANALISE}     //div[@class'font-inter'][contains(.,'Execução Análise')]
+${PERFIL_DO_USUÁRIO_EXECUCAO_ANALISE}     //*[normalize-space()='Execução Análise']
 ${PERFIL_DO_USUÁRIO_GERENTE_DE_DIVISAO_EXTRAJUDICIAL}     //div[@class'font-inter'][contains(.,'Gerente de Divisão Extrajudicial')]
 ${PERFIL_DO_USUÁRIO_EXECUCAO_ALIENACAO_FIDUCIARIA}        //div[@class'font-inter'][contains(.,'Execução Alienação Fiduciária')]
 ${URL_F5}        https://hmlsso.poupex.com.br/my.policy
