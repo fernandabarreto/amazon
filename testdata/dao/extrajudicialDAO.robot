@@ -38,7 +38,18 @@ Visualizar o nome do perfil "Gerente de Divisão Extrajudicial"
     Click Element                    ${PERFIL_DO_USUÁRIO_GERENTE_DE_DIVISAO_EXTRAJUDICIAL}
 
 Visualizar o nome do perfil "Execução Alienação Fiduciária"
-    Click Element                    ${PERFIL_DO_USUÁRIO_EXECUCAO_ALIENACAO_FIDUCIARIA}    
+    Click Element                    ${PERFIL_DO_USUÁRIO_EXECUCAO_ALIENACAO_FIDUCIARIA}
+
+Acessar o módulo Execução Extrajudicial
+    Sleep    3
+    Click Element                   ${MODULO_EXECUCAO_EXTRAJUDICIAL}
+    Click Element                   ${MODULO_EXECUCAO_EXTRAJUDICIAL}
+
+Clicar no módulo Contratos
+    Click Element                  ${MENU_CONTRATOS}
+
+Visualizar a lista de contratos
+    Wait Until Element Is Visible    ${CONTRATOS_ENCONTRADOS}
 
     
      

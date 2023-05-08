@@ -38,4 +38,15 @@ Então o sistema exibe o nome do perfil "Gerente de Divisão Extrajudicial"
 Então o sistema exibe o nome do perfil "Execução Alienação Fiduciária"
     Visualizar o nome do perfil "Execução Alienação Fiduciária"
 
+Quando acessar o módulo Execução Extrajudicial
+    Inserir o cpf do perfil analista
+    Acessar o módulo Execução Extrajudicial
+
+E acionar o menu Contratos
+     Clicar no módulo Contratos
+
+Então o sistema exibe em tela a lista de contratos do Sistema de Execução Extrajudicial
+    Visualizar a lista de contratos
+
+
 

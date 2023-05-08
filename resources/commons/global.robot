@@ -26,3 +26,10 @@ ${PERFIL_DO_USUÁRIO_EXECUCAO_ANALISE}     //*[normalize-space()='Execução An�
 ${PERFIL_DO_USUÁRIO_GERENTE_DE_DIVISAO_EXTRAJUDICIAL}     //div[@class'font-inter'][contains(.,'Gerente de Divisão Extrajudicial')]
 ${PERFIL_DO_USUÁRIO_EXECUCAO_ALIENACAO_FIDUCIARIA}        //div[@class'font-inter'][contains(.,'Execução Alienação Fiduciária')]
 ${URL_F5}        https://hmlsso.poupex.com.br/my.policy
+${MODULO_EXECUCAO_EXTRAJUDICIAL}    //span[@id='pr_id_6_label']
+${MENU_CONTRATOS}       (//span[contains(.,'Contratos')])[1]  
+${CONTRATOS_ENCONTRADOS}    //span[@class='text-blue-700'][contains(.,'Contratos encontrados')]
+
+# //span[@class='p-element p-dropdown-label p-inputtext ng-star-inserted'][contains(@id,'label')][contains(.,'Execução Extrajudicial')]
+
+# <span class="p-element p-dropdown-label p-inputtext ng-star-inserted" id="pr_id_6_label">Execução Extrajudicial<!----><!----><!----></span>
