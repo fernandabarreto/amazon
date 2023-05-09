@@ -1,18 +1,18 @@
 *** Settings ***
-Library     SeleniumLibrary
-Resource    ../../testdata/service/extrajudicialService.robot
-Test Setup    Abrir navegador
+Library           SeleniumLibrary
+Resource          ../../testdata/service/extrajudicialService.robot
+Test Setup        Abrir navegador
 Test Teardown     Fechar navegador
 
 *** Test Cases ***
 CT01 - Login do Sistema de Execução Extrajudicial
-    [Tags]        login_analista
+    [Tags]        login
     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
     Quando inserir o CPF do perfil Execução Análise
     Então acesso o Sistema de Execução Extrajudicial 
 
 CT02 - Visualizar Meus Dados no Sistema de Execução Extrajudicial
-    [Tags]        meusdados_analista
+    [Tags]        meusdados
     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
     Quando inserir o CPF do perfil Execução Análise
     E visualizar o Sistema de Execução Extrajudicial
@@ -20,33 +20,26 @@ CT02 - Visualizar Meus Dados no Sistema de Execução Extrajudicial
     E selecionar "Meus Dados"  
     Então o sistema exibe o nome do perfil "Execução Análise"
 
-
 CT03 - Visualizar lista de contratos no Sistema de Execução Extrajudicial
- 	[Tags]        listarcontratos_analista
+ 	[Tags]        listarcontratos
     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
     Quando acessar o módulo Execução Extrajudicial
     E acionar o menu Contratos
     Então o sistema exibe em tela a lista de contratos do Sistema de Execução Extrajudicial
 
-# CT04 – Visualizar os campos do filtro de pesquisa dos contratos do Sistema Execução Extrajudicial.  
-#  	[Tags]        campos_filtrodepesquisa_analista
-#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
-#     E acionar o menu Contratos
-#     Então o sistema exibe os campos de pesquisa: 
-#     CONTRATO
-#     NOME DO PARTICIPANTE
-#     CPF/CNPJ
-#     FILIAL
-#     SITUAÇÃO ESPECIAL
-#     STATUS DO CONTRATO
+CT04 – Visualizar os campos do filtro de pesquisa dos contratos do Sistema Execução Extrajudicial.  
+ 	[Tags]        filtro_pesquisa
+    Dado que eu acesse a URL do Sistema de Execução Extrajudicial
+    Quando acessar o módulo Execução Extrajudicial
+    E acionar o menu Contratos
+    Então o sistema exibe os campos de pesquisa CONTRATO, NOME DO PARTICIPANTE, CPF/CNPJ, FILIAL, SITUAÇÃO ESPECIAL, STATUS DO CONTRATO
 
 # CT05 – Visualizar as colunas do resultado da pesquisa dos contratos do Sistema Execução Extrajudicial.  
 #  	[Tags]        colunas_resultadodapesquisa_analista
 #     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
+#     Quando acessar o módulo Execução Extrajudicial
 #     E acionar o menu Contratos
-#     Então o sistema exibe os campos de pesquisa: 
+#     Então o sistema exibe as colunas 
 #     CONTRATO
 #     CPF/CNPJ
 #     CLIENTE
@@ -55,31 +48,43 @@ CT03 - Visualizar lista de contratos no Sistema de Execução Extrajudicial
 #     SITUAÇÃO ESPECIAL 
 #     STATUS
 
-# CT06 – Visualizar pesquisa de contratos por número do CONTRATO do Sistema Execução Extrajudicial.   
-#  	[Tags]        pesquisa_por_numero_contrato_analista
-#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
-#     E acionar o menu Contratos
-#     E incluir no campo de pesquisa CONTRATO o número de um contrato
-#     E acionar o botão “Pesquisar”
-#     Então o sistema exibe no resultado da pesquisa somente o contrato com número de contrato pesquisado.
+
+CT06 – Visualizar pesquisa de contratos por número do CONTRATO do Sistema Execução Extrajudicial.   
+ 	[Tags]        pesquisa_numero_contrato
+    Dado que eu acesse a URL do Sistema de Execução Extrajudicial
+    Quando acessar o módulo Execução Extrajudicial
+    E acionar o menu Contratos
+    E incluir no campo de pesquisa CONTRATO o número de um contrato
+    E acionar o botão Pesquisar
+    Então o sistema exibe no resultado da pesquisa somente o contrato com número de contrato pesquisado
+
+CT07 - XXXX no Sistema de Execução Extrajudicial
+   	 [Tags]       detalhamento_contrato
+    Dado que eu acesse a URL do Sistema de Execução Extrajudicial
+    Quando acessar o módulo Execução Extrajudicial
+    E acionar o menu Contratos
+    E incluir no campo de pesquisa CONTRATO o número de um contrato
+    E acionar o botão Pesquisar
+    E selecionar o contrato pesquisado
+    Então o sistema exibe o detalhamento do contrato
+    
 
 # CT07 – Visualizar pesquisa de contratos por NOME DO PARTICIPANTE do Sistema Execução Extrajudicial.  
-#  	[Tags]        pesquisa_por_nome_contrato_analista
+#  	[Tags]        pesquisa_por_nome_contrato_
 #     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
+#     Quando acessar o módulo Execução Extrajudicial
 #     E acionar o menu Contratos
 #     E incluir no campo de pesquisa NOME DO PARTICIPANTE o nome um cliente 
-#     E acionar o botão “Pesquisar”
+#     E acionar o botão Pesquisar
 #     Então o sistema exibe no resultado da pesquisa somente o contrato com o NOME DO PARTICIPANTE pesquisado.
 
 # CT08 – Visualizar pesquisa de contratos por CPF/CNPJ do Sistema Execução Extrajudicial.  
 #  	[Tags]        pesquisa_por_CPF_analista
 #     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
+#     Quando acessar o módulo Execução Extrajudicial
 #     E acionar o menu Contratos
 #     E incluir no campo de pesquisa CPF/CNPJ o CPF de um cliente 
-#     E acionar o botão “Pesquisar”
+#     E acionar o botão Pesquisar
 #     Então o sistema exibe no resultado da pesquisa somente o contrato com o CPF/CNPJ pesquisado.
 
 # CT09 – Visualizar pesquisa de contratos por filial POUPEX
@@ -102,7 +107,7 @@ CT03 - Visualizar lista de contratos no Sistema de Execução Extrajudicial
 
 
 # CT011 – Visualizar pesquisa de contratos por filial FHE/POUPEX
-#  	[Tags]        pesquisa_por_filial_FHE/POUPEX _analista
+#  	[Tags]        pesquisa_por_filial_FHE_POUPEX _analista
 #     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
 #     Quando acessar o módulo “Execução Extrajudicial”
 #     E acionar o menu Contratos

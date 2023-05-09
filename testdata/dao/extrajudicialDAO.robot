@@ -1,6 +1,7 @@
 *** Settings ***
 Resource    ../../resources/commons/global.robot
 
+Library    XML
 
 *** Keywords ***
  Validar URL
@@ -50,6 +51,49 @@ Clicar no módulo Contratos
 
 Visualizar a lista de contratos
     Wait Until Element Is Visible    ${CONTRATOS_ENCONTRADOS}
+    ${CONTRATO}    Get Text   (//span[@class='tabular text-xs font-semibold'])[1]  
+    Set Suite Variable    ${CONTRATO}
+    Log     ${CONTRATO}
+       
+Incluir número de contrato
+    ${CONTRATO}    Get Text   (//span[@class='tabular text-xs font-semibold'])[1]  
+    Set Suite Variable    ${CONTRATO}
+    Log     ${CONTRATO}
+    Click Element   id:contrato
+    Input Text                       id:contrato         ${CONTRATO}
+Clicar no botão pesquisar
+    Click Element    ${BUTTON_PESQUISAR} 
+                       
+Visualizar o contrato pesquisado
+    Wait Until Element Contains    (//span[@class='tabular text-xs font-semibold'])    ${CONTRATO}
+    Log     ${CONTRATO}
+
+Clicar no botão de seleção de contrato
+    Click Element    ${BUTTON_DETALHAMENTO_DE_CONTRATO} 
+
+Visualizar o detalhamento do contrato
+    Sleep    2
+    Page Should Contain    ${CONTRATO} 
+    ${DETALHAMENTO_CONTRATO}    Get Text    (//span[@class='p-menuitem-text ng-star-inserted'])[19]
+    Log    ${DETALHAMENTO_CONTRATO}  
+    Log    ${CONTRATO} 
+    Should Be Equal     ${CONTRATO}    ${DETALHAMENTO_CONTRATO}  
+    
+Validar os filtros de pesquisa
+    Page Should Contain Element    id:contrato
+    Page Should Contain    Nome do Participante
+    Page Should Contain    CPF/CNPJ
+    Page Should Contain    Filial
+    Page Should Contain    Situação Especial
+    Page Should Contain    Status do Contrato
+   
+
+
+
+    
+
+
+    
 
     
      

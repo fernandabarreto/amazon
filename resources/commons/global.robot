@@ -10,7 +10,9 @@ Abrir navegador
      Set Selenium Speed   0.4s   
 
  Fechar navegador
-     Close Browser
+    Set Selenium Speed   0.4s   
+    Capture Page Screenshot
+    Close Browser
 
 *** Variables ***
 ${URL_EXTRAJUDICIAL}    https://extrajudicialhomologa.hml.cloud.poupex/
@@ -29,7 +31,8 @@ ${URL_F5}        https://hmlsso.poupex.com.br/my.policy
 ${MODULO_EXECUCAO_EXTRAJUDICIAL}    //span[@id='pr_id_6_label']
 ${MENU_CONTRATOS}       (//span[contains(.,'Contratos')])[1]  
 ${CONTRATOS_ENCONTRADOS}    //span[@class='text-blue-700'][contains(.,'Contratos encontrados')]
+${INPUT_CONTRATO}    id:contrato  
+${BUTTON_PESQUISAR}    //button[@label='Pesquisar'][contains(.,'Pesquisar')]
+${BUTTON_DETALHAMENTO_DE_CONTRATO}    //span[contains(@class,'p-button-icon pi pi-pencil')]   
 
-# //span[@class='p-element p-dropdown-label p-inputtext ng-star-inserted'][contains(@id,'label')][contains(.,'Execução Extrajudicial')]
 
-# <span class="p-element p-dropdown-label p-inputtext ng-star-inserted" id="pr_id_6_label">Execução Extrajudicial<!----><!----><!----></span>
