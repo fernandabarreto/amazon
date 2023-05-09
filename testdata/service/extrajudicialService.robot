@@ -3,7 +3,7 @@ Resource    ../dao/extrajudicialDAO.robot
 
 
 *** Keywords ***
-######################### CT 01 ######################################################
+######################### CT01 ######################################################
 Dado que eu acesse a URL do Sistema de Execução Extrajudicial
     Validar URL
 
@@ -12,7 +12,7 @@ Quando inserir o CPF do perfil Execução Análise
 Então acesso o Sistema de Execução Extrajudicial
     Validar o acesso
 
-#########################CT 02 ######################################################
+######################### CT02 ######################################################
 
 Quando inserir o CPF do perfil Gerente de Divisão Extrajudicial
     Inserir o cpf do perfil gerente
@@ -32,7 +32,7 @@ E selecionar "Meus Dados"
 Então o sistema exibe o nome do perfil "Execução Análise"
     Visualizar o nome do perfil "Execução Análise"
 
-######################### CT 03  ######################################################
+######################### CT03  ######################################################
 
 Quando inserir o CPF do perdil "Gerente de Divisão Extrajudicial"
     Visualizar o nome do perfil "Gerente de Divisão Extrajudicial"
@@ -53,12 +53,17 @@ E acionar o menu Contratos
 Então o sistema exibe em tela a lista de contratos do Sistema de Execução Extrajudicial
     Visualizar a lista de contratos
 
-######################### CT 04 ####################################################
+######################### CT04 ####################################################
 
 Então o sistema exibe os campos de pesquisa CONTRATO, NOME DO PARTICIPANTE, CPF/CNPJ, FILIAL, SITUAÇÃO ESPECIAL, STATUS DO CONTRATO
     Validar os filtros de pesquisa
 
-######################### CT 06 ####################################################
+######################### CT05 ####################################################
+
+Então o sistema exibe as colunas do resultado da pesquisa CONTRATO, CPF/CNPJ, CLIENTE, TIPO, FILIAL, SITUAÇÃO ESPECIAL , STATUS
+    Validar as colunas do resultado da pesquisa
+
+######################### CT06 ####################################################
 E incluir no campo de pesquisa CONTRATO o número de um contrato
     Incluir número de contrato
 
@@ -66,15 +71,34 @@ E acionar o botão Pesquisar
     Clicar no botão pesquisar
 
 Então o sistema exibe no resultado da pesquisa somente o contrato com número de contrato pesquisado
-    Visualizar o contrato pesquisado
+    Visualizar pesquisa por número de contrato
 
 E selecionar o contrato pesquisado
     Clicar no botão de seleção de contrato
 
-######################### CT 07 ####################################################
+######################### CT07 ####################################################
 
 Então o sistema exibe o detalhamento do contrato
     Visualizar o detalhamento do contrato
+
+######################### CT08 #################################################### 
+E incluir no campo de pesquisa NOME DO PARTICIPANTE o nome um cliente 
+    Incluir nome do cliente
+Então o sistema exibe no resultado da pesquisa somente o contrato com o NOME DO PARTICIPANTE pesquisado
+    Visualizar pesquisar por nome de cliente
+
+######################### CT09 #################################################### 
+E incluir no campo de pesquisa CPF/CNPJ o CPF de um cliente 
+    Incluir CPF do cliente
+Então o sistema exibe no resultado da pesquisa somente o contrato com o CPF/CNPJ pesquisado
+    Visualizar pesquisar por CPF do cliente
+
+######################### CT010 #################################################### 
+E incluir no campo de pesquisa Filial a opção POUPEX 
+    Incluir filial POUPEX
+
+Então o sistema exibe no resultado da pesquisa somente os contratos Filial POUPEX
+    Visualizar pesquisar por filial POUPEX
 
 
 

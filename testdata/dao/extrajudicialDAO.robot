@@ -57,14 +57,14 @@ Visualizar a lista de contratos
        
 Incluir número de contrato
     ${CONTRATO}    Get Text   (//span[@class='tabular text-xs font-semibold'])[1]  
-    Set Suite Variable    ${CONTRATO}
-    Log     ${CONTRATO}
-    Click Element   id:contrato
-    Input Text                       id:contrato         ${CONTRATO}
+    Set Suite Variable        ${CONTRATO}
+    Log                       ${CONTRATO}
+    Click Element             id:contrato
+    Input Text                id:contrato         ${CONTRATO}
 Clicar no botão pesquisar
     Click Element    ${BUTTON_PESQUISAR} 
                        
-Visualizar o contrato pesquisado
+Visualizar pesquisa por número de contrato
     Wait Until Element Contains    (//span[@class='tabular text-xs font-semibold'])    ${CONTRATO}
     Log     ${CONTRATO}
 
@@ -86,9 +86,44 @@ Validar os filtros de pesquisa
     Page Should Contain    Filial
     Page Should Contain    Situação Especial
     Page Should Contain    Status do Contrato
-   
 
+Validar as colunas do resultado da pesquisa
+    Page Should Contain    Contrato
+    Page Should Contain    CPF/CNPJ
+    Page Should Contain    Cliente 
+    Page Should Contain    Tipo 
+    Page Should Contain    Filial 
+    Page Should Contain    Situação Especial 
+    Page Should Contain    Status 
 
+Incluir nome do cliente
+    ${PESQUISA_NOME_CLIENTE}    Get Text   (//td[@class='ng-star-inserted'])[2]
+    Set Suite Variable          ${PESQUISA_NOME_CLIENTE} 
+    Log                         ${PESQUISA_NOME_CLIENTE} 
+    Click Element               id:nomeParticipante
+    Input Text                  id:nomeParticipante         ${PESQUISA_NOME_CLIENTE} 
+    
+Visualizar pesquisar por nome de cliente
+    Wait Until Element Contains    (//td[@class='ng-star-inserted'])[2]    ${PESQUISA_NOME_CLIENTE} 
+    Log     ${PESQUISA_NOME_CLIENTE}
+
+Incluir CPF do cliente
+    ${PESQUISA_CPF_CLIENTE}    Get Text   (//span[@class='tabular text-xs'])[1]
+    Set Suite Variable         ${PESQUISA_CPF_CLIENTE}
+    Log                        ${PESQUISA_CPF_CLIENTE}
+    Click Element              id:cpfCnpj
+    Input Text                 id:cpfCnpj         ${PESQUISA_CPF_CLIENTE}
+
+Visualizar pesquisar por CPF do cliente
+    Wait Until Element Contains    (//span[@class='tabular text-xs'])[1]    ${PESQUISA_CPF_CLIENTE}
+    Log     ${PESQUISA_CPF_CLIENTE} 
+
+# Incluir filial POUPEX  
+#     Click Element       //span[contains(.,'Todas as filiais')]                      
+#     Select Checkbox    (//div[contains(.,'Poupex')])[7]
+    
+# Visualizar pesquisar por filial POUPEX
+#     Wait Until Element Contains    @FindBy(xpath = "(//img[contains(@src,'barra.png')])[2]")    POUPEX
 
     
 
