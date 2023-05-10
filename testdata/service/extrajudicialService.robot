@@ -100,7 +100,73 @@ E incluir no campo de pesquisa Filial a opção POUPEX
 Então o sistema exibe no resultado da pesquisa somente os contratos Filial POUPEX
     Visualizar pesquisar por filial POUPEX
 
+######################### CT011 #################################################### 
+ E incluir no campo de pesquisa Filial a opção FHE
+    Incluir filial FHE
 
+Então o sistema exibe no resultado da pesquisa somente os contratos Filial FHE
+    Visualizar pesquisar por filial FHE
+
+######################### CT012 #################################################### 
+E incluir no campo de pesquisa Filial a opção FHE/POUPEX
+    Incluir filial FHE/POUPEX
+
+Então o sistema exibe no resultado da pesquisa somente os contratos Filial FHE/POUPEX
+    Visualizar pesquisar por filial FHE/POUPEX
+
+######################### CT013 #################################################### 
+E incluir no campo de pesquisa Situação Especial a opção Execução Extrajudicial
+    Incluir Situação Especial Execução Extrajudicial
+
+Então o sistema exibe no resultado da pesquisa somente os contratos com Situação Especial Execução Extrajudicial
+    Visualizar pesquisar por Situação Especial Execução Extrajudicial
+
+######################### CT014 #################################################### 
+E incluir no campo de pesquisa Situação Especial a opção Execução Alienação Fiduciária
+    Incluir Situação Especial Execução Alienação Fiduciária
+
+Então o sistema exibe no resultado da pesquisa somente os contratos com Situação Especial Execução Alienação Fiduciária
+    Visualizar pesquisar por Situação Especial Execução Alienação Fiduciária
+
+######################### CT015 #################################################### 
+
+######################### CT016 #################################################### 
+E incluir no campo de pesquisa Status do Contrato a opção Em análise
+    Incluir Status do contrato Em análise
+
+Então o sistema exibe no resultado da pesquisa somente os contratos com Status do Contrato na opção Em análise
+    Visualizar pesquisar por Status do Contrato na opção Em análise
+
+######################### CT017 #################################################### 
+E incluir no campo de pesquisa Status do Contrato a opção Em andamento
+    Incluir Status do contrato Em andamento
+
+Então o sistema exibe no resultado da pesquisa somente os contratos com Status do Contrato na opção Em andamento
+    Visualizar pesquisar por Status do Contrato na opção Em andamento
+
+######################### CT018 #################################################### 
+E incluir no campo de pesquisa Status do Contrato a opção Em aprovação
+    Incluir Status do contrato Em aprovação
+Então o sistema exibe no resultado da pesquisa somente os contratos com Status do Contrato na opção Em aprovação
+    Visualizar pesquisar por Status do Contrato na opção Em aprovação
+
+######################### CT019 ####################################################
+E incluir no campo de pesquisa Status do Contrato a opção Aprovado
+    Incluir Status do contrato Aprovado
+Então o sistema exibe no resultado da pesquisa somente os contratos com Status do Contrato na opção Aprovado
+    Visualizar pesquisar por Status do Contrato na opção Aprovado
+
+######################### CT020 ####################################################
+E incluir no campo de pesquisa Status do Contrato a opção Indeferido
+    Incluir Status do contrato Indeferido
+Então o sistema exibe no resultado da pesquisa somente os contratos com Status do Contrato na opção Indeferido
+    Visualizar pesquisar por Status do Contrato na opção Indeferido
+
+######################### CT021 ####################################################
+
+
+
+    
 
 
 

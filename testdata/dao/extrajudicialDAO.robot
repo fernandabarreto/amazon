@@ -118,15 +118,95 @@ Visualizar pesquisar por CPF do cliente
     Wait Until Element Contains    (//span[@class='tabular text-xs'])[1]    ${PESQUISA_CPF_CLIENTE}
     Log     ${PESQUISA_CPF_CLIENTE} 
 
-# Incluir filial POUPEX  
-#     Click Element       //span[contains(.,'Todas as filiais')]                      
-#     Select Checkbox    (//div[contains(.,'Poupex')])[7]
+Incluir filial POUPEX  
+    Click Element    //span[contains(.,'Todas as filiais')]   
+    Click Element    //span[text()="Poupex"]
+
+Visualizar pesquisar por filial POUPEX
+   Page Should Contain Image        (//img[@alt='Logo Poupex'])[1]
+   Page Should Not Contain Image    (//img[@alt='Logo FHE'])[1]
+
+Incluir filial FHE
+    Click Element    //span[contains(.,'Todas as filiais')]   
+    Click Element    //span[text()="FHE"]
+
+Visualizar pesquisar por filial FHE
+    Page Should Contain Image       (//img[@alt='Logo FHE'])[1]
+    Page Should Not Contain Image   (//img[@alt='Logo Poupex'])[1] 
+
+######################### CT012 ####################################################
+Incluir filial FHE/POUPEX
+    Click Element    //span[contains(.,'Todas as filiais')]   
+    Click Element    //span[text()="FHE/POUPEX"]
+
+Visualizar pesquisar por filial FHE/POUPEX
+    # Page Should Contain Element    (//div[@class='flex lg:flex-column justify-content-end lg:justify-content-center align-items-center'])[7]
+    Page Should Contain Image    (//img[@alt='Logo Poupex'])[1]
+    Page Should Contain Image    (//img[@alt='Logo FHE'])[1]
+
+######################### CT013 ####################################################
+Incluir Situação Especial Execução Extrajudicial
+    Click Element    //span[contains(.,'Todas as situações')]  
+    Click Element    (//span[contains(.,'Execução Extrajudicial')])[2]
+
+Visualizar pesquisar por Situação Especial Execução Extrajudicial
+    Wait Until Element Contains    (//span[@class='text-xs'][contains(.,'Execução Extrajudicial')])[1]    Execução Extrajudicial    
     
-# Visualizar pesquisar por filial POUPEX
-#     Wait Until Element Contains    @FindBy(xpath = "(//img[contains(@src,'barra.png')])[2]")    POUPEX
+######################### CT014 ####################################################     
+Incluir Situação Especial Execução Alienação Fiduciária
+    Click Element    //span[contains(.,'Todas as situações')]  
+    Click Element    (//span[contains(.,'Execução Alienação Fiduciária')])[1]
+Visualizar pesquisar por Situação Especial Execução Alienação Fiduciária
+    Wait Until Element Contains    (//td[contains(.,'Situação EspecialExecução Alienação Fiduciária')])[1]    Execução Alienação Fiduciária
+    
+######################### CT015 ####################################################  
+
+#SITUAÇÃO OUTROS
+
+######################### CT016 ####################################################  
+Incluir Status do contrato Em análise
+    Click Element    //span[contains(.,'Todos os status')]
+    Click Element    (//span[contains(.,'Em análise')])[1]
+Visualizar pesquisar por Status do Contrato na opção Em análise
+    Wait Until Element Contains    (//span[contains(.,'Em análise')])[2]    Em análise  
+
+######################### CT017 ####################################################  
+Incluir Status do contrato Em andamento
+    Click Element    //span[contains(.,'Todos os status')]
+    Click Element   (//span[contains(.,'Em andamento')])[1]
+
+Visualizar pesquisar por Status do Contrato na opção Em andamento    
+    Wait Until Element Contains    (//span[contains(.,'Em andamento')])[2]    Em andamento  
+
+######################### CT018 ####################################################
+Incluir Status do contrato Em aprovação
+    Click Element    //span[contains(.,'Todos os status')]
+    Click Element   (//span[contains(.,'Em aprovação')])[1]
+
+Visualizar pesquisar por Status do Contrato na opção Em aprovação
+    Wait Until Element Contains    (//span[contains(.,'Em aprovação')])[2]    Em aprovação 
+
+######################### CT019 ####################################################
+Incluir Status do contrato Aprovado
+    Click Element    //span[contains(.,'Todos os status')]
+    Click Element    (//span[contains(.,'Aprovado')])[1]
+ Visualizar pesquisar por Status do Contrato na opção Aprovado
+    Wait Until Element Contains    (//span[contains(.,'Aprovado')])[2]    Aprovado
+
+######################### CT020 ####################################################
+    
+
+
+
+
 
     
-
+# //class=lg:text-center lg:p-0 ng-star-inserted
+# (//img[@alt='Logo FHE'])[1]
+# (//img[@alt='Logo FHE'])[1]
+# # css:img[value='lg:text-center lg:p-0 ng-star-inserted']
+# # css:img[value='flex lg:flex-column justify-content-end lg:justify-content-center align-items-center']
+# # flex lg:flex-column justify-content-end lg:justify-content-center align-items-center
 
     
 

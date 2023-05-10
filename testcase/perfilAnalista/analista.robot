@@ -78,109 +78,108 @@ CT09 – Visualizar pesquisa de contratos por CPF/CNPJ do Sistema Execução Ext
     E acionar o botão Pesquisar
     Então o sistema exibe no resultado da pesquisa somente o contrato com o CPF/CNPJ pesquisado
 
-# CT010 – Visualizar pesquisa de contratos por filial POUPEX
-#  	[Tags]        pesquisa_por_filial_POUPEX
-#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo Execução Extrajudicial
-#     E acionar o menu Contratos
-#     E incluir no campo de pesquisa Filial a opção POUPEX
-#     E acionar o botão Pesquisar
-#     Então o sistema exibe no resultado da pesquisa somente os contratos Filial POUPEX
+CT010 – Visualizar pesquisa de contratos por filial POUPEX
+ 	[Tags]        pesquisa_filial_POUPEX
+    Dado que eu acesse a URL do Sistema de Execução Extrajudicial
+    Quando acessar o módulo Execução Extrajudicial
+    E acionar o menu Contratos
+    E incluir no campo de pesquisa Filial a opção POUPEX
+    E acionar o botão Pesquisar
+    Então o sistema exibe no resultado da pesquisa somente os contratos Filial POUPEX
 
-# CT011 – Visualizar pesquisa de contratos por filial FHE
-#  	[Tags]        pesquisa_por_filial_FHE_analista
-#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
-#     E acionar o menu Contratos
-#     E incluir no campo de pesquisa Filial a opção FHE
-#     E acionar o botão “Pesquisar”
-#     Então o sistema exibe no resultado da pesquisa somente os contratos Filial FHE
+CT011 – Visualizar pesquisa de contratos por filial FHE
+ 	[Tags]        pesquisa_filial_FHE
+    Dado que eu acesse a URL do Sistema de Execução Extrajudicial
+    Quando acessar o módulo Execução Extrajudicial
+    E acionar o menu Contratos
+    E incluir no campo de pesquisa Filial a opção FHE
+    E acionar o botão Pesquisar
+    Então o sistema exibe no resultado da pesquisa somente os contratos Filial FHE
 
+CT012 – Visualizar pesquisa de contratos por filial FHE/POUPEX
+ 	[Tags]        pesquisa_filial_FHE_POUPEX 
+    Dado que eu acesse a URL do Sistema de Execução Extrajudicial
+    Quando acessar o módulo Execução Extrajudicial
+    E acionar o menu Contratos
+    E incluir no campo de pesquisa Filial a opção FHE/POUPEX
+    E acionar o botão Pesquisar
+    Então o sistema exibe no resultado da pesquisa somente os contratos Filial FHE/POUPEX
 
-# CT012 – Visualizar pesquisa de contratos por filial FHE/POUPEX
-#  	[Tags]        pesquisa_por_filial_FHE_POUPEX 
-#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
-#     E acionar o menu Contratos
-#     E incluir no campo de pesquisa Filial a opção FHE/POUPEX
-#     E acionar o botão “Pesquisar”
-#     Então o sistema exibe no resultado da pesquisa somente os contratos Filial FHE/POUPEX
+CT013 – Visualizar pesquisa de contratos por Situação Especial Execução Extrajudicial
+ 	[Tags]        pesquisa_situaçaoespecial_Execução Extrajudicial
+    Dado que eu acesse a URL do Sistema de Execução Extrajudicial
+    Quando acessar o módulo Execução Extrajudicial
+    E acionar o menu Contratos
+    E incluir no campo de pesquisa Situação Especial a opção Execução Extrajudicial
+    E acionar o botão Pesquisar
+    Então o sistema exibe no resultado da pesquisa somente os contratos com Situação Especial Execução Extrajudicial
 
-# CT013 – Visualizar pesquisa de contratos por Situação Especial Execução Extrajudicial
-#  	[Tags]        pesquisa_situaçaoespecial_Execução Extrajudicial
-#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
-#     E acionar o menu Contratos
-#     E incluir no campo de pesquisa Situação Especial a opção Execução Extrajudicial
-#     E acionar o botão “Pesquisar”
-#     Então o sistema exibe no resultado da pesquisa somente os contratos com Situação Especial Execução Extrajudicial
-
-# CT014 – Visualizar pesquisa de contratos por Situação Especial Execução Alienação Fiduciária
-#  	[Tags]       pesquisa_situaçaoespecial_Execução Alienação Fiduciária
-#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
-#     E acionar o menu Contratos
-#     E incluir no campo de pesquisa Situação Especial a opção Execução Alienação Fiduciária
-#     E acionar o botão “Pesquisar”
-#     Então o sistema exibe no resultado da pesquisa somente os contratos com Situação Especial Execução Alienação Fiduciária
+CT014 – Visualizar pesquisa de contratos por Situação Especial Execução Alienação Fiduciária
+ 	[Tags]       pesquisa_situaçaoespecial_Execução Alienação Fiduciária
+    Dado que eu acesse a URL do Sistema de Execução Extrajudicial
+    Quando acessar o módulo Execução Extrajudicial
+    E acionar o menu Contratos
+    E incluir no campo de pesquisa Situação Especial a opção Execução Alienação Fiduciária
+    E acionar o botão Pesquisar
+    Então o sistema exibe no resultado da pesquisa somente os contratos com Situação Especial Execução Alienação Fiduciária
 
 # CT015 – Visualizar pesquisa de contratos por Situação Especial Outros
-#  	[Tags]       pesquisa_situaçaoespecial_outros_analista
-#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
-#     E acionar o menu Contratos
-#     E incluir no campo de pesquisa Situação Especial a opção Outros
-#     E acionar o botão “Pesquisar”
-#     Então o sistema exibe no resultado da pesquisa somente os contratos Pendente ou Regularizado
-
-# CT016 – Visualizar pesquisa de contratos por Status do Contrato Em análise
-#  	[Tags]       pesquisa_status_em_analise_analista
-#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
-#     E acionar o menu Contratos
-#     E incluir no campo de pesquisa Situação Especial a opção Execução Extrajudicial
-#     E incluir no campo de pesquisa Status do Contrato a opção Em análise
-#     E acionar o botão “Pesquisar”
-#     Então o sistema exibe no resultado da pesquisa somente os contratos com Status do Contrato na opção Em análise
-
-# CT017 – Visualizar pesquisa de contratos por Status do Contrato Em andamento
-#  	[Tags]       pesquisa_status_em_andamento_analista
-#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
-#     E acionar o menu Contratos
-#     E incluir no campo de pesquisa Situação Especial a opção Execução Extrajudicial
-#     E incluir no campo de pesquisa Status do Contrato a opção Em andamento 
-#     E acionar o botão “Pesquisar”
-#     Então o sistema exibe no resultado da pesquisa somente os contratos com Status do Contrato na opção Em andamento
-
-# CT018 – Visualizar pesquisa de contratos por Status do Contrato Em aprovação
-#  	[Tags]       pesquisa_status_em_aprovacao_analista
+#  	[Tags]       pesquisa_situaçaoespecial_outros
 #     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
 #     Quando acessar o módulo Execução Extrajudicial
 #     E acionar o menu Contratos
-#     E incluir no campo de pesquisa Situação Especial a opção Execução Extrajudicial
-#     E incluir no campo de pesquisa Status do Contrato a opção Em aprovação
-#     E acionar o botão “Pesquisar”
-#     Então o sistema exibe no resultado da pesquisa somente os contratos com Status do Contrato na opção Em aprovação
+#     E incluir no campo de pesquisa Situação Especial a opção Outros
+#     E acionar o botão Pesquisar
+#     Então o sistema exibe no resultado da pesquisa somente os contratos Pendente ou Regularizado
 
-# CT019 – Visualizar pesquisa de contratos por Status do Contrato Aprovado
-#  	[Tags]       pesquisa_status_aprovado_analista
-#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
-#     E acionar o menu Contratos
-#     E incluir no campo de pesquisa Situação Especial a opção Execução Extrajudicial
-#     E incluir no campo de pesquisa Status do Contrato a opção Aprovado
-#     E acionar o botão “Pesquisar”
-#     Então o sistema exibe no resultado da pesquisa somente os contratos com Status do Contrato na opção Aprovado
+CT016 – Visualizar pesquisa de contratos por Status do Contrato Em análise
+ 	[Tags]       pesquisa_status_em_analise
+    Dado que eu acesse a URL do Sistema de Execução Extrajudicial
+    Quando acessar o módulo Execução Extrajudicial
+    E acionar o menu Contratos
+    E incluir no campo de pesquisa Situação Especial a opção Execução Extrajudicial
+    E incluir no campo de pesquisa Status do Contrato a opção Em análise
+    E acionar o botão Pesquisar
+    Então o sistema exibe no resultado da pesquisa somente os contratos com Status do Contrato na opção Em análise
+
+CT017 – Visualizar pesquisa de contratos por Status do Contrato Em andamento
+ 	[Tags]       pesquisa_status_em_andamento
+    Dado que eu acesse a URL do Sistema de Execução Extrajudicial
+    Quando acessar o módulo Execução Extrajudicial
+    E acionar o menu Contratos
+    E incluir no campo de pesquisa Situação Especial a opção Execução Extrajudicial
+    E incluir no campo de pesquisa Status do Contrato a opção Em andamento 
+    E acionar o botão Pesquisar
+    Então o sistema exibe no resultado da pesquisa somente os contratos com Status do Contrato na opção Em andamento
+
+CT018 – Visualizar pesquisa de contratos por Status do Contrato Em aprovação
+ 	[Tags]       pesquisa_status_em_aprovacao
+    Dado que eu acesse a URL do Sistema de Execução Extrajudicial
+    Quando acessar o módulo Execução Extrajudicial
+    E acionar o menu Contratos
+    E incluir no campo de pesquisa Situação Especial a opção Execução Extrajudicial
+    E incluir no campo de pesquisa Status do Contrato a opção Em aprovação
+    E acionar o botão Pesquisar
+    Então o sistema exibe no resultado da pesquisa somente os contratos com Status do Contrato na opção Em aprovação
+
+CT019 – Visualizar pesquisa de contratos por Status do Contrato Aprovado
+ 	[Tags]       pesquisa_status_aprovado
+    Dado que eu acesse a URL do Sistema de Execução Extrajudicial
+    Quando acessar o módulo Execução Extrajudicial
+    E acionar o menu Contratos
+    E incluir no campo de pesquisa Situação Especial a opção Execução Extrajudicial
+    E incluir no campo de pesquisa Status do Contrato a opção Aprovado
+    E acionar o botão Pesquisar
+    Então o sistema exibe no resultado da pesquisa somente os contratos com Status do Contrato na opção Aprovado
 
 # CT020 – Visualizar pesquisa de contratos por Status do Contrato Indeferido
-# 	[Tags]       pesquisa_status_indeferido_analista
+# 	[Tags]       pesquisa_status_indeferido
 #     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
+#     Quando acessar o módulo Execução Extrajudicial
 #     E acionar o menu Contratos
 #     E incluir no campo de pesquisa Situação Especial a opção Execução Extrajudicial
 #     E incluir no campo de pesquisa Status do Contrato a opção Indeferido
-#     E acionar o botão “Pesquisar”
+#     E acionar o botão Pesquisar
 #     Então o sistema exibe no resultado da pesquisa somente os contratos com Status do Contrato na opção Indeferido
 
 
