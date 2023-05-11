@@ -3,6 +3,7 @@ Resource    ../dao/extrajudicialDAO.robot
 
 
 *** Keywords ***
+######################### CT01 ######################################################
 Dado que eu acesse a URL do Sistema de Execução Extrajudicial
     Validar URL
 
@@ -10,6 +11,8 @@ Quando inserir o CPF do perfil Execução Análise
     Inserir o cpf do perfil analista
 Então acesso o Sistema de Execução Extrajudicial
     Validar o acesso
+
+######################### CT02 ######################################################
 
 Quando inserir o CPF do perfil Gerente de Divisão Extrajudicial
     Inserir o cpf do perfil gerente
@@ -29,6 +32,8 @@ E selecionar "Meus Dados"
 Então o sistema exibe o nome do perfil "Execução Análise"
     Visualizar o nome do perfil "Execução Análise"
 
+######################### CT03  ######################################################
+
 Quando inserir o CPF do perdil "Gerente de Divisão Extrajudicial"
     Visualizar o nome do perfil "Gerente de Divisão Extrajudicial"
 
@@ -37,5 +42,163 @@ Então o sistema exibe o nome do perfil "Gerente de Divisão Extrajudicial"
 
 Então o sistema exibe o nome do perfil "Execução Alienação Fiduciária"
     Visualizar o nome do perfil "Execução Alienação Fiduciária"
+
+Quando acessar o módulo Execução Extrajudicial
+    Inserir o cpf do perfil analista
+    Acessar o módulo Execução Extrajudicial
+
+E acionar o menu Contratos
+     Clicar no módulo Contratos
+
+Então o sistema exibe em tela a lista de contratos do Sistema de Execução Extrajudicial
+    Visualizar a lista de contratos
+
+######################### CT04 ####################################################
+
+Então o sistema exibe os campos de pesquisa CONTRATO, NOME DO PARTICIPANTE, CPF/CNPJ, FILIAL, SITUAÇÃO ESPECIAL, STATUS DO CONTRATO
+    Validar os filtros de pesquisa
+
+######################### CT05 ####################################################
+
+Então o sistema exibe as colunas do resultado da pesquisa CONTRATO, CPF/CNPJ, CLIENTE, TIPO, FILIAL, SITUAÇÃO ESPECIAL , STATUS
+    Validar as colunas do resultado da pesquisa
+
+######################### CT06 ####################################################
+E incluir no campo de pesquisa CONTRATO o número de um contrato
+    Incluir número de contrato
+
+E acionar o botão Pesquisar
+    Clicar no botão pesquisar
+
+Então o sistema exibe no resultado da pesquisa somente o contrato com número de contrato pesquisado
+    Visualizar pesquisa por número de contrato
+
+E selecionar o contrato pesquisado
+    Clicar no botão de seleção de contrato
+
+######################### CT07 ####################################################
+
+Então o sistema exibe o detalhamento do contrato
+    Visualizar o detalhamento do contrato
+
+######################### CT08 #################################################### 
+E incluir no campo de pesquisa NOME DO PARTICIPANTE o nome um cliente 
+    Incluir nome do cliente
+Então o sistema exibe no resultado da pesquisa somente o contrato com o NOME DO PARTICIPANTE pesquisado
+    Visualizar pesquisar por nome de cliente
+
+######################### CT09 #################################################### 
+E incluir no campo de pesquisa CPF/CNPJ o CPF de um cliente 
+    Incluir CPF do cliente
+Então o sistema exibe no resultado da pesquisa somente o contrato com o CPF/CNPJ pesquisado
+    Visualizar pesquisar por CPF do cliente
+
+######################### CT010 #################################################### 
+E incluir no campo de pesquisa Filial a opção POUPEX 
+    Incluir filial POUPEX
+
+Então o sistema exibe no resultado da pesquisa somente os contratos Filial POUPEX
+    Visualizar pesquisar por filial POUPEX
+
+######################### CT011 #################################################### 
+ E incluir no campo de pesquisa Filial a opção FHE
+    Incluir filial FHE
+
+Então o sistema exibe no resultado da pesquisa somente os contratos Filial FHE
+    Visualizar pesquisar por filial FHE
+
+######################### CT012 #################################################### 
+E incluir no campo de pesquisa Filial a opção FHE/POUPEX
+    Incluir filial FHE/POUPEX
+
+Então o sistema exibe no resultado da pesquisa somente os contratos Filial FHE/POUPEX
+    Visualizar pesquisar por filial FHE/POUPEX
+
+######################### CT013 #################################################### 
+E incluir no campo de pesquisa Situação Especial a opção Execução Extrajudicial
+    Incluir Situação Especial Execução Extrajudicial
+
+Então o sistema exibe no resultado da pesquisa somente os contratos com Situação Especial Execução Extrajudicial
+    Visualizar pesquisar por Situação Especial Execução Extrajudicial
+
+######################### CT014 #################################################### 
+E incluir no campo de pesquisa Situação Especial a opção Execução Alienação Fiduciária
+    Incluir Situação Especial Execução Alienação Fiduciária
+
+Então o sistema exibe no resultado da pesquisa somente os contratos com Situação Especial Execução Alienação Fiduciária
+    Visualizar pesquisar por Situação Especial Execução Alienação Fiduciária
+
+######################### CT015 #################################################### 
+
+######################### CT016 #################################################### 
+E incluir no campo de pesquisa Status do Contrato a opção Em análise
+    Incluir Status do contrato Em análise
+
+Então o sistema exibe no resultado da pesquisa somente os contratos com Status do Contrato na opção Em análise
+    Visualizar pesquisar por Status do Contrato na opção Em análise
+
+######################### CT017 #################################################### 
+E incluir no campo de pesquisa Status do Contrato a opção Em andamento
+    Incluir Status do contrato Em andamento
+
+Então o sistema exibe no resultado da pesquisa somente os contratos com Status do Contrato na opção Em andamento
+    Visualizar pesquisar por Status do Contrato na opção Em andamento
+
+######################### CT018 #################################################### 
+E incluir no campo de pesquisa Status do Contrato a opção Em aprovação
+    Incluir Status do contrato Em aprovação
+Então o sistema exibe no resultado da pesquisa somente os contratos com Status do Contrato na opção Em aprovação
+    Visualizar pesquisar por Status do Contrato na opção Em aprovação
+
+######################### CT019 ####################################################
+E incluir no campo de pesquisa Status do Contrato a opção Aprovado
+    Incluir Status do contrato Aprovado
+Então o sistema exibe no resultado da pesquisa somente os contratos com Status do Contrato na opção Aprovado
+    Visualizar pesquisar por Status do Contrato na opção Aprovado
+
+######################### CT020 ####################################################
+E incluir no campo de pesquisa Status do Contrato a opção Indeferido
+    Incluir Status do contrato Indeferido
+Então o sistema exibe no resultado da pesquisa somente os contratos com Status do Contrato na opção Indeferido
+    Visualizar pesquisar por Status do Contrato na opção Indeferido
+
+######################### CT021 ####################################################
+E visualizar no detalhamento do contrato o campo DADOS DO CLIENTE
+    Validar o campo DADOS DO CLIENTE
+Então o sistema exibe os campos NOME, CPF/CNPJ, GÊNERO,E-MAIL, DT. NASCIMENTO,TELEFONE,TEL. CELULAR,TEL. COMERCIAL e % PARTI
+    Validar todos os campos do DADOS DO CLIENTE
+
+######################### CT022 ####################################################
+E visualizar no detalhamento do contrato o campo DADOS CONTRATUAIS
+    Validar o campo DADOS CONTRATUAIS
+Então o sistema exibe os campos VALOR FINANCIADO, PLANO, SD. MOEDA, PRAZO, DATA CONTRATO,TAXA JUROS, REAJUSTE, REMANESCENTE
+    Validar todos os campos do DADOS CONTRATUAIS
+
+######################### CT023 ####################################################
+E visualizar no detalhamento do contrato o campo DADOS FINANCEIROS A RENEGOCIAR
+    Validar o campo DADOS FINANCEIROS A RENEGOCIAR
+Então o sistema exibe os campos DATA DE REFERÊNCIA, SALDO DEVEDOR TEÓRICO,CORREÇÃO PRO RATA,JUROS PRO RATA,FGTS,SUB-TOTAL,TOTAL ATRASO,TOTAL DA DÍVIDA,QTDE. ATRASO, DIAS ATRASO
+    Validar todos os campos do DADOS FINANCEIROS A RENEGOCIAR
+
+
+######################### CT024 ####################################################
+
+######################### CT025 ####################################################
+
+######################### CT026 ####################################################
+
+######################### CT027 ####################################################
+
+######################### CT028 ####################################################
+
+######################### CT029 ####################################################
+
+######################### CT030 ####################################################
+
+######################### CT031 ####################################################
+
+
+    
+
 
 

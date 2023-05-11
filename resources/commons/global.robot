@@ -10,7 +10,9 @@ Abrir navegador
      Set Selenium Speed   0.4s   
 
  Fechar navegador
-     Close Browser
+    Set Selenium Speed   0.4s   
+    Capture Page Screenshot
+    Close Browser
 
 *** Variables ***
 ${URL_EXTRAJUDICIAL}    https://extrajudicialhomologa.hml.cloud.poupex/
@@ -22,7 +24,15 @@ ${CPF_DO_ANALISTA}       71225919134
 ${CPF_DO_GERENTE}        01075947146
 ${CPF_DA_TERCERIZADA}    03485932108
 ${MENU_MEUS_DADOS}    (//span[contains(.,'Meus dados')])[1]
-${PERFIL_DO_USUÁRIO_EXECUCAO_ANALISE}     //div[@class'font-inter'][contains(.,'Execução Análise')]
+${PERFIL_DO_USUÁRIO_EXECUCAO_ANALISE}     //*[normalize-space()='Execução Análise']
 ${PERFIL_DO_USUÁRIO_GERENTE_DE_DIVISAO_EXTRAJUDICIAL}     //div[@class'font-inter'][contains(.,'Gerente de Divisão Extrajudicial')]
 ${PERFIL_DO_USUÁRIO_EXECUCAO_ALIENACAO_FIDUCIARIA}        //div[@class'font-inter'][contains(.,'Execução Alienação Fiduciária')]
 ${URL_F5}        https://hmlsso.poupex.com.br/my.policy
+${MODULO_EXECUCAO_EXTRAJUDICIAL}    //span[@id='pr_id_6_label']
+${MENU_CONTRATOS}       (//span[contains(.,'Contratos')])[1]  
+${CONTRATOS_ENCONTRADOS}    //span[@class='text-blue-700'][contains(.,'Contratos encontrados')]
+${INPUT_CONTRATO}    id:contrato  
+${BUTTON_PESQUISAR}    //button[@label='Pesquisar'][contains(.,'Pesquisar')]
+${BUTTON_DETALHAMENTO_DE_CONTRATO}    //span[contains(@class,'p-button-icon pi pi-pencil')]   
+
+
