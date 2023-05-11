@@ -192,10 +192,26 @@ Então o sistema exibe os campos DATA DE REFERÊNCIA, SALDO DEVEDOR TEÓRICO,COR
 ######################### CT028 ####################################################
 
 ######################### CT029 ####################################################
+E visualizar no detalhamento do contrato o campo ANEXOS 
+    Validar o campo ANEXOS 
+Então o sistema exibe os campos CONTRATO REGISTRADO, FICHA DE MATRÍCULA, FICHA MATRÍCULA GARAGEM,PLANILHA DE DÉBITO e LAUDO DE AVALIAÇÃO
+    Validar todos os campos do ANEXOS
 
 ######################### CT030 ####################################################
 
 ######################### CT031 ####################################################
+
+######################### CT032 ###################################################
+
+######################### CT033 ###################################################
+E selecionar Contrato Registrado para editar
+    Clicar em editar registro
+
+E realizar a importação do arquivo pdf do campo Contrato Registrado
+    Anexar arquivo contrato registrado
+Então o sistema exibe a mensagem Arquivo anexado com sucesso!
+    Visualizar Arquivo anexado com sucesso!
+
 
 
     
