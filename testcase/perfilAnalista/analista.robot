@@ -285,15 +285,17 @@ CT023– Visualizar, no detalhamento do contrato, o campo DADOS FINANCEIROS A RE
 #     E selecionar o contrato
 #     Então o sistema exibe no detalhamento do contrato o campo Dados do Cartório
 
-# CT029 – Visualizar, no detalhamento do contrato, o campo Anexos
-# 	[Tags]       detalhamento_ anexos_analista
-#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
-#     E acionar o menu Contratos
-#     E incluir no campo de pesquisa Contrato o número do contrato desejado (0100029852707)
-#     E acionar o botão “Pesquisar”
-#     E selecionar o contrato
-#     Então o sistema exibe no detalhamento do contrato o campo Anexos
+CT029 – Visualizar o campo ANEXOS
+	[Tags]       detalhamento_ anexos
+    Dado que eu acesse a URL do Sistema de Execução Extrajudicial
+    Quando acessar o módulo Execução Extrajudicial
+    E acionar o menu Contratos
+    E incluir no campo de pesquisa CONTRATO o número de um contrato
+    E acionar o botão Pesquisar
+    E selecionar o contrato pesquisado
+    E visualizar no detalhamento do contrato o campo ANEXOS  
+    Então o sistema exibe os campos CONTRATO REGISTRADO, FICHA DE MATRÍCULA, FICHA MATRÍCULA GARAGEM,PLANILHA DE DÉBITO e LAUDO DE AVALIAÇÃO
+
 
 # CT030 – Visualizar, no detalhamento do contrato, o campo Situações Especiais
 # 	[Tags]       detalhamento_ situaçoes_especiais _analista
@@ -325,4 +327,19 @@ CT023– Visualizar, no detalhamento do contrato, o campo DADOS FINANCEIROS A RE
 #     E acionar o botão “Pesquisar”
 #     E selecionar o contrato
 #     Então o sistema exibe no detalhamento do contrato o campo Histórico
+
+CT033 – Visualizar a importação dos arquivos do campo de ANEXOS
+	[Tags]       detalhamento_importacao_anexos
+    Dado que eu acesse a URL do Sistema de Execução Extrajudicial
+    Quando acessar o módulo Execução Extrajudicial
+    E acionar o menu Contratos
+    E incluir no campo de pesquisa CONTRATO o número de um contrato
+    E acionar o botão Pesquisar
+    E selecionar o contrato pesquisado
+    E visualizar no detalhamento do contrato o campo ANEXOS 
+    E selecionar Contrato Registrado para editar
+    E realizar a importação do arquivo pdf do campo Contrato Registrado
+    Então o sistema exibe a mensagem Arquivo anexado com sucesso!
+
+
 

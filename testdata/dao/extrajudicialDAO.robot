@@ -1,7 +1,9 @@
 *** Settings ***
 Resource    ../../resources/commons/global.robot
+# Variables   ../../testresources/pageobjects/extrajudicialPO
 
 Library    XML
+Library    Screenshot
 
 *** Keywords ***
  Validar URL
@@ -42,7 +44,7 @@ Visualizar o nome do perfil "Execução Alienação Fiduciária"
     Click Element                    ${PERFIL_DO_USUÁRIO_EXECUCAO_ALIENACAO_FIDUCIARIA}
 
 Acessar o módulo Execução Extrajudicial
-    Sleep    3
+    Wait Until Element Is Visible   ${MODULO_EXECUCAO_EXTRAJUDICIAL}
     Click Element                   ${MODULO_EXECUCAO_EXTRAJUDICIAL}
     Click Element                   ${MODULO_EXECUCAO_EXTRAJUDICIAL}
 
@@ -259,13 +261,41 @@ Validar todos os campos do DADOS FINANCEIROS A RENEGOCIAR
 ######################### CT028 ####################################################
 
 ######################### CT029 ####################################################
+Validar o campo ANEXOS  
+    Click Element                  //small[contains(.,'CONTRATO')]
+    Scroll Element Into View       //small[contains(.,'CONTRATO')]
+    Click Element                  (//span[contains(.,'Anexos')])[2]  
+    Wait Until Element Contains    (//div[contains(.,'Anexos')])[9]    ANEXOS
+
+Validar todos os campos do ANEXOS  
+    Wait Until Element Contains    //td[contains(.,'Contrato Registrado')]        Contrato Registrado
+    Wait Until Element Contains    (//td[contains(.,'Ficha de Matrícula')])[1]    Ficha de Matrícula
+    Wait Until Element Contains    //td[contains(.,'Ficha Matrícula Garagem')]    Ficha Matrícula Garagem
+    Wait Until Element Contains    //td[contains(.,'Planilha de Débito')]         Planilha de Débito
+    Wait Until Element Contains    //td[contains(.,'Laudo de Avaliação')]         Laudo de Avaliação
+
+
 
 ######################### CT030 ####################################################
 
 ######################### CT031 ####################################################
 
+######################### CT032 ###################################################
 
-
+######################### CT033 ###################################################
+Clicar em editar registro
+    Click Element               //td[contains(.,'Contrato Registrado')]
+    Click Element                     (//span[contains(.,'Importar')])[1]
+    Sleep    2
+Anexar arquivo contrato registrado
+    Choose File    css=[type='file']    C:\\POUPEX\\RobotFramework\\pdf\\Teste.pdf   
+    Capture Page Screenshot                
+    Sleep  4
+    Click Element    //*[@id='anexos']/p-dialog/div/div/div[2]/form/div/div[1]/div/div[2]/div[2]/button/span[2]                     
+    Sleep  4
+Visualizar Arquivo anexado com sucesso!
+    Page Should Contain    Arquivo anexado com sucesso!
+    
     
 
 
@@ -273,12 +303,6 @@ Validar todos os campos do DADOS FINANCEIROS A RENEGOCIAR
 
 
     
-# //class=lg:text-center lg:p-0 ng-star-inserted
-# (//img[@alt='Logo FHE'])[1]
-# (//img[@alt='Logo FHE'])[1]
-# # css:img[value='lg:text-center lg:p-0 ng-star-inserted']
-# # css:img[value='flex lg:flex-column justify-content-end lg:justify-content-center align-items-center']
-# # flex lg:flex-column justify-content-end lg:justify-content-center align-items-center
 
     
 
