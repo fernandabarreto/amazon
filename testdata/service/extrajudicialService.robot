@@ -169,7 +169,33 @@ Então o sistema exibe os campos NOME, CPF/CNPJ, GÊNERO,E-MAIL, DT. NASCIMENTO,
     Validar todos os campos do DADOS DO CLIENTE
 
 ######################### CT022 ####################################################
+E visualizar no detalhamento do contrato o campo DADOS CONTRATUAIS
+    Validar o campo DADOS CONTRATUAIS
+Então o sistema exibe os campos VALOR FINANCIADO, PLANO, SD. MOEDA, PRAZO, DATA CONTRATO,TAXA JUROS, REAJUSTE, REMANESCENTE
+    Validar todos os campos do DADOS CONTRATUAIS
 
+######################### CT023 ####################################################
+E visualizar no detalhamento do contrato o campo DADOS FINANCEIROS A RENEGOCIAR
+    Validar o campo DADOS FINANCEIROS A RENEGOCIAR
+Então o sistema exibe os campos DATA DE REFERÊNCIA, SALDO DEVEDOR TEÓRICO,CORREÇÃO PRO RATA,JUROS PRO RATA,FGTS,SUB-TOTAL,TOTAL ATRASO,TOTAL DA DÍVIDA,QTDE. ATRASO, DIAS ATRASO
+    Validar todos os campos do DADOS FINANCEIROS A RENEGOCIAR
+
+
+######################### CT024 ####################################################
+
+######################### CT025 ####################################################
+
+######################### CT026 ####################################################
+
+######################### CT027 ####################################################
+
+######################### CT028 ####################################################
+
+######################### CT029 ####################################################
+
+######################### CT030 ####################################################
+
+######################### CT031 ####################################################
 
 
     

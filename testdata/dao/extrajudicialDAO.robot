@@ -218,6 +218,51 @@ Validar todos os campos do DADOS DO CLIENTE
     Wait Until Element Contains    //label[contains(.,'% Parti.')]          % PARTI
 
 ######################### CT022 ####################################################
+Validar o campo DADOS CONTRATUAIS
+    Click Element                  (//span[contains(.,'Dados Contratuais')])[2]
+    Wait Until Element Contains    (//div[contains(.,'Dados Contratuais')])[11]  DADOS CONTRATUAIS
+
+Validar todos os campos do DADOS CONTRATUAIS 
+    Wait Until Element Contains    //label[contains(.,'Valor financiado')]    VALOR FINANCIADO
+    Wait Until Element Contains    //label[contains(.,'Plano')]               PLANO
+    Wait Until Element Contains    //label[contains(.,'Sd. Moeda')]           SD. MOEDA
+    Wait Until Element Contains    //label[contains(.,'Prazo')]               PRAZO
+    Wait Until Element Contains    //label[contains(.,'Data Contrato')]       DATA CONTRATO
+    Wait Until Element Contains    //label[contains(.,'Taxa Juros')]          TAXA JUROS
+    Wait Until Element Contains    //label[contains(.,'Reajuste')]            REAJUSTE
+    Wait Until Element Contains    //label[contains(.,'Remanescente')]        REMANESCENTE
+   
+######################### CT023 ####################################################
+Validar o campo DADOS FINANCEIROS A RENEGOCIAR
+    Click Element                  (//span[contains(.,'Dados Financeiros a Renegociar')])[2]
+    Wait Until Element Contains    (//div[contains(.,'Dados Financeiros a Renegociar')])[9]  DADOS FINANCEIROS A RENEGOCIAR
+Validar todos os campos do DADOS FINANCEIROS A RENEGOCIAR
+    Wait Until Element Contains    //label[contains(.,'Data de Referência')]      DATA DE REFERÊNCIA
+    Wait Until Element Contains    //label[contains(.,'Saldo Devedor Teórico')]   SALDO DEVEDOR TEÓRICO
+    Wait Until Element Contains    //label[contains(.,'Correção pro rata')]       CORREÇÃO PRO RATA
+    Wait Until Element Contains    //label[contains(.,'Juros pro rata')]         JUROS PRO RATA
+    Wait Until Element Contains    //label[contains(.,'FGTS')]                    FGTS
+    Wait Until Element Contains    //label[contains(.,'Sub-total')]               SUB-TOTAL
+    Wait Until Element Contains    //label[contains(.,'Total atraso')]            TOTAL ATRASO
+    Wait Until Element Contains    //label[contains(.,'Total da dívida')]        TOTAL DA DÍVIDA
+    Wait Until Element Contains    //label[contains(.,'Qtde. atraso')]            QTDE. ATRASO
+    Wait Until Element Contains    //label[contains(.,'Dias atraso')]             DIAS ATRASO
+
+######################### CT024 ####################################################
+
+######################### CT025 ####################################################
+
+######################### CT026 ####################################################
+
+######################### CT027 ####################################################
+
+######################### CT028 ####################################################
+
+######################### CT029 ####################################################
+
+######################### CT030 ####################################################
+
+######################### CT031 ####################################################
 
 
 

@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 6.1a1 (Python 3.11.3 on win32)" generated="20230510 14:10:57.394" rpa="false" schemaversion="4">
+<robot generator="Robot 6.1a1 (Python 3.11.3 on win32)" generated="20230511 09:10:09.204" rpa="false" schemaversion="4">
 <suite id="s1" name="Robot Interactive Console" source="c:\Users\mbra\.vscode\extensions\robocorp.robotframework-lsp-1.10.1\src\robotframework_ls\vendored\robotframework_interactive\robot_interactive_console.robot">
 <test id="s1-t1" name="Default Task/Test" line="5">
 <kw name="Interpreter Main Loop" library="MainLoop">
-<status status="PASS" starttime="20230510 14:10:57.455" endtime="20230510 14:11:06.267"/>
+<status status="PASS" starttime="20230511 09:10:09.232" endtime="20230511 09:10:12.759"/>
 </kw>
-<status status="PASS" starttime="20230510 14:10:57.454" endtime="20230510 14:11:06.267"/>
+<status status="PASS" starttime="20230511 09:10:09.231" endtime="20230511 09:10:12.759"/>
 </test>
-<status status="PASS" starttime="20230510 14:10:57.397" endtime="20230510 14:11:06.268"/>
+<status status="PASS" starttime="20230511 09:10:09.207" endtime="20230511 09:10:12.760"/>
 </suite>
 <statistics>
 <total>
