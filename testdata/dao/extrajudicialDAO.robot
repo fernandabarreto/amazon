@@ -194,6 +194,33 @@ Incluir Status do contrato Aprovado
     Wait Until Element Contains    (//span[contains(.,'Aprovado')])[2]    Aprovado
 
 ######################### CT020 ####################################################
+Incluir Status do contrato Indeferido
+    Click Element                  //span[contains(.,'Todos os status')]
+    Scroll Element Into View       //span[contains(.,'Todos os status')]
+    Click Element                  (//span[contains(.,'Indeferido')])[1]
+Visualizar pesquisar por Status do Contrato na opção Indeferido
+    Wait Until Element Contains    (//span[contains(.,'Indeferido')])[2]   Indeferido
+
+######################### CT021 ####################################################
+Validar o campo DADOS DO CLIENTE
+    Click Element                  (//span[contains(.,'Dados do Cliente')])[2]
+    Wait Until Element Contains    (//div[contains(.,'Dados do cliente')])[7]   DADOS DO CLIENTE
+
+Validar todos os campos do DADOS DO CLIENTE
+    Wait Until Element Contains    (//label[contains(.,'Nome')])[1]         NOME
+    Wait Until Element Contains    //label[contains(.,'CPF/CNPJ')]          CPF/CNPJ
+    Wait Until Element Contains    //label[contains(.,'Gênero')]            GÊNERO
+    Wait Until Element Contains    //label[contains(.,'E-mail')]            E-MAIL
+    Wait Until Element Contains    //label[contains(.,'Dt. Nascimento')]    DT. NASCIMENTO
+    Wait Until Element Contains    //label[contains(.,'Telefone')]          TELEFONE
+    Wait Until Element Contains    //label[contains(.,'Tel. Celular')]      TEL. CELULAR
+    Wait Until Element Contains    //label[contains(.,'Tel. Comercial')]    TEL. COMERCIAL 
+    Wait Until Element Contains    //label[contains(.,'% Parti.')]          % PARTI
+
+######################### CT022 ####################################################
+
+
+
     
 
 

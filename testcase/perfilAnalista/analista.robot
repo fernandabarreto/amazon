@@ -172,38 +172,29 @@ CT019 – Visualizar pesquisa de contratos por Status do Contrato Aprovado
     E acionar o botão Pesquisar
     Então o sistema exibe no resultado da pesquisa somente os contratos com Status do Contrato na opção Aprovado
 
-# CT020 – Visualizar pesquisa de contratos por Status do Contrato Indeferido
-# 	[Tags]       pesquisa_status_indeferido
-#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo Execução Extrajudicial
-#     E acionar o menu Contratos
-#     E incluir no campo de pesquisa Situação Especial a opção Execução Extrajudicial
-#     E incluir no campo de pesquisa Status do Contrato a opção Indeferido
-#     E acionar o botão Pesquisar
-#     Então o sistema exibe no resultado da pesquisa somente os contratos com Status do Contrato na opção Indeferido
+CT020 – Visualizar pesquisa de contratos por Status do Contrato Indeferido
+	[Tags]       pesquisa_status_indeferido
+    Dado que eu acesse a URL do Sistema de Execução Extrajudicial
+    Quando acessar o módulo Execução Extrajudicial
+    E acionar o menu Contratos
+    E incluir no campo de pesquisa Situação Especial a opção Execução Extrajudicial
+    E incluir no campo de pesquisa Status do Contrato a opção Indeferido
+    E acionar o botão Pesquisar
+    Então o sistema exibe no resultado da pesquisa somente os contratos com Status do Contrato na opção Indeferido
+
+CT021 – Visualizar, no detalhamento do contrato, o campo Dados do Cliente
+	[Tags]       detalhamento_dados_cliente
+    Dado que eu acesse a URL do Sistema de Execução Extrajudicial
+    Quando acessar o módulo Execução Extrajudicial
+    E acionar o menu Contratos
+    E incluir no campo de pesquisa CONTRATO o número de um contrato
+    E acionar o botão Pesquisar
+    E selecionar o contrato pesquisado
+    E visualizar no detalhamento do contrato o campo DADOS DO CLIENTE
+    Então o sistema exibe os campos NOME, CPF/CNPJ, GÊNERO,E-MAIL, DT. NASCIMENTO,TELEFONE,TEL. CELULAR,TEL. COMERCIAL e % PARTI
 
 
-# CT021 – Visualizar o detalhamento de um contrato
-# 	[Tags]	detalhamento_do_contrato_analista
-#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
-#     E acionar o menu Contratos
-#     E incluir no campo de pesquisa Contrato o número do contrato desejado (0100029852707)
-#     E acionar o botão “Pesquisar”
-#     E selecionar o contrato
-#     Então o sistema exibe o detalhamento do contrato selecionado
-
-# CT022– Visualizar, no detalhamento do contrato, o campo Dados do Cliente
-# 	[Tags]       detalhamento_dados_do_cliente _analista
-#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
-#     E acionar o menu Contratos
-#     E incluir no campo de pesquisa Contrato o número do contrato desejado (0100029852707)
-#     E acionar o botão “Pesquisar”
-#     E selecionar o contrato
-#     Então o sistema exibe no detalhamento do contrato o campo Dados do Cliente
-
-# CT023– Visualizar, no detalhamento do contrato, o campo Dados Contratuais
+# CT022 – Visualizar, no detalhamento do contrato, o campo Dados Contratuais
 # 	[Tags]       detalhamento_dados_contratuais_analista
 #     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
 #     Quando acessar o módulo “Execução Extrajudicial”

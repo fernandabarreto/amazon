@@ -163,6 +163,12 @@ Então o sistema exibe no resultado da pesquisa somente os contratos com Status 
     Visualizar pesquisar por Status do Contrato na opção Indeferido
 
 ######################### CT021 ####################################################
+E visualizar no detalhamento do contrato o campo DADOS DO CLIENTE
+    Validar o campo DADOS DO CLIENTE
+Então o sistema exibe os campos NOME, CPF/CNPJ, GÊNERO,E-MAIL, DT. NASCIMENTO,TELEFONE,TEL. CELULAR,TEL. COMERCIAL e % PARTI
+    Validar todos os campos do DADOS DO CLIENTE
+
+######################### CT022 ####################################################
 
 
 
