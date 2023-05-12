@@ -225,6 +225,9 @@ E visualizar no detalhamento do contrato o campo HISTÓRICO
 Então o sistema exibe os campos Data , Ação e Autor
     Validar todos os campos do HISTÓRICO
 ######################### CT032 ###################################################
+E acionar o botao importar
+    Importar o arquivo contrato
+
 E selecionar Contrato Registrado para editar
     Clicar em editar registro
 

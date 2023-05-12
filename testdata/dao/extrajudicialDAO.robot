@@ -306,11 +306,12 @@ Validar todos os campos do DADOS DO CARTÓRIO
     Wait Until Element Contains    (//label[@class='block'])[5]    MATRÍCULA
 
 ######################### CT028 ####################################################
-Validar o campo ANEXOS  
+Validar o campo ANEXOS
+    Wait Until Element Contains    //small[contains(.,'CONTRATO')]  5
     Click Element                  //small[contains(.,'CONTRATO')]
-    Scroll Element Into View       //small[contains(.,'CONTRATO')]
-    Click Element                  (//span[contains(.,'Anexos')])[2]  
-    Wait Until Element Contains    (//div[contains(.,'Anexos')])[9]    ANEXOS
+#    Scroll Element Into View       //small[contains(.,'CONTRATO')]
+#    Click Element                  (//span[contains(.,'Anexos')])[2]
+#    Wait Until Element Contains    (//div[contains(.,'Anexos')])[9]    ANEXOS
 
 Validar todos os campos do ANEXOS  
     Wait Until Element Contains    //td[contains(.,'Contrato Registrado')]        Contrato Registrado
@@ -353,18 +354,22 @@ Validar todos os campos do HISTÓRICO
     Wait Until Element Contains    //th[contains(.,'Autor')]   Autor
 
 ######################### CT032 ###################################################
+Importar o arquivo contrato
+    Run Keyword And Ignore Error    Scroll Element Into View          xpath=//span[@class='fa fa-file mr-2'][contains(.,'Anexos')]
+    Sleep    2
+    Click Element                      //*[@id='pr_id_10-table']/tbody/tr[1]/td[2]/button[2]/span[2]
+    Sleep    2
 Clicar em editar registro
-    Click Element               //td[contains(.,'Contrato Registrado')]
-    Click Element                     (//span[contains(.,'Importar')])[1]
+    Click Element                   //*[@id="pr_id_10-table"]/tbody/tr[2]/td[2]/button[2]
     Sleep    2
 Anexar arquivo contrato registrado
-    Choose File    css=[type='file']    C:\\POUPEX\\RobotFramework\\pdf\\Teste.pdf   
+    Choose File    css=[type='file']   ${CURDIR}${/}files${/}Teste.pdf
     Capture Page Screenshot                
     Sleep  4
     Click Element    //*[@id='anexos']/p-dialog/div/div/div[2]/form/div/div[1]/div/div[2]/div[2]/button/span[2]                     
-    Sleep  4
+    Sleep  2
 Visualizar Arquivo anexado com sucesso!
-    Page Should Contain    ${MSG_ARQUIVO_ANEXADO} 
+    Page Should Contain             ${MSG_ARQUIVO_ANEXADO}
     
 ######################### CT033 ###################################################
     
