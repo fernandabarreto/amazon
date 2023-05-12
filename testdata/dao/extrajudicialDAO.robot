@@ -251,16 +251,61 @@ Validar todos os campos do DADOS FINANCEIROS A RENEGOCIAR
     Wait Until Element Contains    //label[contains(.,'Dias atraso')]             DIAS ATRASO
 
 ######################### CT024 ####################################################
+Validar o campo ENDEREÇO DE AVISO
+    Click Element                  //small[contains(.,'CONTRATO')]
+    Scroll Element Into View       //small[contains(.,'CONTRATO')]
+    Click Element                  (//span[contains(.,'Endereço Aviso')])[2] 
+    Wait Until Element Contains    (//div[contains(.,'Endereço de Aviso')])[7]    ENDEREÇO DE AVISO
+
+Validar todos os campos do ENDEREÇO DE AVISO
+    Wait Until Element Contains    (//label[contains(.,'Logradouro')])[1]    LOGRADOURO
+    Wait Until Element Contains    (//label[contains(.,'Cidade')])[1]        CIDADE
+    Wait Until Element Contains    (//label[contains(.,'Bairro')])[1]        BAIRRO
+    Wait Until Element Contains    (//label[contains(.,'CEP')])[1]           CEP
+    Wait Until Element Contains    (//label[contains(.,'UF')])[1]            UF
 
 ######################### CT025 ####################################################
+Validar o campo ENDEREÇO DO IMÓVEL
+    Click Element                  //small[contains(.,'CONTRATO')]
+    Scroll Element Into View       //small[contains(.,'CONTRATO')]
+    Click Element                  (//span[contains(.,'Endereço Imóvel')])[2]
+    Wait Until Element Contains    (//div[contains(.,'Endereço do Imóvel')])[7]   ENDEREÇO DO IMÓVEL
+Validar todos os campos do ENDEREÇO DO IMÓVEL
+    Wait Until Element Contains    (//label[contains(.,'Logradouro')])[2]    LOGRADOURO
+    Wait Until Element Contains    (//label[contains(.,'Cidade')])[2]        CIDADE
+    Wait Until Element Contains    (//label[contains(.,'Bairro')])[2]        BAIRRO
+    Wait Until Element Contains    (//label[contains(.,'CEP')])[2]           CEP
+    Wait Until Element Contains    (//label[contains(.,'UF')])[2]            UF
 
 ######################### CT026 ####################################################
+Validar o campo VARIÁVEIS DE RISCO
+    Click Element                  //small[contains(.,'CONTRATO')]
+    Scroll Element Into View       //small[contains(.,'CONTRATO')]
+    Click Element                  (//span[contains(.,'Variáveis de Risco')])[2]
+    Wait Until Element Contains    (//div[contains(.,'Variáveis de Risco')])[9]    VARIÁVEIS DE RISCO
+
+Validar todos os campos do VARIÁVEIS DE RISCO
+    Wait Until Element Contains    //label[contains(.,'Nível de Risco')]       NÍVEL DE RISCO
+    Wait Until Element Contains    //label[contains(.,'Valor da RA')]          VALOR DA RA
+    Wait Until Element Contains    //label[contains(.,'Valor da Provisão')]    VALOR DA PROVISÃO
+    Wait Until Element Contains    //label[contains(.,'Valor da PDD')]         VALOR DA PDD
+    Wait Until Element Contains    //label[contains(.,'Desequilibrado')]       DESEQUILIBRADO
+
 
 ######################### CT027 ####################################################
+Validar o campo DADOS DO CARTÓRIO
+    Click Element                  //small[contains(.,'CONTRATO')]
+    Scroll Element Into View       //small[contains(.,'CONTRATO')]
+    Click Element                  (//span[contains(.,'Dados do Cartório')])[2]
+    Wait Until Element Contains    (//div[contains(.,'Dados do Cartório')])[9]   DADOS DO CARTÓRIO
+
+Validar todos os campos do DADOS DO CARTÓRIO
+    Wait Until Element Contains    (//label[@class='block'])[2]    CÓD. CARTÓRIO (CNS)
+    Wait Until Element Contains    (//label[@class='block'])[3]    NOME CARTÓRIO
+    Wait Until Element Contains    (//label[@class='block'])[4]    UF CARTÓRIO
+    Wait Until Element Contains    (//label[@class='block'])[5]    MATRÍCULA
 
 ######################### CT028 ####################################################
-
-######################### CT029 ####################################################
 Validar o campo ANEXOS  
     Click Element                  //small[contains(.,'CONTRATO')]
     Scroll Element Into View       //small[contains(.,'CONTRATO')]
@@ -275,14 +320,39 @@ Validar todos os campos do ANEXOS
     Wait Until Element Contains    //td[contains(.,'Laudo de Avaliação')]         Laudo de Avaliação
 
 
-
+######################### CT029 ####################################################
+Validar o campo SITUAÇÕES ESPECIAIS
+    Click Element                  //small[contains(.,'CONTRATO')]
+    Scroll Element Into View       //small[contains(.,'CONTRATO')]
+    Click Element                  //span[@class='text-sm'][contains(.,'Situações Especiais')]
+    Wait Until Element Contains    (//div[contains(.,'Situações Especiais')])[9]   SITUAÇÕES ESPECIAIS
+    
 ######################### CT030 ####################################################
+Validar o campo PARTICIPANTES
+    Click Element                  //small[contains(.,'CONTRATO')]
+    Scroll Element Into View       //small[contains(.,'CONTRATO')]
+    Click Element                  (//span[contains(.,'Participantes')])[2]
+    Wait Until Element Contains    (//div[contains(.,'Participantes')])[9]    PARTICIPANTES
+Validar todos os campos do PARTICIPANTES
+    Wait Until Element Contains    //th[contains(.,'CPF/CNPJ')]          CPF/CNPJ
+    Wait Until Element Contains    //th[contains(.,'Nome')]              Nome
+    Wait Until Element Contains    //th[contains(.,'Dt. Nascimento')]    Dt. Nascimento
+    Wait Until Element Contains    //th[contains(.,'Tipo')]              Tipo
+    Wait Until Element Contains    //th[contains(.,'% Parti.')]           % Parti.
 
 ######################### CT031 ####################################################
+Validar o campo HISTÓRICO
+    Click Element                  //small[contains(.,'CONTRATO')]
+    Scroll Element Into View       //small[contains(.,'CONTRATO')]
+    Click Element                  //span[@class='text-sm'][contains(.,'Histórico')]
+    Wait Until Element Contains    (//div[contains(.,'Histórico')])[9]   HISTÓRICO
+
+Validar todos os campos do HISTÓRICO
+    Wait Until Element Contains    //th[contains(.,'Data')]   Data
+    Wait Until Element Contains    //th[contains(.,'Ação')]    Ação    
+    Wait Until Element Contains    //th[contains(.,'Autor')]   Autor
 
 ######################### CT032 ###################################################
-
-######################### CT033 ###################################################
 Clicar em editar registro
     Click Element               //td[contains(.,'Contrato Registrado')]
     Click Element                     (//span[contains(.,'Importar')])[1]
@@ -294,11 +364,13 @@ Anexar arquivo contrato registrado
     Click Element    //*[@id='anexos']/p-dialog/div/div/div[2]/form/div/div[1]/div/div[2]/div[2]/button/span[2]                     
     Sleep  4
 Visualizar Arquivo anexado com sucesso!
-    Page Should Contain    Arquivo anexado com sucesso!
+    Page Should Contain    ${MSG_ARQUIVO_ANEXADO} 
+    
+######################### CT033 ###################################################
     
     
 
-
+    
 
 
 
