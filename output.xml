@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 5.0.1 (Python 3.10.7 on win32)" generated="20230512 16:07:13.474" rpa="false" schemaversion="3">
+<suite id="s1" name="Extrajudicial-Robot" source="D:\Robot Framework\workspace\extrajudicial-robot">
+<suite id="s1-s1" name="Testcase" source="D:\Robot Framework\workspace\extrajudicial-robot\testcase">
+<suite id="s1-s1-s1" name="perfilAnalista" source="D:\Robot Framework\workspace\extrajudicial-robot\testcase\perfilAnalista">
+<suite id="s1-s1-s1-s1" name="Analista" source="D:\Robot Framework\workspace\extrajudicial-robot\testcase\perfilAnalista\analista.robot">
+<test id="s1-s1-s1-s1-t1" name=" CT032 – Visualizar a importação dos arquivos do campo de ANEXOS" line="305">
+<kw name="Abrir navegador" library="global" type="SETUP">
+<kw name="Open Browser" library="SeleniumLibrary">
+<arg>https://extrajudicialhomologa.hml.cloud.poupex/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<msg timestamp="20230512 16:07:13.775" level="INFO">Opening browser 'chrome' to base url 'https://extrajudicialhomologa.hml.cloud.poupex/'.</msg>
+<status status="PASS" starttime="20230512 16:07:13.774" endtime="20230512 16:07:16.398"/>
+</kw>
+<kw name="Maximize Browser Window" library="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" starttime="20230512 16:07:16.398" endtime="20230512 16:07:16.511"/>
+</kw>
+<kw name="Set Selenium Speed" library="SeleniumLibrary">
+<arg>0.4s</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" starttime="20230512 16:07:16.511" endtime="20230512 16:07:16.512"/>
+</kw>
+<status status="PASS" starttime="20230512 16:07:13.774" endtime="20230512 16:07:16.512"/>
+</kw>
+<kw name="Dado que eu acesse a URL do Sistema de Execução Extrajudicial" library="extrajudicialService">
+<kw name=" Validar URL" library="extrajudicialDAO">
+<kw name="Sleep" library="BuiltIn">
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20230512 16:07:19.525" level="INFO">Slept 3 seconds</msg>
+<status status="PASS" starttime="20230512 16:07:16.512" endtime="20230512 16:07:19.525"/>
+</kw>
+<kw name="Location Should Be" library="SeleniumLibrary">
+<arg>${URL_F5}</arg>
+<doc>Verifies that the current URL is exactly ``url``.</doc>
+<msg timestamp="20230512 16:07:19.939" level="INFO">Current location is 'https://hmlsso.poupex.com.br/my.policy'.</msg>
+<status status="PASS" starttime="20230512 16:07:19.525" endtime="20230512 16:07:19.939"/>
+</kw>
+<status status="PASS" starttime="20230512 16:07:16.512" endtime="20230512 16:07:19.939"/>
+</kw>
+<status status="PASS" starttime="20230512 16:07:16.512" endtime="20230512 16:07:19.939"/>
+</kw>
+<kw name="Quando acessar o módulo Execução Extrajudicial" library="extrajudicialService">
+<kw name=" Inserir o cpf do perfil analista" library="extrajudicialDAO">
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${INPUT_CPF_DO_USUÁRIO}</arg>
+<arg>${CPF_DO_ANALISTA}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20230512 16:07:19.939" level="INFO">Typing text '71225919134' into text field 'id:cpf'.</msg>
+<status status="PASS" starttime="20230512 16:07:19.939" endtime="20230512 16:07:21.235"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${BUTTON_LOGIN_ENTRAR}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20230512 16:07:21.235" level="INFO">Clicking element 'css:button[value='Entrar']'.</msg>
+<status status="PASS" starttime="20230512 16:07:21.235" endtime="20230512 16:07:22.896"/>
+</kw>
+<status status="PASS" starttime="20230512 16:07:19.939" endtime="20230512 16:07:22.896"/>
+</kw>
+<kw name="Acessar o módulo Execução Extrajudicial" library="extrajudicialDAO">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${MODULO_EXECUCAO_EXTRAJUDICIAL}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20230512 16:07:22.897" endtime="20230512 16:07:25.006"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${MODULO_EXECUCAO_EXTRAJUDICIAL}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20230512 16:07:25.006" level="INFO">Clicking element '//span[@id='pr_id_6_label']'.</msg>
+<status status="PASS" starttime="20230512 16:07:25.006" endtime="20230512 16:07:25.864"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${MODULO_EXECUCAO_EXTRAJUDICIAL}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20230512 16:07:25.864" level="INFO">Clicking element '//span[@id='pr_id_6_label']'.</msg>
+<status status="PASS" starttime="20230512 16:07:25.864" endtime="20230512 16:07:26.710"/>
+</kw>
+<status status="PASS" starttime="20230512 16:07:22.896" endtime="20230512 16:07:26.710"/>
+</kw>
+<status status="PASS" starttime="20230512 16:07:19.939" endtime="20230512 16:07:26.710"/>
+</kw>
+<kw name="E acionar o menu Contratos" library="extrajudicialService">
+<kw name="Clicar no módulo Contratos" library="extrajudicialDAO">
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${MENU_CONTRATOS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20230512 16:07:26.710" level="INFO">Clicking element '(//span[contains(.,'Contratos')])[1]'.</msg>
+<status status="PASS" starttime="20230512 16:07:26.710" endtime="20230512 16:07:27.556"/>
+</kw>
+<status status="PASS" starttime="20230512 16:07:26.710" endtime="20230512 16:07:27.556"/>
+</kw>
+<status status="PASS" starttime="20230512 16:07:26.710" endtime="20230512 16:07:27.556"/>
+</kw>
+<kw name="E incluir no campo de pesquisa Situação Especial a opção Execução Extrajudicial" library="extrajudicialService">
+<kw name="Incluir Situação Especial Execução Extrajudicial" library="extrajudicialDAO">
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>//span[contains(.,'Todas as situações')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20230512 16:07:27.556" level="INFO">Clicking element '//span[contains(.,'Todas as situações')]'.</msg>
+<status status="PASS" starttime="20230512 16:07:27.556" endtime="20230512 16:07:28.432"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>(//span[contains(.,'Execução Extrajudicial')])[2]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20230512 16:07:28.432" level="INFO">Clicking element '(//span[contains(.,'Execução Extrajudicial')])[2]'.</msg>
+<status status="PASS" starttime="20230512 16:07:28.432" endtime="20230512 16:07:29.292"/>
+</kw>
+<status status="PASS" starttime="20230512 16:07:27.556" endtime="20230512 16:07:29.292"/>
+</kw>
+<status status="PASS" starttime="20230512 16:07:27.556" endtime="20230512 16:07:29.292"/>
+</kw>
+<kw name="E incluir no campo de pesquisa Status do Contrato a opção Em análise" library="extrajudicialService">
+<kw name="Incluir Status do contrato Em análise" library="extrajudicialDAO">
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>//span[contains(.,'Todos os status')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20230512 16:07:29.292" level="INFO">Clicking element '//span[contains(.,'Todos os status')]'.</msg>
+<status status="PASS" starttime="20230512 16:07:29.292" endtime="20230512 16:07:30.147"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>(//span[contains(.,'Em análise')])[1]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20230512 16:07:30.147" level="INFO">Clicking element '(//span[contains(.,'Em análise')])[1]'.</msg>
+<status status="PASS" starttime="20230512 16:07:30.147" endtime="20230512 16:07:30.992"/>
+</kw>
+<status status="PASS" starttime="20230512 16:07:29.292" endtime="20230512 16:07:30.992"/>
+</kw>
+<status status="PASS" starttime="20230512 16:07:29.292" endtime="20230512 16:07:30.992"/>
+</kw>
+<kw name="E acionar o botão Pesquisar" library="extrajudicialService">
+<kw name="Clicar no botão pesquisar" library="extrajudicialDAO">
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${BUTTON_PESQUISAR}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20230512 16:07:30.992" level="INFO">Clicking element '//button[@label='Pesquisar'][contains(.,'Pesquisar')]'.</msg>
+<status status="PASS" starttime="20230512 16:07:30.992" endtime="20230512 16:07:31.857"/>
+</kw>
+<status status="PASS" starttime="20230512 16:07:30.992" endtime="20230512 16:07:31.857"/>
+</kw>
+<status status="PASS" starttime="20230512 16:07:30.992" endtime="20230512 16:07:31.857"/>
+</kw>
+<kw name="E selecionar o contrato pesquisado" library="extrajudicialService">
+<kw name="Clicar no botão de seleção de contrato" library="extrajudicialDAO">
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${BUTTON_DETALHAMENTO_DE_CONTRATO}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20230512 16:07:31.857" level="INFO">Clicking element '//span[contains(@class,'p-button-icon pi pi-pencil')]'.</msg>
+<status status="PASS" starttime="20230512 16:07:31.857" endtime="20230512 16:07:32.745"/>
+</kw>
+<status status="PASS" starttime="20230512 16:07:31.857" endtime="20230512 16:07:32.745"/>
+</kw>
+<status status="PASS" starttime="20230512 16:07:31.857" endtime="20230512 16:07:32.745"/>
+</kw>
+<kw name="E acionar o botao importar" library="extrajudicialService">
+<kw name="Importar o arquivo contrato" library="extrajudicialDAO">
+<kw name="Run Keyword And Ignore Error" library="BuiltIn">
+<arg>Scroll Element Into View</arg>
+<arg>xpath=//span[@class='fa fa-file mr-2'][contains(.,'Anexos')]</arg>
+<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
+<kw name="Scroll Element Into View" library="SeleniumLibrary">
+<arg>xpath=//span[@class='fa fa-file mr-2'][contains(.,'Anexos')]</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<msg timestamp="20230512 16:07:33.823" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-75.png"&gt;&lt;img src="selenium-screenshot-75.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg timestamp="20230512 16:07:33.823" level="FAIL">Element with locator 'xpath=//span[@class='fa fa-file mr-2'][contains(.,'Anexos')]' not found.</msg>
+<status status="FAIL" starttime="20230512 16:07:32.746" endtime="20230512 16:07:33.823"/>
+</kw>
+<status status="PASS" starttime="20230512 16:07:32.746" endtime="20230512 16:07:33.823"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20230512 16:07:35.832" level="INFO">Slept 2 seconds</msg>
+<status status="PASS" starttime="20230512 16:07:33.823" endtime="20230512 16:07:35.832"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>//*[@id='pr_id_10-table']/tbody/tr[1]/td[2]/button[2]/span[2]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20230512 16:07:35.832" level="INFO">Clicking element '//*[@id='pr_id_10-table']/tbody/tr[1]/td[2]/button[2]/span[2]'.</msg>
+<status status="PASS" starttime="20230512 16:07:35.832" endtime="20230512 16:07:36.700"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20230512 16:07:38.702" level="INFO">Slept 2 seconds</msg>
+<status status="PASS" starttime="20230512 16:07:36.700" endtime="20230512 16:07:38.702"/>
+</kw>
+<status status="PASS" starttime="20230512 16:07:32.746" endtime="20230512 16:07:38.702"/>
+</kw>
+<status status="PASS" starttime="20230512 16:07:32.746" endtime="20230512 16:07:38.702"/>
+</kw>
+<kw name="E realizar a importação do arquivo pdf do campo Contrato Registrado" library="extrajudicialService">
+<kw name="Anexar arquivo contrato registrado" library="extrajudicialDAO">
+<kw name="Choose File" library="SeleniumLibrary">
+<arg>css=[type='file']</arg>
+<arg>D:\\Robot Framework\\workspace\\extrajudicial-robot\\testdata\\dao${/}files${/}Teste.pdf</arg>
+<doc>Inputs the ``file_path`` into the file input field ``locator``.</doc>
+<msg timestamp="20230512 16:07:38.702" level="INFO">Sending D:\Robot Framework\workspace\extrajudicial-robot\testdata\dao\files\Teste.pdf to browser.</msg>
+<status status="PASS" starttime="20230512 16:07:38.702" endtime="20230512 16:07:39.589"/>
+</kw>
+<kw name="Capture Page Screenshot" library="SeleniumLibrary">
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<msg timestamp="20230512 16:07:40.141" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-76.png"&gt;&lt;img src="selenium-screenshot-76.png" width="800px"&gt;&lt;/a&gt;</msg>
+<status status="PASS" starttime="20230512 16:07:39.590" endtime="20230512 16:07:40.141"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>4</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20230512 16:07:44.145" level="INFO">Slept 4 seconds</msg>
+<status status="PASS" starttime="20230512 16:07:40.141" endtime="20230512 16:07:44.145"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>//*[@id='anexos']/p-dialog/div/div/div[2]/form/div/div[1]/div/div[2]/div[2]/button/span[2]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20230512 16:07:44.145" level="INFO">Clicking element '//*[@id='anexos']/p-dialog/div/div/div[2]/form/div/div[1]/div/div[2]/div[2]/button/span[2]'.</msg>
+<status status="PASS" starttime="20230512 16:07:44.145" endtime="20230512 16:07:45.007"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20230512 16:07:47.008" level="INFO">Slept 2 seconds</msg>
+<status status="PASS" starttime="20230512 16:07:45.007" endtime="20230512 16:07:47.008"/>
+</kw>
+<status status="PASS" starttime="20230512 16:07:38.702" endtime="20230512 16:07:47.008"/>
+</kw>
+<status status="PASS" starttime="20230512 16:07:38.702" endtime="20230512 16:07:47.008"/>
+</kw>
+<kw name="Então o sistema exibe a mensagem Arquivo anexado com sucesso!" library="extrajudicialService">
+<kw name="Visualizar Arquivo anexado com sucesso!" library="extrajudicialDAO">
+<kw name="Page Should Contain" library="SeleniumLibrary">
+<arg>${MSG_ARQUIVO_ANEXADO}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<msg timestamp="20230512 16:07:47.824" level="INFO">Current page contains text 'Arquivo anexado com sucesso!'.</msg>
+<status status="PASS" starttime="20230512 16:07:47.008" endtime="20230512 16:07:47.824"/>
+</kw>
+<status status="PASS" starttime="20230512 16:07:47.008" endtime="20230512 16:07:47.824"/>
+</kw>
+<status status="PASS" starttime="20230512 16:07:47.008" endtime="20230512 16:07:47.824"/>
+</kw>
+<kw name=" Fechar navegador" library="global" type="TEARDOWN">
+<kw name="Set Selenium Speed" library="SeleniumLibrary">
+<arg>0.4s</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" starttime="20230512 16:07:47.824" endtime="20230512 16:07:47.824"/>
+</kw>
+<kw name="Capture Page Screenshot" library="SeleniumLibrary">
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<msg timestamp="20230512 16:07:48.346" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-77.png"&gt;&lt;img src="selenium-screenshot-77.png" width="800px"&gt;&lt;/a&gt;</msg>
+<status status="PASS" starttime="20230512 16:07:47.824" endtime="20230512 16:07:48.346"/>
+</kw>
+<kw name="Close Browser" library="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" starttime="20230512 16:07:48.346" endtime="20230512 16:07:50.867"/>
+</kw>
+<status status="PASS" starttime="20230512 16:07:47.824" endtime="20230512 16:07:50.867"/>
+</kw>
+<tag>detalhamento_importacao_anexos</tag>
+<status status="PASS" starttime="20230512 16:07:13.773" endtime="20230512 16:07:50.867"/>
+</test>
+<status status="PASS" starttime="20230512 16:07:13.500" endtime="20230512 16:07:50.867"/>
+</suite>
+<status status="PASS" starttime="20230512 16:07:13.498" endtime="20230512 16:07:50.867"/>
+</suite>
+<status status="PASS" starttime="20230512 16:07:13.496" endtime="20230512 16:07:50.867"/>
+</suite>
+<status status="PASS" starttime="20230512 16:07:13.476" endtime="20230512 16:07:50.867"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">detalhamento_importacao_anexos</stat>
+</tag>
+<suite>
+<stat pass="1" fail="0" skip="0" id="s1" name="Extrajudicial-Robot">Extrajudicial-Robot</stat>
+<stat pass="1" fail="0" skip="0" id="s1-s1" name="Testcase">Extrajudicial-Robot.Testcase</stat>
+<stat pass="1" fail="0" skip="0" id="s1-s1-s1" name="perfilAnalista">Extrajudicial-Robot.Testcase.perfilAnalista</stat>
+<stat pass="1" fail="0" skip="0" id="s1-s1-s1-s1" name="Analista">Extrajudicial-Robot.Testcase.perfilAnalista.Analista</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
