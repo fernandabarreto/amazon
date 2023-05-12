@@ -180,30 +180,51 @@ E visualizar no detalhamento do contrato o campo DADOS FINANCEIROS A RENEGOCIAR
 Então o sistema exibe os campos DATA DE REFERÊNCIA, SALDO DEVEDOR TEÓRICO,CORREÇÃO PRO RATA,JUROS PRO RATA,FGTS,SUB-TOTAL,TOTAL ATRASO,TOTAL DA DÍVIDA,QTDE. ATRASO, DIAS ATRASO
     Validar todos os campos do DADOS FINANCEIROS A RENEGOCIAR
 
-
 ######################### CT024 ####################################################
+E visualizar no detalhamento do contrato o campo ENDEREÇO DE AVISO
+    Validar o campo ENDEREÇO DE AVISO
+Então o sistema exibe todos os campos do ENDEREÇO DE AVISO
+    Validar todos os campos do ENDEREÇO DE AVISO 
 
 ######################### CT025 ####################################################
+E visualizar no detalhamento do contrato o campo ENDEREÇO DO IMÓVEL
+    Validar o campo ENDEREÇO DO IMÓVEL
+Então o sistema exibe os campos LOGRADOURO, CIDADE,BAIRRO,CEP,UF
+    Validar todos os campos do ENDEREÇO DO IMÓVEL
 
 ######################### CT026 ####################################################
+E visualizar no detalhamento do contrato o campo VARIÁVEIS DE RISCO
+    Validar o campo VARIÁVEIS DE RISCO
+Então o sistema exibe os campos NÍVEL DE RISCO,VALOR DA RA,VALOR DA PROVISÃO,VALOR DA PDD,DESEQUILIBRADO
+    Validar todos os campos do VARIÁVEIS DE RISCO
 
 ######################### CT027 ####################################################
+E visualizar no detalhamento do contrato o campo DADOS DO CARTÓRIO
+    Validar o campo DADOS DO CARTÓRIO
+Então o sistema exibe os campos CÓD. CARTÓRIO (CNS),NOME CARTÓRIO,UF CARTÓRIO e MATRÍCULA
+    Validar todos os campos do DADOS DO CARTÓRIO
 
 ######################### CT028 ####################################################
-
-######################### CT029 ####################################################
 E visualizar no detalhamento do contrato o campo ANEXOS 
     Validar o campo ANEXOS 
 Então o sistema exibe os campos CONTRATO REGISTRADO, FICHA DE MATRÍCULA, FICHA MATRÍCULA GARAGEM,PLANILHA DE DÉBITO e LAUDO DE AVALIAÇÃO
     Validar todos os campos do ANEXOS
 
+######################### CT029 ####################################################
+Então o sistema exibe, no detalhamento, o campo SITUAÇÕES ESPECIAIS
+    Validar o campo SITUAÇÕES ESPECIAIS   
+
 ######################### CT030 ####################################################
-
-######################### CT031 ####################################################
-
+E visualizar no detalhamento do contrato o campo PARTICIPANTES
+    Validar o campo PARTICIPANTES
+Então o sistema exibe os campos CPF/CNPJ,Nome,Dt. Nascimento,Tipo e % Parti
+    Validar todos os campos do PARTICIPANTES
+######################### CT031 ###################################################
+E visualizar no detalhamento do contrato o campo HISTÓRICO
+    Validar o campo HISTÓRICO
+Então o sistema exibe os campos Data , Ação e Autor
+    Validar todos os campos do HISTÓRICO
 ######################### CT032 ###################################################
-
-######################### CT033 ###################################################
 E selecionar Contrato Registrado para editar
     Clicar em editar registro
 
@@ -211,6 +232,8 @@ E realizar a importação do arquivo pdf do campo Contrato Registrado
     Anexar arquivo contrato registrado
 Então o sistema exibe a mensagem Arquivo anexado com sucesso!
     Visualizar Arquivo anexado com sucesso!
+
+######################### CT033 ###################################################
 
 
 

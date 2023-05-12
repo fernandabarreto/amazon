@@ -96,14 +96,14 @@ CT011 – Visualizar pesquisa de contratos por filial FHE
     E acionar o botão Pesquisar
     Então o sistema exibe no resultado da pesquisa somente os contratos Filial FHE
 
-CT012 – Visualizar pesquisa de contratos por filial FHE/POUPEX
- 	[Tags]        pesquisa_filial_FHE_POUPEX 
-    Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-    Quando acessar o módulo Execução Extrajudicial
-    E acionar o menu Contratos
-    E incluir no campo de pesquisa Filial a opção FHE/POUPEX
-    E acionar o botão Pesquisar
-    Então o sistema exibe no resultado da pesquisa somente os contratos Filial FHE/POUPEX
+# CT012 – Visualizar pesquisa de contratos por filial FHE/POUPEX
+#  	[Tags]        pesquisa_filial_FHE_POUPEX 
+#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
+#     Quando acessar o módulo Execução Extrajudicial
+#     E acionar o menu Contratos
+#     E incluir no campo de pesquisa Filial a opção FHE/POUPEX
+#     E acionar o botão Pesquisar
+#     Então o sistema exibe no resultado da pesquisa somente os contratos Filial FHE/POUPEX
 
 CT013 – Visualizar pesquisa de contratos por Situação Especial Execução Extrajudicial
  	[Tags]        pesquisa_situaçaoespecial_Execução Extrajudicial
@@ -215,77 +215,51 @@ CT023– Visualizar, no detalhamento do contrato, o campo DADOS FINANCEIROS A RE
     E visualizar no detalhamento do contrato o campo DADOS FINANCEIROS A RENEGOCIAR
     Então o sistema exibe os campos DATA DE REFERÊNCIA, SALDO DEVEDOR TEÓRICO,CORREÇÃO PRO RATA,JUROS PRO RATA,FGTS,SUB-TOTAL,TOTAL ATRASO,TOTAL DA DÍVIDA,QTDE. ATRASO, DIAS ATRASO
 
+CT024 – Visualizar, no detalhamento do contrato, o campo ENDEREÇO DE AVISO
+	[Tags]       detalhamento_ endereço_aviso
+    Dado que eu acesse a URL do Sistema de Execução Extrajudicial
+    Quando acessar o módulo Execução Extrajudicial
+    E acionar o menu Contratos
+    E incluir no campo de pesquisa CONTRATO o número de um contrato
+    E acionar o botão Pesquisar
+    E selecionar o contrato pesquisado
+    E visualizar no detalhamento do contrato o campo ENDEREÇO DE AVISO
+    Então o sistema exibe todos os campos do ENDEREÇO DE AVISO
 
-# CT024– Visualizar, no detalhamento do contrato, o campo Dados Financeiros a Renegociar
-# 	[Tags]       detalhamento_ dados_financeiros_a_renegociar _analista
-#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
-#     E acionar o menu Contratos
-#     E incluir no campo de pesquisa Contrato o número do contrato desejado (0100029852707)
-#     E acionar o botão “Pesquisar”
-#     E selecionar o contrato
-#     Então o sistema exibe no detalhamento do contrato o campo Dados Financeiros a Renegociar
+CT025 – Visualizar, no detalhamento do contrato, o campo ENDEREÇO DO IMÓVEL
+	[Tags]       detalhamento_ endereço_imovel
+    Dado que eu acesse a URL do Sistema de Execução Extrajudicial
+    Quando acessar o módulo Execução Extrajudicial
+    E acionar o menu Contratos
+    E incluir no campo de pesquisa CONTRATO o número de um contrato
+    E acionar o botão Pesquisar
+    E selecionar o contrato pesquisado
+    E visualizar no detalhamento do contrato o campo ENDEREÇO DO IMÓVEL
+    Então o sistema exibe os campos LOGRADOURO, CIDADE,BAIRRO,CEP,UF
 
-# CT025 – Visualizar, no detalhamento do contrato, o campo Endereço de Aviso
-# 	[Tags]       detalhamento_ endereço_de_aviso _analista
-#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
-#     E acionar o menu Contratos
-#     E incluir no campo de pesquisa Contrato o número do contrato desejado (0100029852707)
-#     E acionar o botão “Pesquisar”
-#     E selecionar o contrato
-#     Então o sistema exibe no detalhamento do contrato o campo Endereço de Aviso
+CT026 – Visualizar, no detalhamento do contrato, o campo VARIÁVEIS DE RISCO
+	[Tags]       detalhamento_ variaveis_risco
+    Dado que eu acesse a URL do Sistema de Execução Extrajudicial
+    Quando acessar o módulo Execução Extrajudicial
+    E acionar o menu Contratos
+    E incluir no campo de pesquisa CONTRATO o número de um contrato
+    E acionar o botão Pesquisar
+    E selecionar o contrato pesquisado
+    E visualizar no detalhamento do contrato o campo VARIÁVEIS DE RISCO
+    Então o sistema exibe os campos NÍVEL DE RISCO,VALOR DA RA,VALOR DA PROVISÃO,VALOR DA PDD,DESEQUILIBRADO
 
-# CT026 – Visualizar, no detalhamento do contrato, o campo Endereço do Imóvel
-# 	[Tags]       detalhamento_ endereço_do_imovel_analista
-#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
-#     E acionar o menu Contratos
-#     E incluir no campo de pesquisa Contrato o número do contrato desejado (0100029852707)
-#     E acionar o botão “Pesquisar”
-#     E selecionar o contrato
-#     Então o sistema exibe no detalhamento do contrato o campo Endereço do Imóvel
+CT027 – Visualizar, no detalhamento do contrato, o campo DADOS DO CARTÓRIO
+	[Tags]       detalhamento_dados_cartorio
+    Dado que eu acesse a URL do Sistema de Execução Extrajudicial
+    Quando acessar o módulo Execução Extrajudicial
+    E acionar o menu Contratos
+    E incluir no campo de pesquisa CONTRATO o número de um contrato
+    E acionar o botão Pesquisar
+    E selecionar o contrato pesquisado
+    E visualizar no detalhamento do contrato o campo DADOS DO CARTÓRIO
+    Então o sistema exibe os campos CÓD. CARTÓRIO (CNS),NOME CARTÓRIO,UF CARTÓRIO e MATRÍCULA
 
-# CT027 – Visualizar, no detalhamento do contrato, o campo Variáveis de Risco
-# 	[Tags]       detalhamento_ variaveis_de_risco_analista
-#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
-#     E acionar o menu Contratos
-#     E incluir no campo de pesquisa Contrato o número do contrato desejado (0100029852707)
-#     E acionar o botão “Pesquisar”
-#     E selecionar o contrato
-#     Então o sistema exibe no detalhamento do contrato o campo Variáveis de Risco
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# CT028 – Visualizar, no detalhamento do contrato, o campo Dados do Cartório
-# 	[Tags]       detalhamento_ dados_do_cartorio_analista
-#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
-#     E acionar o menu Contratos
-#     E incluir no campo de pesquisa Contrato o número do contrato desejado (0100029852707)
-#     E acionar o botão “Pesquisar”
-#     E selecionar o contrato
-#     Então o sistema exibe no detalhamento do contrato o campo Dados do Cartório
-
-CT029 – Visualizar o campo ANEXOS
+CT028 – Visualizar, no detalhamento do contrato, o campo ANEXOS
 	[Tags]       detalhamento_ anexos
     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
     Quando acessar o módulo Execução Extrajudicial
@@ -296,50 +270,51 @@ CT029 – Visualizar o campo ANEXOS
     E visualizar no detalhamento do contrato o campo ANEXOS  
     Então o sistema exibe os campos CONTRATO REGISTRADO, FICHA DE MATRÍCULA, FICHA MATRÍCULA GARAGEM,PLANILHA DE DÉBITO e LAUDO DE AVALIAÇÃO
 
-
-# CT030 – Visualizar, no detalhamento do contrato, o campo Situações Especiais
-# 	[Tags]       detalhamento_ situaçoes_especiais _analista
-#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
-#     E acionar o menu Contratos
-#     E incluir no campo de pesquisa Contrato o número do contrato desejado (0100029852707)
-#     E acionar o botão “Pesquisar”
-#     E selecionar o contrato
-#     Então o sistema exibe no detalhamento do contrato o campo Situações Especiais
-
-# CT031– Visualizar, no detalhamento do contrato, o campo Participantes
-# 	[Tags]       detalhamento_ participantes_analista
-#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
-#     E acionar o menu Contratos
-#     E incluir no campo de pesquisa Contrato o número do contrato desejado (0100029852707)
-#     E acionar o botão “Pesquisar”
-#     E selecionar o contrato
-#     Então o sistema exibe no detalhamento do contrato o campo Participantes
-
-
-# CT032 – Visualizar, no detalhamento do contrato, o campo Histórico
-# 	[Tags]       detalhamento_historico
-#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
-#     Quando acessar o módulo “Execução Extrajudicial”
-#     E acionar o menu Contratos
-#     E incluir no campo de pesquisa Contrato o número do contrato desejado (0100029852707)
-#     E acionar o botão “Pesquisar”
-#     E selecionar o contrato
-#     Então o sistema exibe no detalhamento do contrato o campo Histórico
-
-CT033 – Visualizar a importação dos arquivos do campo de ANEXOS
-	[Tags]       detalhamento_importacao_anexos
+CT029 – Visualizar, no detalhamento do contrato, o campo SITUAÇÕES ESPECIAIS
+	[Tags]       detalhamento_ situaçoes_especiais
     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
     Quando acessar o módulo Execução Extrajudicial
     E acionar o menu Contratos
     E incluir no campo de pesquisa CONTRATO o número de um contrato
     E acionar o botão Pesquisar
     E selecionar o contrato pesquisado
-    E visualizar no detalhamento do contrato o campo ANEXOS 
-    E selecionar Contrato Registrado para editar
-    E realizar a importação do arquivo pdf do campo Contrato Registrado
-    Então o sistema exibe a mensagem Arquivo anexado com sucesso!
+    Então o sistema exibe, no detalhamento, o campo SITUAÇÕES ESPECIAIS   
+
+# CT030– Visualizar, no detalhamento do contrato, o campo PARTICIPANTES
+# 	[Tags]       detalhamento_ participantes
+#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
+#     Quando acessar o módulo Execução Extrajudicial
+#     E acionar o menu Contratos
+#     E incluir no campo de pesquisa CONTRATO o número de um contrato
+#     E acionar o botão Pesquisar
+#     E selecionar o contrato pesquisado
+#     E visualizar no detalhamento do contrato o campo PARTICIPANTES
+#     Então o sistema exibe os campos CPF/CNPJ,Nome,Dt. Nascimento,Tipo e % Parti
+
+CT031 – Visualizar, no detalhamento do contrato, o campo HISTÓRICO
+	[Tags]       detalhamento_historico
+     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
+    Quando acessar o módulo Execução Extrajudicial
+    E acionar o menu Contratos
+    E incluir no campo de pesquisa CONTRATO o número de um contrato
+    E acionar o botão Pesquisar
+    E selecionar o contrato pesquisado
+    E visualizar no detalhamento do contrato o campo HISTÓRICO
+    Então o sistema exibe os campos Data , Ação e Autor
+
+# CT032 – Visualizar a importação dos arquivos do campo de ANEXOS
+# 	[Tags]       detalhamento_importacao_anexos
+#     Dado que eu acesse a URL do Sistema de Execução Extrajudicial
+#     Quando acessar o módulo Execução Extrajudicial
+#     E acionar o menu Contratos
+#     E incluir no campo de pesquisa Situação Especial a opção Execução Extrajudicial
+#     E incluir no campo de pesquisa Status do Contrato a opção Em análise
+#     E acionar o botão Pesquisar
+#     E selecionar o contrato pesquisado
+#     E visualizar no detalhamento do contrato o campo ANEXOS 
+#     E selecionar Contrato Registrado para editar
+#     E realizar a importação do arquivo pdf do campo Contrato Registrado
+#     Então o sistema exibe a mensagem Arquivo anexado com sucesso!
 
 
 

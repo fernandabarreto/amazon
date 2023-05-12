@@ -33,6 +33,8 @@ ${MENU_CONTRATOS}       (//span[contains(.,'Contratos')])[1]
 ${CONTRATOS_ENCONTRADOS}    //span[@class='text-blue-700'][contains(.,'Contratos encontrados')]
 ${INPUT_CONTRATO}    id:contrato  
 ${BUTTON_PESQUISAR}    //button[@label='Pesquisar'][contains(.,'Pesquisar')]
-${BUTTON_DETALHAMENTO_DE_CONTRATO}    //span[contains(@class,'p-button-icon pi pi-pencil')]   
+${BUTTON_DETALHAMENTO_DE_CONTRATO}    //span[contains(@class,'p-button-icon pi pi-pencil')]  
+
+${MSG_ARQUIVO_ANEXADO}    Arquivo anexado com sucesso! 
 
 
