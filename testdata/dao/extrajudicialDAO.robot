@@ -4,6 +4,8 @@ Resource    ../../resources/commons/global.robot
 
 Library    XML
 Library    Screenshot
+Library    Collections
+Library    OperatingSystem
 
 *** Keywords ***
  Validar URL
@@ -18,6 +20,8 @@ Validar o acesso
     Sleep    5
     Location Should Be    https://extrajudicialhomologa.hml.cloud.poupex/execucao-extra-judicial
 
+
+################### INSERIR O CPF GERENTE E TERCERIZADA ###############################################
 Inserir o cpf do perfil gerente
     Wait Until Element Is Visible    ${INPUT_CPF_DO_USUÁRIO}
     Input Text                       ${INPUT_CPF_DO_USUÁRIO}         ${CPF_DO_GERENTE}
@@ -28,20 +32,26 @@ Inserir o cpf do perfil da terceirizada
     Input Text                       ${INPUT_CPF_DO_USUÁRIO}         ${CPF_DA_TERCERIZADA} 
     Click Element                    ${BUTTON_LOGIN_ENTRAR} 
 
+######################### CT02 ######################################################
+
 Acionar o botão de seleção
     Click Element                    ${BUTTON_SELECAO_MEUS_DADOS} 
 
-Acionar o item "Meus Dados"
+Acionar o item Meus Dados
     Click Element                    ${MENU_MEUS_DADOS} 
 
-Visualizar o nome do perfil "Execução Análise"
+Visualizar o nome do perfil Execução Análise
     Click Element                    ${PERFIL_DO_USUÁRIO_EXECUCAO_ANALISE}  
+
+######################## PERFIL GERENTE E TERCERIZADA ######################
 
 Visualizar o nome do perfil "Gerente de Divisão Extrajudicial"
     Click Element                    ${PERFIL_DO_USUÁRIO_GERENTE_DE_DIVISAO_EXTRAJUDICIAL}
 
 Visualizar o nome do perfil "Execução Alienação Fiduciária"
     Click Element                    ${PERFIL_DO_USUÁRIO_EXECUCAO_ALIENACAO_FIDUCIARIA}
+
+######################## CT03 OU 04 ######################
 
 Acessar o módulo Execução Extrajudicial
     Wait Until Element Is Visible   ${MODULO_EXECUCAO_EXTRAJUDICIAL}
@@ -131,6 +141,7 @@ Visualizar pesquisar por filial POUPEX
 Incluir filial FHE
     Click Element    //span[contains(.,'Todas as filiais')]   
     Click Element    //span[text()="FHE"]
+    
 
 Visualizar pesquisar por filial FHE
     Page Should Contain Image       (//img[@alt='Logo FHE'])[1]
@@ -140,11 +151,21 @@ Visualizar pesquisar por filial FHE
 Incluir filial FHE/POUPEX
     Click Element    //span[contains(.,'Todas as filiais')]   
     Click Element    //span[text()="FHE/POUPEX"]
-
+    ${FILIAL_FHE_POUPEX}    Set Variable    FHE/POUPEX
+    Set Suite Variable    ${FILIAL_FHE_POUPEX}  
 Visualizar pesquisar por filial FHE/POUPEX
-    # Page Should Contain Element    (//div[@class='flex lg:flex-column justify-content-end lg:justify-content-center align-items-center'])[7]
+    
     Page Should Contain Image    (//img[@alt='Logo Poupex'])[1]
     Page Should Contain Image    (//img[@alt='Logo FHE'])[1]
+
+    IF    "${FILIAL_FHE_POUPEX}"=="FHE/POUPEX"
+        # Get Element    so//*[@id="pr_id_7-table"]/tbody/tr[1]/td[5]/divurce
+       SeleniumLibrary.Page Should Contain Image    so//*[@id="pr_id_7-table"]/tbody/tr[1]/td[5]/divurce    FHE
+       SeleniumLibrary.Element Should Contain    so//*[@id="pr_id_7-table"]/tbody/tr[1]/td[5]/divurce    POUPEX
+    ELSE
+        Log To Console    Não é FHE/POUPEX
+    END
+
 
 ######################### CT013 ####################################################
 Incluir Situação Especial Execução Extrajudicial
@@ -354,17 +375,21 @@ Validar todos os campos do HISTÓRICO
     Wait Until Element Contains    //th[contains(.,'Autor')]   Autor
 
 ######################### CT032 ###################################################
-Importar o arquivo contrato
+Clicar no botão importar do anexo Contrato Registrado
     Run Keyword And Ignore Error    Scroll Element Into View          xpath=//span[@class='fa fa-file mr-2'][contains(.,'Anexos')]
     Sleep    2
     Click Element                      //*[@id='pr_id_10-table']/tbody/tr[1]/td[2]/button[2]/span[2]
     Sleep    2
-Clicar em editar registro
+    
+Clicar no botão Selecionar em Contrato Registrado
     Click Element                   //*[@id="pr_id_10-table"]/tbody/tr[2]/td[2]/button[2]
+    Capture Page Screenshot
     Sleep    2
 Anexar arquivo contrato registrado
-    Choose File    css=[type='file']   ${CURDIR}${/}files${/}Teste.pdf
-    Capture Page Screenshot                
+    ${ANEXO_MENOR_20MB}   Normalize Path  ${CURDIR}${/}..${/}..${/}resources${/}files${/}Teste.pdf
+    Log To Console     ${ANEXO_MENOR_20MB}
+   
+    Choose File    css=[type='file']     ${ANEXO_MENOR_20MB}
     Sleep  4
     Click Element    //*[@id='anexos']/p-dialog/div/div/div[2]/form/div/div[1]/div/div[2]/div[2]/button/span[2]                     
     Sleep  2
@@ -372,8 +397,78 @@ Visualizar Arquivo anexado com sucesso!
     Page Should Contain             ${MSG_ARQUIVO_ANEXADO}
     
 ######################### CT033 ###################################################
+# Anexar todos os anexos obrigatórios
+#     ###Contrato Registrado###
+#     Clicar no botão importar do anexo Contrato Registrado           
+#     Clicar no botão Selecionar em Contrato Registrado
+#     Anexar arquivo contrato registrado
+#     # Visualizar Arquivo anexado com sucesso!
+#     Sleep    3
+
+# #     #####Ficha de Matrícula#######
+#     Run Keyword And Ignore Error    Scroll Element Into View          xpath=//span[@class='fa fa-file mr-2'][contains(.,'Anexos')]
+#     Click Element                      (//span[contains(.,'Importar')])[2]
+#     Sleep    4
     
+#     Click Element                   //span[@class='p-button-label'][contains(.,'Selecione')]
+#     Capture Page Screenshot
+#     Sleep    4
+
+#     ${ANEXO_MENOR_20MB}   Normalize Path  ${CURDIR}${/}..${/}..${/}resources${/}files${/}Teste.pdf
+#     Log To Console     ${ANEXO_MENOR_20MB}
+   
+#     Choose File    css=[type='file']     ${ANEXO_MENOR_20MB}
+#     Sleep  4
+#     Click Element    (//span[contains(.,'Importar')])[7]
+#     # Visualizar Arquivo anexado com sucesso!                   
+#     Sleep  2
     
+     
+# #     #####Planilha de Débito #######
+#     Run Keyword And Ignore Error    Scroll Element Into View          xpath=//span[@class='fa fa-file mr-2'][contains(.,'Anexos')]
+#     Click Element                      (//span[contains(.,'Importar')])[4]
+#     Sleep    2
+    
+#     Click Element                   //span[@class='p-button-label'][contains(.,'Selecione')]
+#     Capture Page Screenshot
+#     Sleep    2
+
+#     ${ANEXO_MENOR_20MB}   Normalize Path  ${CURDIR}${/}..${/}..${/}resources${/}files${/}Teste.pdf
+#     Log To Console     ${ANEXO_MENOR_20MB}
+   
+#     Choose File    css=[type='file']     ${ANEXO_MENOR_20MB}
+#     Sleep  4
+#     Click Element    (//button[contains(.,'Importar')])[6]  
+#     # Visualizar Arquivo anexado com sucesso!                   
+#     Sleep  2
+    
+# Visualizar Arquivo anexado com sucesso!
+#     Page Should Contain             ${MSG_ARQUIVO_ANEXADO}
+
+############################# PARAMETRIZAÇÃO DE CUSTAS ########################
+
+# Clicar em Custas
+#     Click Element    (//span[contains(.,'Custas')])[1]
+# Validar tela de parametrização de Custas
+#     Location Should Be    https://extrajudicialhomologa.hml.cloud.poupex/execucao-extra-judicial/custas
+
+# Validar as 8 custas cadastradas automaticamente
+#     Page Should Contain    8 Custa(s) encontrada(s)
+#     Page Should Contain    Ficha de Matrícula
+#     Page Should Contain    Intimação Cartorária
+#     Page Should Contain    Consolidação
+#     Page Should Contain    Edital Único (Alienação)
+#     Page Should Contain    Edital 1º Leilão
+#     Page Should Contain    Edital 2º Leilão
+#     Page Should Contain    Serviço Cob./Exec. Extraj.
+#     Page Should Contain    Outras Despesas
+
+# ######## CT03X - Visualizar o cadastro de nova CUSTAS#####################
+# Clicar no botão Nova custa
+#     Click Button    //span[@class='p-button-label'][contains(.,'Nova custa')]
+    
+
+
 
     
 

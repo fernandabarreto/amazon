@@ -12,7 +12,7 @@ Quando inserir o CPF do perfil Execução Análise
 Então acesso o Sistema de Execução Extrajudicial
     Validar o acesso
 
-######################### CT02 ######################################################
+######################### CPF GERENTE E TERCERIZADA ##################################
 
 Quando inserir o CPF do perfil Gerente de Divisão Extrajudicial
     Inserir o cpf do perfil gerente
@@ -20,17 +20,19 @@ Quando inserir o CPF do perfil Gerente de Divisão Extrajudicial
 Quando inserir o CPF do perfil Execução Alienação Fiduciária
     Inserir o cpf do perfil da terceirizada
 
+######################### CT02 ######################################################
+
  E visualizar o Sistema de Execução Extrajudicial
     Validar o acesso
 
 E acionar o botão de seleção junto ao nome do usuário logado
     Acionar o botão de seleção
     
-E selecionar "Meus Dados" 
-    Acionar o item "Meus Dados"
+E selecionar Meus Dados 
+    Acionar o item Meus Dados
     
-Então o sistema exibe o nome do perfil "Execução Análise"
-    Visualizar o nome do perfil "Execução Análise"
+Então o sistema exibe o nome do perfil Execução Análise
+    Visualizar o nome do perfil Execução Análise
 
 ######################### CT03  ######################################################
 
@@ -225,11 +227,11 @@ E visualizar no detalhamento do contrato o campo HISTÓRICO
 Então o sistema exibe os campos Data , Ação e Autor
     Validar todos os campos do HISTÓRICO
 ######################### CT032 ###################################################
-E acionar o botao importar
-    Importar o arquivo contrato
+E no campo do anexo Contrato Registrado acionar o botao Importar
+    Clicar no botão importar do anexo Contrato Registrado
 
 E selecionar Contrato Registrado para editar
-    Clicar em editar registro
+    Clicar no botão Selecionar em Contrato Registrado
 
 E realizar a importação do arquivo pdf do campo Contrato Registrado
     Anexar arquivo contrato registrado
@@ -237,8 +239,23 @@ Então o sistema exibe a mensagem Arquivo anexado com sucesso!
     Visualizar Arquivo anexado com sucesso!
 
 ######################### CT033 ###################################################
+#  E realizar a importação de todos os anexos obrigatórios
+#      Anexar todos os anexos obrigatórios
 
+# Então o sistema exibe a mensagem Arquivo anexado com sucesso!
+#    Visualizar Arquivo anexado com sucesso!
 
+# ############################# PARAMETRIZAÇÃO DE CUSTAS ########################
+# E acionar o menu Custas
+#     Clicar em Custas
+# E visualizar a página de parametrização de Custas
+#     Validar tela de parametrização de Custas
+# Então o sistema exibe as 8 custas previamente cadastradas na parametrização
+#     Validar as 8 custas cadastradas automaticamente
+
+# ######## CT03X - Visualizar o cadastro de nova CUSTAS#####################
+# E acionar o botão Nova custa
+#     Clicar no botão Nova custa
 
     
 
