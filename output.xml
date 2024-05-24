@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.0 (Python 3.12.3 on win32)" generated="2024-05-23T18:42:22.789393" rpa="false" schemaversion="5">
+<suite id="s1" name="Extrajudicial" source="e:\desenvolvimento\extrajudicial-robot\testcase\extrajudicial.robot">
+<test id="s1-t1" name="CT01 – Visualização do perfil “Execução Análise” atribuído a um usuário que é analista." line="9">
+<kw name="Abrir navegador" owner="global" type="SETUP">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2024-05-23T18:42:25.969634" level="INFO">${chrome_options} = &lt;selenium.webdriver.chrome.options.Options object at 0x000002B8D27494C0&gt;</msg>
+<var>${chrome_options}</var>
+<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
+<arg>sys, selenium.webdriver</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2024-05-23T18:42:25.967626" elapsed="0.015999"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${chrome_options}</arg>
+<arg>add_argument</arg>
+<arg>--no-sandbox</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2024-05-23T18:42:25.985624" elapsed="0.001003"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${chrome_options}</arg>
+<arg>add_argument</arg>
+<arg>--disable-gpu</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2024-05-23T18:42:25.986627" elapsed="0.000000"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${chrome_options}</arg>
+<arg>add_argument</arg>
+<arg>--ignore-ssl-errors</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2024-05-23T18:42:25.987623" elapsed="0.000000"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${chrome_options}</arg>
+<arg>add_argument</arg>
+<arg>--ignore-certificate-errors</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2024-05-23T18:42:25.988623" elapsed="0.000000"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${chrome_options}</arg>
+<arg>add_argument</arg>
+<arg>--disable-web-security</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2024-05-23T18:42:25.988623" elapsed="0.001003"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${chrome_options}</arg>
+<arg>add_argument</arg>
+<arg>--disable-dev-shm-usage</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2024-05-23T18:42:25.989626" elapsed="0.000998"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${chrome_options}</arg>
+<arg>add_argument</arg>
+<arg>--disable-setuid-sandbox</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2024-05-23T18:42:25.990624" elapsed="0.001000"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${chrome_options}</arg>
+<arg>add_argument</arg>
+<arg>--disable-site-isolation-trials</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2024-05-23T18:42:25.991624" elapsed="0.000999"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${chrome_options}</arg>
+<arg>add_argument</arg>
+<arg>--ignore-certificate-errors-spki-list</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2024-05-23T18:42:25.992623" elapsed="0.000000"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${chrome_options}</arg>
+<arg>add_argument</arg>
+<arg>--disable-logging</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2024-05-23T18:42:25.993637" elapsed="0.000000"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<msg time="2024-05-23T18:42:25.994639" level="INFO">${options} = {'browserName': 'chrome', 'pageLoadStrategy': &lt;PageLoadStrategy.normal: 'normal'&gt;, 'goog:chromeOptions': {'extensions': [], 'args': ['--no-sandbox', '--disable-gpu', '--ignore-ssl-errors', '--ignore-c...</msg>
+<var>${options}</var>
+<arg>${chrome_options}</arg>
+<arg>to_capabilities</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2024-05-23T18:42:25.993637" elapsed="0.001002"/>
+</kw>
+<kw name="Create List" owner="BuiltIn">
+<msg time="2024-05-23T18:42:25.995638" level="INFO">${EXCLUDES} = ['enable-logging']</msg>
+<var>${EXCLUDES}</var>
+<arg>enable-logging</arg>
+<doc>Returns a list containing given items.</doc>
+<status status="PASS" start="2024-05-23T18:42:25.995638" elapsed="0.001002"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${chrome_options}</arg>
+<arg>add_experimental_option</arg>
+<arg>excludeSwitches</arg>
+<arg>${EXCLUDES}</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2024-05-23T18:42:25.996640" elapsed="0.000997"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2024-05-23T18:42:25.998637" level="INFO">Opening browser 'chrome' to base url 'https://extrajudicialhomologa.hml.cloud.poupex/'.</msg>
+<arg>${url.extrajudicial}</arg>
+<arg>chrome</arg>
+<arg>options=${chrome_options}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2024-05-23T18:42:25.997637" elapsed="9.651565"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2024-05-23T18:42:35.650200" elapsed="0.226716"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<msg time="2024-05-23T18:42:41.291463" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-14.png"&gt;&lt;img src="selenium-screenshot-14.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2024-05-23T18:42:41.291463" level="FAIL">Element 'id:cpf' not visible after 5 seconds.</msg>
+<arg>${loginPO.campoCpf}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="FAIL" start="2024-05-23T18:42:35.876916" elapsed="5.432546">Element 'id:cpf' not visible after 5 seconds.</status>
+</kw>
+<status status="FAIL" start="2024-05-23T18:42:25.964635" elapsed="15.345828">Element 'id:cpf' not visible after 5 seconds.</status>
+</kw>
+<kw name="Fechar navegador" owner="global" type="TEARDOWN">
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2024-05-23T18:42:41.477229" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-15.png"&gt;&lt;img src="selenium-screenshot-15.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2024-05-23T18:42:41.314481" elapsed="0.163748"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2024-05-23T18:42:41.478229" elapsed="4.905627"/>
+</kw>
+<status status="PASS" start="2024-05-23T18:42:41.313480" elapsed="5.071394"/>
+</kw>
+<status status="FAIL" start="2024-05-23T18:42:25.950621" elapsed="20.454802">Setup failed:
+Element 'id:cpf' not visible after 5 seconds.</status>
+</test>
+<status status="FAIL" start="2024-05-23T18:42:22.806916" elapsed="23.616055"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="0" fail="1" skip="0" id="s1" name="Extrajudicial">Extrajudicial</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

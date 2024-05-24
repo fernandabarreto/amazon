@@ -1,0 +1,24 @@
+##MAPEAMENTO DOS LOCATORS E MÉTODOS DO SISTEMA DE EXTRAJUDICIAL
+
+def RetornaSubMenu(SUBMENU):
+    subMenu = f'//*[normalize-space()="{SUBMENU}"]'
+    return subMenu
+
+class loginPO:
+    campoCpf    = 'id:cpf'
+    btnEntrar   = "css:button[value='Entrar']"
+
+class menuUsuario:
+    menuDrop            = "//*[@id='page-top']//button/span[1]"
+    subMenuMeusDados    = "//span[@class=contains(.,'Meus dados')]"
+    subMenuSair         = "//span[@class=contains(.,'Sair')]"
+    subMenuMigrar       = "//span[@class=contains(.,'Migrar')]"
+    subMenuAtualizar    = "//span[@class=contains(.,'Atualizar')]"
+    subMenuNotificacoes = "//span[@class=contains(.,'Notificações')]"
+
+class meusDados:
+    nome    =   "(//div[@class='font-inter'])[1]"
+    cpf     =   "(//div[@class='font-inter'])[2]"
+    email   =   "(//div[@class='font-inter'])[3]"
+    perfil  =   "(//div[@class='font-inter'])[4]"
+    uta     =   "(//div[@class='font-inter'])[5]"
