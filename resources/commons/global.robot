@@ -53,7 +53,7 @@ Logar no sistema
     # Set Global Variable                 ${TEST_TAGS}
 
 Validar o acesso
-    Sleep    5
+    Sleep    2
     Title Should Be    Execução Extrajudicial
 
 Acessar menu do usuário

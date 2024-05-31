@@ -22,3 +22,6 @@ class meusDados:
     email   =   "(//div[@class='font-inter'])[3]"
     perfil  =   "(//div[@class='font-inter'])[4]"
     uta     =   "(//div[@class='font-inter'])[5]"
+
+class filtro:
+    contrato    =   "id:contrato"

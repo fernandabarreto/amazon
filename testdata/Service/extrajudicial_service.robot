@@ -4,11 +4,12 @@ Resource        ../DAO/extrajudicial_dao.robot
 
 
 *** Keywords ***
-######################### CT01, CT02 e CT03############################################
+################################### TODOS OS CENÁRIOS ###################################
 que faça login no sistema
     [Arguments]    ${PERFIL}
     Logar no sistema    ${PERFIL}
     Validar o acesso
+#################################### CT's CENÁRIO 01 ####################################
 aciono o menu do usuário
     Acessar menu do usuário
 acesso o menu "${subMenu}"
@@ -17,3 +18,11 @@ acesso o menu "${subMenu}"
 o sistema exibe os dados do usuário com o perfil "${dados}"
     validar dados perfil    ${dados}
     
+#################################### CT's CENÁRIO 02 ####################################
+pesquiso um contrato com o filtro "${filtro}”
+    filtrar pelo campo    ${filtro}
+    clicar no botão    "Pesquisar"
+
+o sistema exibe lista com o resultado da pesquisa
+    Wait Until Element Contains    (//span[@class='tabular text-xs font-semibold'])    ${CONTRATO}
+    Log     ${CONTRATO}

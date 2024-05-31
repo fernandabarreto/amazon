@@ -16,10 +16,6 @@ validar dados perfil
     Run Keyword If    '${dados}' == 'Gerente Divisão Extrajudicial'    dados Gerente
     Run Keyword If    '${dados}' == 'Execução Alienação Fiduciária'    dados Terceirizada
 
-    # ${validaNome}    Get Text    ${meusDados.nome}
-    # Log    ${validaNome}
-    # Should Be Equal    ${validaNome}    ALYSSON Vicuna de Oliveira
-
 dados Execução Análise
     ${validaNome}                  Get Text           ${meusDados.nome}
     ${validaCpf}                   Get Text           ${meusDados.cpf}
@@ -57,3 +53,21 @@ dados Terceirizada
     Should Be Equal As Strings     ${validaUta}       GESIT
 
 
+filtrar pelo campo
+    [Arguments]    ${filtro}
+    Run Keyword If    '${filtro}' == 'CONTRATO'                 filtrar numero contrato
+    # Run Keyword If    '${dados}' == 'Gerente Divisão Extrajudicial'    dados Gerente
+    # Run Keyword If    '${dados}' == 'Execução Alienação Fiduciária'    dados Terceirizada
+
+filtrar numero contrato
+    Wait Until Element Is Visible    //*[@class="dt-card"]
+    ${CONTRATO}    Get Text   (//span[@class='tabular text-xs font-semibold'])[1]
+    Set Suite Variable        ${CONTRATO}
+    Log    ${CONTRATO}
+    Input Text    ${filtro.contrato}    ${CONTRATO}
+    Capture Page Screenshot
+
+clicar no botão
+    [Arguments]    ${botao}
+    Run Keyword If    '${botao}' == "Pesquisar"    Click Button    Pesquisar
+    Run Keyword If    '${botao}' == "Limpar"       Click Button    Limpar
