@@ -52,22 +52,39 @@ dados Terceirizada
     Should Be Equal As Strings     ${validaPerfil}    Execução Alienação Fiduciária
     Should Be Equal As Strings     ${validaUta}       GESIT
 
-
-filtrar pelo campo
-    [Arguments]    ${filtro}
-    Run Keyword If    '${filtro}' == 'CONTRATO'                 filtrar numero contrato
-    # Run Keyword If    '${dados}' == 'Gerente Divisão Extrajudicial'    dados Gerente
-    # Run Keyword If    '${dados}' == 'Execução Alienação Fiduciária'    dados Terceirizada
-
-filtrar numero contrato
-    Wait Until Element Is Visible    //*[@class="dt-card"]
-    ${CONTRATO}    Get Text   (//span[@class='tabular text-xs font-semibold'])[1]
-    Set Suite Variable        ${CONTRATO}
-    Log    ${CONTRATO}
-    Input Text    ${filtro.contrato}    ${CONTRATO}
-    Capture Page Screenshot
-
 clicar no botão
     [Arguments]    ${botao}
     Run Keyword If    '${botao}' == "Pesquisar"    Click Button    Pesquisar
     Run Keyword If    '${botao}' == "Limpar"       Click Button    Limpar
+
+filtrar pelo campo
+    [Arguments]    ${filtro}
+    Run Keyword If    '${filtro}' == 'CONTRATO'                 filtrar numero contrato
+    Run Keyword If    '${filtro}' == 'NOME_DO_PARTICIPANTE'     filtrar nome participante
+
+filtrar numero contrato
+    Wait Until Element Is Visible    //*[@class="dt-card"]
+    ${CONTRATO}    Get Text          (//span[@class='tabular text-xs font-semibold'])[1]
+    Set Suite Variable               ${CONTRATO}
+    Log                              ${CONTRATO}
+    Input Text                       ${filtro.contrato}    ${CONTRATO}
+
+filtrar nome participante
+    Wait Until Element Is Visible    //*[@class="dt-card"]
+    ${NOME}    Get Text            (//td[@class='ng-star-inserted'])[2]
+    Set Suite Variable             ${NOME} 
+    Log                            ${NOME} 
+    Input Text                     ${filtro.nome_participante}    ${NOME} 
+
+resultado da pesquisa
+    [Arguments]    ${lista}
+    Run Keyword If    '${lista}' == 'CONTRATO'                validar pesquisa contrato
+    Run Keyword If    '${lista}' == 'NOME_DO_PARTICIPANTE'    validar pesquisa nome participante
+
+validar pesquisa contrato
+    Wait Until Element Contains    (//span[@class='tabular text-xs font-semibold'])[1]    ${CONTRATO}
+    Log     ${CONTRATO}
+
+validar pesquisa nome participante
+    Wait Until Element Contains    (//td[@class='ng-star-inserted'])[2]    ${NOME}
+    Log    ${NOME}

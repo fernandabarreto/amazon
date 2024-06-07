@@ -24,4 +24,9 @@ class meusDados:
     uta     =   "(//div[@class='font-inter'])[5]"
 
 class filtro:
-    contrato    =   "id:contrato"
+    contrato            =   "id:contrato"
+    nome_participante   =   "id:nomeParticipante"
+
+class lista:
+    contratoLista       = "(//span[@class='tabular text-xs font-semibold'])[1]"
+    nomeLista           = "(//span[@class='tabular text-xs font-semibold'])[1]"

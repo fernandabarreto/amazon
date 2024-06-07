@@ -10,7 +10,24 @@ Library    ../../testresource/pageobjects/extrajudicial_po.py
 &{PERFIL}                   EXECUCAO_ANALISE=71225919134
 ...                         GERENTE_DIVISAO=01075947146
 ...                         TERCEIRIZADA=03485932108
-# ...                         SEMACESSO=00000000000
+...                         SEMACESSO=00000000000
+# ${ANALISTA}                NOME=ALYSSON Vicuna de Oliveira
+# ...                        CPF="712.259.191-34"
+# ...                        EMAIL="alysson.oliveira@poupex.com.br"
+# ...                        PERFIL="Execução Análise"
+# ...                        UTA="GESIT"
+# ${GERENTE}                 NOME=LEANDRO do Nascimento Teles
+# ...                        CPF=010.759.471-46
+# ...                        EMAIL=leandro.teles@poupex.com.br
+# ...                        PERFIL=Gerente de Divisão Extrajudicial
+# ...                        UTA=GESIT
+# ${TERCEIRIZADA}            NOME=ESTEFANO Senhor Ferreira
+# ...                        CPF=034.859.321-08
+# ...                        EMAIL=estefano.ferreira@poupex.com.br
+# ...                        PERFIL=Execução Alienação Fiduciária
+# ...                        UTA=GESIT
+
+
 
 *** Keywords ***
 Abrir navegador   

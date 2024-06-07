@@ -4,6 +4,7 @@ Resource          ../testdata/Service/extrajudicial_service.robot
 Test Setup        Abrir navegador
 Test Teardown     Fechar navegador
 
+
 *** Test Cases ***
 
 CN01_CT01 - Visualização do perfil “Execução Análise” atribuído a um usuário que é analista.
@@ -31,4 +32,10 @@ CN02_CT01 – Filtrar por número do contrato
     [Tags]    status
     GIVEN que faça login no sistema    ${PERFIL.EXECUCAO_ANALISE}
     WHEN pesquiso um contrato com o filtro "CONTRATO”
-    THEN o sistema exibe lista com o resultado da pesquisa
+    THEN o sistema exibe lista com o resultado da pesquisa "CONTRATO"
+
+CN02_CT02 – Filtrar por nome do participante
+    GIVEN que faça login no sistema    ${PERFIL.EXECUCAO_ANALISE}
+    WHEN pesquiso um contrato com o filtro "NOME_DO_PARTICIPANTE”
+    THEN o sistema exibe lista com o resultado da pesquisa "NOME_DO_PARTICIPANTE"
+

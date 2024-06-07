@@ -23,6 +23,6 @@ pesquiso um contrato com o filtro "${filtro}”
     filtrar pelo campo    ${filtro}
     clicar no botão    "Pesquisar"
 
-o sistema exibe lista com o resultado da pesquisa
-    Wait Until Element Contains    (//span[@class='tabular text-xs font-semibold'])    ${CONTRATO}
-    Log     ${CONTRATO}
+o sistema exibe lista com o resultado da pesquisa "${lista}"
+    resultado da pesquisa    ${lista}
+    
