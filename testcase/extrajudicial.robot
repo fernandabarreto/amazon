@@ -39,3 +39,7 @@ CN02_CT02 – Filtrar por nome do participante
     WHEN pesquiso um contrato com o filtro "NOME_DO_PARTICIPANTE”
     THEN o sistema exibe lista com o resultado da pesquisa "NOME_DO_PARTICIPANTE"
 
+CN02_CT03 – Filtrar por CPF/CNPJ
+    GIVEN que faça login no sistema    ${PERFIL.EXECUCAO_ANALISE}
+    WHEN pesquiso um contrato com o filtro "CPF_CNPJ”
+    THEN o sistema exibe lista com o resultado da pesquisa "CPF_CNPJ"

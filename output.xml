@@ -1,100 +1,100 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.0 (Python 3.12.3 on win32)" generated="2024-06-07T16:16:01.991537" rpa="false" schemaversion="5">
+<robot generator="Robot 7.0 (Python 3.12.3 on win32)" generated="2024-06-07T16:44:26.738260" rpa="false" schemaversion="5">
 <suite id="s1" name="Extrajudicial" source="c:\automacao\extrajudicial-robot\testcase\extrajudicial.robot">
-<test id="s1-t1" name="CN02_CT02 – Filtrar por nome do participante" line="37">
+<test id="s1-t1" name="CN02_CT03 – Filtrar por CPF/CNPJ" line="42">
 <kw name="Abrir navegador" owner="global" type="SETUP">
 <kw name="Evaluate" owner="BuiltIn">
-<msg time="2024-06-07T16:16:05.277415" level="INFO">${chrome_options} = &lt;selenium.webdriver.chrome.options.Options object at 0x000001A7CE0EFE90&gt;</msg>
+<msg time="2024-06-07T16:44:29.970358" level="INFO">${chrome_options} = &lt;selenium.webdriver.chrome.options.Options object at 0x000001B4BFA801A0&gt;</msg>
 <var>${chrome_options}</var>
 <arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
 <arg>sys, selenium.webdriver</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2024-06-07T16:16:05.276413" elapsed="0.006020"/>
+<status status="PASS" start="2024-06-07T16:44:29.970358" elapsed="0.037998"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${chrome_options}</arg>
 <arg>add_argument</arg>
 <arg>--no-sandbox</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="PASS" start="2024-06-07T16:16:05.283436" elapsed="0.001006"/>
+<status status="PASS" start="2024-06-07T16:44:30.008356" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${chrome_options}</arg>
 <arg>add_argument</arg>
 <arg>--disable-gpu</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="PASS" start="2024-06-07T16:16:05.284442" elapsed="0.001002"/>
+<status status="PASS" start="2024-06-07T16:44:30.008356" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${chrome_options}</arg>
 <arg>add_argument</arg>
 <arg>--ignore-ssl-errors</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="PASS" start="2024-06-07T16:16:05.285444" elapsed="0.001003"/>
+<status status="PASS" start="2024-06-07T16:44:30.008356" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${chrome_options}</arg>
 <arg>add_argument</arg>
 <arg>--ignore-certificate-errors</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="PASS" start="2024-06-07T16:16:05.287450" elapsed="0.000000"/>
+<status status="PASS" start="2024-06-07T16:44:30.008356" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${chrome_options}</arg>
 <arg>add_argument</arg>
 <arg>--disable-web-security</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="PASS" start="2024-06-07T16:16:05.288453" elapsed="0.001003"/>
+<status status="PASS" start="2024-06-07T16:44:30.008356" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${chrome_options}</arg>
 <arg>add_argument</arg>
 <arg>--disable-dev-shm-usage</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="PASS" start="2024-06-07T16:16:05.290462" elapsed="0.000000"/>
+<status status="PASS" start="2024-06-07T16:44:30.008356" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${chrome_options}</arg>
 <arg>add_argument</arg>
 <arg>--disable-setuid-sandbox</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="PASS" start="2024-06-07T16:16:05.291464" elapsed="0.000000"/>
+<status status="PASS" start="2024-06-07T16:44:30.008356" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${chrome_options}</arg>
 <arg>add_argument</arg>
 <arg>--disable-site-isolation-trials</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="PASS" start="2024-06-07T16:16:05.291464" elapsed="0.001002"/>
+<status status="PASS" start="2024-06-07T16:44:30.008356" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${chrome_options}</arg>
 <arg>add_argument</arg>
 <arg>--ignore-certificate-errors-spki-list</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="PASS" start="2024-06-07T16:16:05.292466" elapsed="0.001006"/>
+<status status="PASS" start="2024-06-07T16:44:30.018382" elapsed="0.001636"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${chrome_options}</arg>
 <arg>add_argument</arg>
 <arg>--disable-logging</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="PASS" start="2024-06-07T16:16:05.294473" elapsed="0.019061"/>
+<status status="PASS" start="2024-06-07T16:44:30.020018" elapsed="0.001404"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
-<msg time="2024-06-07T16:16:05.319554" level="INFO">${options} = {'browserName': 'chrome', 'pageLoadStrategy': &lt;PageLoadStrategy.normal: 'normal'&gt;, 'goog:chromeOptions': {'extensions': [], 'args': ['--no-sandbox', '--disable-gpu', '--ignore-ssl-errors', '--ignore-c...</msg>
+<msg time="2024-06-07T16:44:30.021422" level="INFO">${options} = {'browserName': 'chrome', 'pageLoadStrategy': &lt;PageLoadStrategy.normal: 'normal'&gt;, 'goog:chromeOptions': {'extensions': [], 'args': ['--no-sandbox', '--disable-gpu', '--ignore-ssl-errors', '--ignore-c...</msg>
 <var>${options}</var>
 <arg>${chrome_options}</arg>
 <arg>to_capabilities</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="PASS" start="2024-06-07T16:16:05.314537" elapsed="0.007024"/>
+<status status="PASS" start="2024-06-07T16:44:30.021422" elapsed="0.000000"/>
 </kw>
 <kw name="Create List" owner="BuiltIn">
-<msg time="2024-06-07T16:16:05.332603" level="INFO">${EXCLUDES} = ['enable-logging']</msg>
+<msg time="2024-06-07T16:44:30.021422" level="INFO">${EXCLUDES} = ['enable-logging']</msg>
 <var>${EXCLUDES}</var>
 <arg>enable-logging</arg>
 <doc>Returns a list containing given items.</doc>
-<status status="PASS" start="2024-06-07T16:16:05.324571" elapsed="0.011040"/>
+<status status="PASS" start="2024-06-07T16:44:30.021422" elapsed="0.000000"/>
 </kw>
 <kw name="Call Method" owner="BuiltIn">
 <arg>${chrome_options}</arg>
@@ -102,26 +102,26 @@
 <arg>excludeSwitches</arg>
 <arg>${EXCLUDES}</arg>
 <doc>Calls the named method of the given object with the provided arguments.</doc>
-<status status="PASS" start="2024-06-07T16:16:05.345645" elapsed="0.001509"/>
+<status status="PASS" start="2024-06-07T16:44:30.021422" elapsed="0.000000"/>
 </kw>
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2024-06-07T16:16:05.349164" level="INFO">Opening browser 'chrome' to base url 'https://extrajudicialhomologa.hml.cloud.poupex/'.</msg>
+<msg time="2024-06-07T16:44:30.021422" level="INFO">Opening browser 'chrome' to base url 'https://extrajudicialhomologa.hml.cloud.poupex/'.</msg>
 <arg>${url.extrajudicial}</arg>
 <arg>chrome</arg>
 <arg>options=${chrome_options}</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2024-06-07T16:16:05.348161" elapsed="6.152801"/>
+<status status="PASS" start="2024-06-07T16:44:30.021422" elapsed="8.898838"/>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="PASS" start="2024-06-07T16:16:11.501965" elapsed="0.886029"/>
+<status status="PASS" start="2024-06-07T16:44:38.921259" elapsed="0.074040"/>
 </kw>
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${loginPO.campoCpf}</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2024-06-07T16:16:12.388997" elapsed="1.160702"/>
+<status status="PASS" start="2024-06-07T16:44:38.996302" elapsed="1.355567"/>
 </kw>
-<status status="PASS" start="2024-06-07T16:16:05.273402" elapsed="8.277302"/>
+<status status="PASS" start="2024-06-07T16:44:29.970358" elapsed="10.381511"/>
 </kw>
 <kw name="GIVEN que faça login no sistema" owner="extrajudicial_service">
 <kw name="Logar no sistema" owner="global">
@@ -132,7 +132,7 @@
 <arg>Logar no sistema</arg>
 <arg>${PERFIL.TERCEIRIZADA}"</arg>
 <doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
-<status status="PASS" start="2024-06-07T16:16:13.560738" elapsed="0.001003"/>
+<status status="PASS" start="2024-06-07T16:44:40.351869" elapsed="0.000000"/>
 </kw>
 <arg>"${PERFIL}" == "GERENTE_DIVISAO"</arg>
 <arg>Logar no sistema</arg>
@@ -143,7 +143,7 @@
 <arg>Logar no sistema</arg>
 <arg>${PERFIL.TERCEIRIZADA}"</arg>
 <doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
-<status status="PASS" start="2024-06-07T16:16:13.559735" elapsed="0.002006"/>
+<status status="PASS" start="2024-06-07T16:44:40.351869" elapsed="0.000000"/>
 </kw>
 <arg>"${PERFIL}" == "EXECUCAO_ANALISE"</arg>
 <arg>Logar no sistema</arg>
@@ -159,103 +159,109 @@
 <arg>Logar no sistema</arg>
 <arg>${PERFIL.TERCEIRIZADA}"</arg>
 <doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
-<status status="PASS" start="2024-06-07T16:16:13.557727" elapsed="0.004014"/>
+<status status="PASS" start="2024-06-07T16:44:40.351869" elapsed="0.000000"/>
 </kw>
 <kw name="Sleep" owner="BuiltIn">
-<msg time="2024-06-07T16:16:15.563218" level="INFO">Slept 2 seconds.</msg>
+<msg time="2024-06-07T16:44:42.352033" level="INFO">Slept 2 seconds.</msg>
 <arg>2</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2024-06-07T16:16:13.562743" elapsed="2.000982"/>
+<status status="PASS" start="2024-06-07T16:44:40.351869" elapsed="2.000164"/>
 </kw>
 <kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
 <arg>${loginPO.campoCpf}</arg>
 <doc>Waits until the element ``locator`` is enabled.</doc>
-<status status="PASS" start="2024-06-07T16:16:15.563725" elapsed="0.082279"/>
+<status status="PASS" start="2024-06-07T16:44:42.352033" elapsed="0.149882"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2024-06-07T16:16:15.649013" level="INFO">Typing text '71225919134' into text field 'id:cpf'.</msg>
+<msg time="2024-06-07T16:44:42.508930" level="INFO">Typing text '71225919134' into text field 'id:cpf'.</msg>
 <arg>${loginPO.campoCpf}</arg>
 <arg>${PERFIL}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2024-06-07T16:16:15.647007" elapsed="0.175598"/>
+<status status="PASS" start="2024-06-07T16:44:42.501915" elapsed="0.199134"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2024-06-07T16:16:15.824612" level="INFO">Clicking element 'css:button[value='Entrar']'.</msg>
+<msg time="2024-06-07T16:44:42.702561" level="INFO">Clicking element 'css:button[value='Entrar']'.</msg>
 <arg>${loginPO.btnEntrar}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2024-06-07T16:16:15.823608" elapsed="1.198709"/>
+<status status="PASS" start="2024-06-07T16:44:42.702052" elapsed="1.340849"/>
 </kw>
 <arg>${PERFIL}</arg>
-<status status="PASS" start="2024-06-07T16:16:13.556725" elapsed="3.465592"/>
+<status status="PASS" start="2024-06-07T16:44:40.351869" elapsed="3.691032"/>
 </kw>
 <kw name="Validar o acesso" owner="global">
 <kw name="Sleep" owner="BuiltIn">
-<msg time="2024-06-07T16:16:19.024498" level="INFO">Slept 2 seconds.</msg>
+<msg time="2024-06-07T16:44:46.045301" level="INFO">Slept 2 seconds.</msg>
 <arg>2</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2024-06-07T16:16:17.024322" elapsed="2.000682"/>
+<status status="PASS" start="2024-06-07T16:44:44.045016" elapsed="2.000285"/>
 </kw>
 <kw name="Title Should Be" owner="SeleniumLibrary">
-<msg time="2024-06-07T16:16:19.046583" level="INFO">Page title is 'Execução Extrajudicial'.</msg>
+<msg time="2024-06-07T16:44:46.060411" level="INFO">Page title is 'Execução Extrajudicial'.</msg>
 <arg>Execução Extrajudicial</arg>
 <doc>Verifies that the current page title equals ``title``.</doc>
-<status status="PASS" start="2024-06-07T16:16:19.025004" elapsed="0.021579"/>
+<status status="PASS" start="2024-06-07T16:44:46.045301" elapsed="0.016113"/>
 </kw>
-<status status="PASS" start="2024-06-07T16:16:17.023319" elapsed="2.024266"/>
+<status status="PASS" start="2024-06-07T16:44:44.044011" elapsed="2.017403"/>
 </kw>
 <arg>${PERFIL.EXECUCAO_ANALISE}</arg>
-<status status="PASS" start="2024-06-07T16:16:13.554717" elapsed="5.493873"/>
+<status status="PASS" start="2024-06-07T16:44:40.351869" elapsed="5.709545"/>
 </kw>
-<kw name="WHEN pesquiso um contrato com o filtro &quot;NOME_DO_PARTICIPANTE”" owner="extrajudicial_service" source_name="pesquiso um contrato com o filtro &quot;${filtro}”">
+<kw name="WHEN pesquiso um contrato com o filtro &quot;CPF_CNPJ”" owner="extrajudicial_service" source_name="pesquiso um contrato com o filtro &quot;${filtro}”">
 <kw name="filtrar pelo campo" owner="extrajudicial_dao">
 <kw name="Run Keyword If" owner="BuiltIn">
 <arg>'${filtro}' == 'CONTRATO'</arg>
 <arg>filtrar numero contrato</arg>
 <doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
-<status status="PASS" start="2024-06-07T16:16:19.055612" elapsed="0.001003"/>
+<status status="PASS" start="2024-06-07T16:44:46.065428" elapsed="0.001004"/>
 </kw>
 <kw name="Run Keyword If" owner="BuiltIn">
-<kw name="filtrar nome participante" owner="extrajudicial_dao">
-<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<arg>//*[@class="dt-card"]</arg>
-<doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2024-06-07T16:16:19.058623" elapsed="0.046655"/>
-</kw>
-<kw name="Get Text" owner="SeleniumLibrary">
-<msg time="2024-06-07T16:16:19.153945" level="INFO">${NOME} = Cristiane Valeria Da Silva</msg>
-<var>${NOME}</var>
-<arg>(//td[@class='ng-star-inserted'])[2]</arg>
-<doc>Returns the text value of the element identified by ``locator``.</doc>
-<status status="PASS" start="2024-06-07T16:16:19.105278" elapsed="0.049670"/>
-</kw>
-<kw name="Set Suite Variable" owner="BuiltIn">
-<msg time="2024-06-07T16:16:19.155952" level="INFO">${NOME} = Cristiane Valeria Da Silva</msg>
-<arg>${NOME}</arg>
-<doc>Makes a variable available everywhere within the scope of the current suite.</doc>
-<status status="PASS" start="2024-06-07T16:16:19.154948" elapsed="0.001004"/>
-</kw>
-<kw name="Log" owner="BuiltIn">
-<msg time="2024-06-07T16:16:19.156956" level="INFO">Cristiane Valeria Da Silva</msg>
-<arg>${NOME}</arg>
-<doc>Logs the given message with the given level.</doc>
-<status status="PASS" start="2024-06-07T16:16:19.156956" elapsed="0.001003"/>
-</kw>
-<kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2024-06-07T16:16:19.158961" level="INFO">Typing text 'Cristiane Valeria Da Silva' into text field 'id:nomeParticipante'.</msg>
-<arg>${filtro.nome_participante}</arg>
-<arg>${NOME}</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2024-06-07T16:16:19.157959" elapsed="0.419502"/>
-</kw>
-<status status="PASS" start="2024-06-07T16:16:19.057619" elapsed="0.520845"/>
-</kw>
 <arg>'${filtro}' == 'NOME_DO_PARTICIPANTE'</arg>
 <arg>filtrar nome participante</arg>
 <doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
-<status status="PASS" start="2024-06-07T16:16:19.056615" elapsed="0.521849"/>
+<status status="PASS" start="2024-06-07T16:44:46.067434" elapsed="0.000000"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<kw name="filtrar cpf_cnpj" owner="extrajudicial_dao">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@class="dt-card"]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2024-06-07T16:44:46.069440" elapsed="0.047553"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2024-06-07T16:44:46.249004" level="INFO">${CPF_CNPJ} = 873.518.031-53</msg>
+<var>${CPF_CNPJ}</var>
+<arg>(//td[@class='ng-star-inserted'])[1]</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2024-06-07T16:44:46.116993" elapsed="0.133014"/>
+</kw>
+<kw name="Set Suite Variable" owner="BuiltIn">
+<msg time="2024-06-07T16:44:46.252015" level="INFO">${CPF_CNPJ} = 873.518.031-53</msg>
+<arg>${CPF_CNPJ}</arg>
+<doc>Makes a variable available everywhere within the scope of the current suite.</doc>
+<status status="PASS" start="2024-06-07T16:44:46.251012" elapsed="0.002006"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2024-06-07T16:44:46.254021" level="INFO">873.518.031-53</msg>
+<arg>${CPF_CNPJ}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2024-06-07T16:44:46.253018" elapsed="0.002271"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2024-06-07T16:44:46.257977" level="INFO">Typing text '873.518.031-53' into text field 'id:cpfCnpj'.</msg>
+<arg>${filtro.cpf_cnpj}</arg>
+<arg>${CPF_CNPJ}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2024-06-07T16:44:46.255969" elapsed="0.503965"/>
+</kw>
+<status status="PASS" start="2024-06-07T16:44:46.068437" elapsed="0.691497"/>
+</kw>
+<arg>'${filtro}' == 'CPF_CNPJ'</arg>
+<arg>filtrar cpf_cnpj</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2024-06-07T16:44:46.068437" elapsed="0.692499"/>
 </kw>
 <arg>${filtro}</arg>
-<status status="PASS" start="2024-06-07T16:16:19.054608" elapsed="0.524859"/>
+<status status="PASS" start="2024-06-07T16:44:46.064425" elapsed="0.696511"/>
 </kw>
 <kw name="clicar no botão" owner="extrajudicial_dao">
 <kw name="Run Keyword If" owner="BuiltIn">
@@ -263,69 +269,75 @@
 <arg>Click Button</arg>
 <arg>Pesquisar</arg>
 <doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
-<status status="PASS" start="2024-06-07T16:16:19.583482" elapsed="0.000000"/>
+<status status="PASS" start="2024-06-07T16:44:46.761939" elapsed="0.000000"/>
 </kw>
 <kw name="Run Keyword If" owner="BuiltIn">
 <arg>'${botao}' == "Limpar"</arg>
 <arg>Click Button</arg>
 <arg>Limpar</arg>
 <doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
-<status status="PASS" start="2024-06-07T16:16:19.584487" elapsed="0.000000"/>
+<status status="PASS" start="2024-06-07T16:44:46.762943" elapsed="0.000000"/>
 </kw>
 <arg>"Pesquisar"</arg>
-<status status="PASS" start="2024-06-07T16:16:19.580474" elapsed="0.005019"/>
+<status status="PASS" start="2024-06-07T16:44:46.760936" elapsed="0.002007"/>
 </kw>
-<status status="PASS" start="2024-06-07T16:16:19.053605" elapsed="0.531888"/>
+<status status="PASS" start="2024-06-07T16:44:46.063421" elapsed="0.700525"/>
 </kw>
-<kw name="THEN o sistema exibe lista com o resultado da pesquisa &quot;NOME_DO_PARTICIPANTE&quot;" owner="extrajudicial_service" source_name="o sistema exibe lista com o resultado da pesquisa &quot;${lista}&quot;">
+<kw name="THEN o sistema exibe lista com o resultado da pesquisa &quot;CPF_CNPJ&quot;" owner="extrajudicial_service" source_name="o sistema exibe lista com o resultado da pesquisa &quot;${lista}&quot;">
 <kw name="resultado da pesquisa" owner="extrajudicial_dao">
 <kw name="Run Keyword If" owner="BuiltIn">
 <arg>'${lista}' == 'CONTRATO'</arg>
 <arg>validar pesquisa contrato</arg>
 <doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
-<status status="PASS" start="2024-06-07T16:16:19.650721" elapsed="0.000000"/>
+<status status="PASS" start="2024-06-07T16:44:46.778203" elapsed="0.001004"/>
 </kw>
 <kw name="Run Keyword If" owner="BuiltIn">
-<kw name="validar pesquisa nome participante" owner="extrajudicial_dao">
-<kw name="Wait Until Element Contains" owner="SeleniumLibrary">
-<arg>(//td[@class='ng-star-inserted'])[2]</arg>
-<arg>${NOME}</arg>
-<doc>Waits until the element ``locator`` contains ``text``.</doc>
-<status status="PASS" start="2024-06-07T16:16:19.652726" elapsed="0.152023"/>
-</kw>
-<kw name="Log" owner="BuiltIn">
-<msg time="2024-06-07T16:16:19.805752" level="INFO">Cristiane Valeria Da Silva</msg>
-<arg>${NOME}</arg>
-<doc>Logs the given message with the given level.</doc>
-<status status="PASS" start="2024-06-07T16:16:19.804749" elapsed="0.001003"/>
-</kw>
-<status status="PASS" start="2024-06-07T16:16:19.651723" elapsed="0.154029"/>
-</kw>
 <arg>'${lista}' == 'NOME_DO_PARTICIPANTE'</arg>
 <arg>validar pesquisa nome participante</arg>
 <doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
-<status status="PASS" start="2024-06-07T16:16:19.651723" elapsed="0.155032"/>
+<status status="PASS" start="2024-06-07T16:44:46.779207" elapsed="0.001003"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<kw name="validar pesquisa cpf_cnpj" owner="extrajudicial_dao">
+<kw name="Wait Until Element Contains" owner="SeleniumLibrary">
+<arg>(//td[@class='ng-star-inserted'])[1]</arg>
+<arg>${CPF_CNPJ}</arg>
+<doc>Waits until the element ``locator`` contains ``text``.</doc>
+<status status="PASS" start="2024-06-07T16:44:46.781213" elapsed="0.047764"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2024-06-07T16:44:46.830985" level="INFO">873.518.031-53</msg>
+<arg>${CPF_CNPJ}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2024-06-07T16:44:46.829981" elapsed="0.001004"/>
+</kw>
+<status status="PASS" start="2024-06-07T16:44:46.780210" elapsed="0.050775"/>
+</kw>
+<arg>'${lista}' == 'CPF_CNPJ'</arg>
+<arg>validar pesquisa cpf_cnpj</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2024-06-07T16:44:46.780210" elapsed="0.050775"/>
 </kw>
 <arg>${lista}</arg>
-<status status="PASS" start="2024-06-07T16:16:19.649716" elapsed="0.157039"/>
+<status status="PASS" start="2024-06-07T16:44:46.778203" elapsed="0.053785"/>
 </kw>
-<status status="PASS" start="2024-06-07T16:16:19.645702" elapsed="0.161053"/>
+<status status="PASS" start="2024-06-07T16:44:46.777201" elapsed="0.054787"/>
 </kw>
 <kw name="Fechar navegador" owner="global" type="TEARDOWN">
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2024-06-07T16:16:20.219693" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-5.png"&gt;&lt;img src="selenium-screenshot-5.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2024-06-07T16:44:47.086925" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2024-06-07T16:16:20.078209" elapsed="0.142489"/>
+<status status="PASS" start="2024-06-07T16:44:46.883798" elapsed="0.204132"/>
 </kw>
 <kw name="Close Browser" owner="SeleniumLibrary">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2024-06-07T16:16:20.221700" elapsed="2.657262"/>
+<status status="PASS" start="2024-06-07T16:44:47.088554" elapsed="4.487871"/>
 </kw>
-<status status="PASS" start="2024-06-07T16:16:20.076202" elapsed="2.802760"/>
+<status status="PASS" start="2024-06-07T16:44:46.882795" elapsed="4.693630"/>
 </kw>
-<status status="PASS" start="2024-06-07T16:16:05.271395" elapsed="17.609575"/>
+<status status="PASS" start="2024-06-07T16:44:29.970358" elapsed="21.606067"/>
 </test>
-<status status="PASS" start="2024-06-07T16:16:02.046719" elapsed="20.837261"/>
+<status status="PASS" start="2024-06-07T16:44:26.741325" elapsed="24.882788"/>
 </suite>
 <statistics>
 <total>

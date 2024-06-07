@@ -26,7 +26,8 @@ class meusDados:
 class filtro:
     contrato            =   "id:contrato"
     nome_participante   =   "id:nomeParticipante"
+    cpf_cnpj            =   "id:cpfCnpj"
 
-class lista:
-    contratoLista       = "(//span[@class='tabular text-xs font-semibold'])[1]"
-    nomeLista           = "(//span[@class='tabular text-xs font-semibold'])[1]"
+# class lista:
+#     contratoLista       = "(//span[@class='tabular text-xs font-semibold'])[1]"
+#     nomeLista           = "(//td[@class='ng-star-inserted'])[2]""

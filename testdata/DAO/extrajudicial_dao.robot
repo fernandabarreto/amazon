@@ -61,6 +61,7 @@ filtrar pelo campo
     [Arguments]    ${filtro}
     Run Keyword If    '${filtro}' == 'CONTRATO'                 filtrar numero contrato
     Run Keyword If    '${filtro}' == 'NOME_DO_PARTICIPANTE'     filtrar nome participante
+    Run Keyword If    '${filtro}' == 'CPF_CNPJ'                 filtrar cpf_cnpj
 
 filtrar numero contrato
     Wait Until Element Is Visible    //*[@class="dt-card"]
@@ -71,20 +72,32 @@ filtrar numero contrato
 
 filtrar nome participante
     Wait Until Element Is Visible    //*[@class="dt-card"]
-    ${NOME}    Get Text            (//td[@class='ng-star-inserted'])[2]
-    Set Suite Variable             ${NOME} 
-    Log                            ${NOME} 
-    Input Text                     ${filtro.nome_participante}    ${NOME} 
+    ${NOME}    Get Text              (//td[@class='ng-star-inserted'])[2]
+    Set Suite Variable               ${NOME} 
+    Log                              ${NOME} 
+    Input Text                       ${filtro.nome_participante}    ${NOME} 
+
+filtrar cpf_cnpj
+    Wait Until Element Is Visible    //*[@class="dt-card"]
+    ${CPF_CNPJ}    Get Text          (//td[@class='ng-star-inserted'])[1]
+    Set Suite Variable               ${CPF_CNPJ} 
+    Log                              ${CPF_CNPJ} 
+    Input Text                       ${filtro.cpf_cnpj}    ${CPF_CNPJ} 
 
 resultado da pesquisa
     [Arguments]    ${lista}
     Run Keyword If    '${lista}' == 'CONTRATO'                validar pesquisa contrato
     Run Keyword If    '${lista}' == 'NOME_DO_PARTICIPANTE'    validar pesquisa nome participante
+    Run Keyword If    '${lista}' == 'CPF_CNPJ'                validar pesquisa cpf_cnpj
 
 validar pesquisa contrato
     Wait Until Element Contains    (//span[@class='tabular text-xs font-semibold'])[1]    ${CONTRATO}
     Log     ${CONTRATO}
 
 validar pesquisa nome participante
-    Wait Until Element Contains    (//td[@class='ng-star-inserted'])[2]    ${NOME}
+    Wait Until Element Contains    (//td[@class='ng-star-inserted'])[2]                   ${NOME}
     Log    ${NOME}
+
+validar pesquisa cpf_cnpj
+    Wait Until Element Contains     (//td[@class='ng-star-inserted'])[1]                  ${CPF_CNPJ}
+    Log    ${CPF_CNPJ}
