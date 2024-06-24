@@ -23,6 +23,14 @@ pesquiso um contrato com o filtro "${filtro}”
     filtrar pelo campo    ${filtro}
     clicar no botão    "Pesquisar"
 
-o sistema exibe lista com o resultado da pesquisa "${lista}"
-    resultado da pesquisa    ${lista}
+
+pesquiso um contrato com o filtro combobox "${filtro_combo}" "${opcao}"
+    filtrar pela combo    ${filtro_combo}
+    selecionar opcao      ${opcao}
+    clicar no botão       "Pesquisar"
+o sistema exibe lista com o resultado da pesquisa "${coluna}"
+    resultado da pesquisa    ${coluna}
+
+o sistema exibe lista com o resultado da pesquisa combo "${coluna}" "${opcao}"
+    resultado da pesquisa combo    ${coluna}    ${opcao}
     

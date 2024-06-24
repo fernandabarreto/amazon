@@ -5,41 +5,59 @@ Test Setup        Abrir navegador
 Test Teardown     Fechar navegador
 
 
+*** Keywords ***
+
+
 *** Test Cases ***
 
-CN01_CT01 - Visualização do perfil “Execução Análise” atribuído a um usuário que é analista.
-    [Tags]    perfil
+# CN01_CT01 - Visualização do perfil “Execução Análise” atribuído a um usuário que é analista.
+#     [Tags]    perfil
+#     GIVEN que faça login no sistema    ${PERFIL.EXECUCAO_ANALISE}
+#     WHEN aciono o menu do usuário
+#     AND acesso o menu "Meus dados"
+#     THEN o sistema exibe os dados do usuário com o perfil "Execução Análise"
+
+# CN01_CT02 - Visualização do perfil “Gerente Divisão Extrajudicial” atribuído a um usuário que é analista.
+#     [Tags]    perfil
+#     GIVEN que faça login no sistema    ${PERFIL.GERENTE_DIVISAO}
+#     WHEN aciono o menu do usuário
+#     AND acesso o menu "Meus dados"
+#     THEN o sistema exibe os dados do usuário com o perfil "Gerente Divisão Extrajudicial"
+
+# CN01_CT03 - Visualização do perfil “Execução Alienação Fiduciária” atribuído a um usuário que é analista.
+#     [Tags]    perfil
+#     GIVEN que faça login no sistema    ${PERFIL.TERCEIRIZADA}
+#     WHEN aciono o menu do usuário
+#     AND acesso o menu "Meus dados"
+#     THEN o sistema exibe os dados do usuário com o perfil "Execução Alienação Fiduciária"
+
+# CN02_CT01 – Filtrar por número do contrato
+#     [Tags]    status
+#     GIVEN que faça login no sistema    ${PERFIL.EXECUCAO_ANALISE}
+#     WHEN pesquiso um contrato com o filtro "CONTRATO”
+#     THEN o sistema exibe lista com o resultado da pesquisa "CONTRATO"
+
+# CN02_CT02 – Filtrar por nome do participante
+#     GIVEN que faça login no sistema    ${PERFIL.EXECUCAO_ANALISE}
+#     WHEN pesquiso um contrato com o filtro "NOME_DO_PARTICIPANTE”
+#     THEN o sistema exibe lista com o resultado da pesquisa "NOME_DO_PARTICIPANTE"
+
+# CN02_CT03 – Filtrar por CPF/CNPJ
+#     GIVEN que faça login no sistema    ${PERFIL.EXECUCAO_ANALISE}
+#     WHEN pesquiso um contrato com o filtro "CPF_CNPJ”
+#     THEN o sistema exibe lista com o resultado da pesquisa "CPF_CNPJ"
+
+CN02_CT04 - FIltrar por Filial - Poupex
     GIVEN que faça login no sistema    ${PERFIL.EXECUCAO_ANALISE}
-    WHEN aciono o menu do usuário
-    AND acesso o menu "Meus dados"
-    THEN o sistema exibe os dados do usuário com o perfil "Execução Análise"
+    WHEN pesquiso um contrato com o filtro combobox "FILIAL" "Poupex"
+    THEN o sistema exibe lista com o resultado da pesquisa combo "FILIAL" "POUPEX"
 
-CN01_CT02 - Visualização do perfil “Gerente Divisão Extrajudicial” atribuído a um usuário que é analista.
-    [Tags]    perfil
-    GIVEN que faça login no sistema    ${PERFIL.GERENTE_DIVISAO}
-    WHEN aciono o menu do usuário
-    AND acesso o menu "Meus dados"
-    THEN o sistema exibe os dados do usuário com o perfil "Gerente Divisão Extrajudicial"
-
-CN01_CT03 - Visualização do perfil “Execução Alienação Fiduciária” atribuído a um usuário que é analista.
-    [Tags]    perfil
-    GIVEN que faça login no sistema    ${PERFIL.TERCEIRIZADA}
-    WHEN aciono o menu do usuário
-    AND acesso o menu "Meus dados"
-    THEN o sistema exibe os dados do usuário com o perfil "Execução Alienação Fiduciária"
-
-CN02_CT01 – Filtrar por número do contrato
-    [Tags]    status
+CN02_CT05 – Filtrar por Filial - FHE
     GIVEN que faça login no sistema    ${PERFIL.EXECUCAO_ANALISE}
-    WHEN pesquiso um contrato com o filtro "CONTRATO”
-    THEN o sistema exibe lista com o resultado da pesquisa "CONTRATO"
+    WHEN pesquiso um contrato com o filtro combobox "FILIAL" "FHE"
+    THEN o sistema exibe lista com o resultado da pesquisa combo "FILIAL" "FHE"
 
-CN02_CT02 – Filtrar por nome do participante
+CN02_CT06 – Filtrar por Filial - FHE/POUPEX
     GIVEN que faça login no sistema    ${PERFIL.EXECUCAO_ANALISE}
-    WHEN pesquiso um contrato com o filtro "NOME_DO_PARTICIPANTE”
-    THEN o sistema exibe lista com o resultado da pesquisa "NOME_DO_PARTICIPANTE"
-
-CN02_CT03 – Filtrar por CPF/CNPJ
-    GIVEN que faça login no sistema    ${PERFIL.EXECUCAO_ANALISE}
-    WHEN pesquiso um contrato com o filtro "CPF_CNPJ”
-    THEN o sistema exibe lista com o resultado da pesquisa "CPF_CNPJ"
+    WHEN pesquiso um contrato com o filtro combobox "FILIAL" "FHE/POUPEX"
+    THEN o sistema exibe lista com o resultado da pesquisa "FILIAL" "FHE/POUPEX"

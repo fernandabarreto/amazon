@@ -27,6 +27,11 @@ class filtro:
     contrato            =   "id:contrato"
     nome_participante   =   "id:nomeParticipante"
     cpf_cnpj            =   "id:cpfCnpj"
+    combo_filial        =   "//span[contains(.,'Todas as filiais')]"
+
+class logo:
+    poupex              =   "(//img[@alt='Logo Poupex'])[1]"
+    fhe                 =   "(//img[@alt='Logo FHE'])[1]"
 
 # class lista:
 #     contratoLista       = "(//span[@class='tabular text-xs font-semibold'])[1]"

@@ -63,6 +63,23 @@ filtrar pelo campo
     Run Keyword If    '${filtro}' == 'NOME_DO_PARTICIPANTE'     filtrar nome participante
     Run Keyword If    '${filtro}' == 'CPF_CNPJ'                 filtrar cpf_cnpj
 
+filtrar pela combo
+    [Arguments]    ${filtro_combo}
+    Run Keyword If    '${filtro_combo}' == 'FILIAL'    Click Element    ${filtro.combo_filial}
+
+selecionar opcao   
+    [Arguments]    ${opcao}
+    Set Suite Variable    ${opcao}
+    Run Keyword If    '${opcao}' == 'Poupex'
+    ...    Click Element    //span[text()="Poupex"]
+    ...  ELSE IF    '${opcao}' == 'FHE'
+    ...    Click Element    //span[text()="FHE"]
+    ...  ELSE
+    ...    Click Element    //span[text()="FHE/POUPEX"]
+    # Run Keyword If    '${opcao}' == 'Poupex'        Click Element    //span[text()="Poupex"]
+    # Run Keyword If    '${opcao}' == 'FHE'           Click Element    //span[text()="FHE"]
+    # Run Keyword If    '${opcao}' == 'FHE/POUPEX'    Click Element    //span[text()="FHE/POUPEX"]
+
 filtrar numero contrato
     Wait Until Element Is Visible    //*[@class="dt-card"]
     ${CONTRATO}    Get Text          (//span[@class='tabular text-xs font-semibold'])[1]
@@ -85,10 +102,15 @@ filtrar cpf_cnpj
     Input Text                       ${filtro.cpf_cnpj}    ${CPF_CNPJ} 
 
 resultado da pesquisa
-    [Arguments]    ${lista}
-    Run Keyword If    '${lista}' == 'CONTRATO'                validar pesquisa contrato
-    Run Keyword If    '${lista}' == 'NOME_DO_PARTICIPANTE'    validar pesquisa nome participante
-    Run Keyword If    '${lista}' == 'CPF_CNPJ'                validar pesquisa cpf_cnpj
+    [Arguments]    ${coluna}
+    Run Keyword If    '${coluna}' == 'CONTRATO'                validar pesquisa contrato
+    Run Keyword If    '${coluna}' == 'NOME_DO_PARTICIPANTE'    validar pesquisa nome participante
+    Run Keyword If    '${coluna}' == 'CPF_CNPJ'                validar pesquisa cpf_cnpj
+
+resultado da pesquisa combo
+    [Arguments]    ${coluna}    ${item_pesquisa}
+    Sleep    2s
+    Run Keyword If    '${coluna}' == 'FILIAL'                  validar pesquisa filial    ${opcao}
 
 validar pesquisa contrato
     Wait Until Element Contains    (//span[@class='tabular text-xs font-semibold'])[1]    ${CONTRATO}
@@ -101,3 +123,15 @@ validar pesquisa nome participante
 validar pesquisa cpf_cnpj
     Wait Until Element Contains     (//td[@class='ng-star-inserted'])[1]                  ${CPF_CNPJ}
     Log    ${CPF_CNPJ}
+
+validar pesquisa filial
+    [Arguments]    ${opcao} 
+    Run Keyword If    '${opcao}' == 'Poupex'
+    ...    Page Should Contain Image        ${logo.poupex}
+    # ...    Page Should Not Contain Image    (//img[@alt='Logo FHE'])[1]
+    Run Keyword If    '${opcao}' == 'FHE'
+    ...    Page Should Contain Image        ${logo.fhe}
+    ...    Page Should Not Contain Image    ${logo.poupex}  
+    Run Keyword If    '${opcao}' == 'FHE/POUPEX'
+    ...    Page Should Contain Image        ${logo.fhe}
+    ...    Page Should Contain Image        ${logo.poupex}
