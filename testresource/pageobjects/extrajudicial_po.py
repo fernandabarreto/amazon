@@ -28,11 +28,14 @@ class filtro:
     nome_participante   =   "id:nomeParticipante"
     cpf_cnpj            =   "id:cpfCnpj"
     combo_filial        =   "//span[contains(.,'Todas as filiais')]"
+    combo_sit_especial  =   "//span[contains(.,'Todas as situações')]"
+
 
 class logo:
     poupex              =   "(//img[@alt='Logo Poupex'])[1]"
     fhe                 =   "(//img[@alt='Logo FHE'])[1]"
 
-# class lista:
-#     contratoLista       = "(//span[@class='tabular text-xs font-semibold'])[1]"
-#     nomeLista           = "(//td[@class='ng-star-inserted'])[2]""
+class combo_sit_especial:
+    pre_execucao        =   "//span[@class='ng-star-inserted'][contains(.,'Pré-Execução')]"
+    alienacao_fhe       =   "//span[@class='ng-star-inserted'][contains(.,'Execução Alienação Fiduciária - FHE')]"
+    alienacao_poupex    =   "//span[@class='ng-star-inserted'][contains(.,'Execução Alienação Fiduciária - POUPEX')]"

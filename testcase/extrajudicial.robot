@@ -34,30 +34,45 @@ Test Teardown     Fechar navegador
 # CN02_CT01 – Filtrar por número do contrato
 #     [Tags]    status
 #     GIVEN que faça login no sistema    ${PERFIL.EXECUCAO_ANALISE}
-#     WHEN pesquiso um contrato com o filtro "CONTRATO”
+#     WHEN pesquiso um contrato com o filtro "CONTRATO” "Pesquisar"
 #     THEN o sistema exibe lista com o resultado da pesquisa "CONTRATO"
 
 # CN02_CT02 – Filtrar por nome do participante
 #     GIVEN que faça login no sistema    ${PERFIL.EXECUCAO_ANALISE}
-#     WHEN pesquiso um contrato com o filtro "NOME_DO_PARTICIPANTE”
+#     WHEN pesquiso um contrato com o filtro "NOME_DO_PARTICIPANTE” "Pesquisar"
 #     THEN o sistema exibe lista com o resultado da pesquisa "NOME_DO_PARTICIPANTE"
 
 # CN02_CT03 – Filtrar por CPF/CNPJ
 #     GIVEN que faça login no sistema    ${PERFIL.EXECUCAO_ANALISE}
-#     WHEN pesquiso um contrato com o filtro "CPF_CNPJ”
+#     WHEN pesquiso um contrato com o filtro "CPF_CNPJ” "Pesquisar"
 #     THEN o sistema exibe lista com o resultado da pesquisa "CPF_CNPJ"
 
-CN02_CT04 - FIltrar por Filial - Poupex
-    GIVEN que faça login no sistema    ${PERFIL.EXECUCAO_ANALISE}
-    WHEN pesquiso um contrato com o filtro combobox "FILIAL" "Poupex"
-    THEN o sistema exibe lista com o resultado da pesquisa combo "FILIAL" "POUPEX"
+# CN02_CT04 - FIltrar por Filial - Poupex
+#     GIVEN que faça login no sistema    ${PERFIL.EXECUCAO_ANALISE}
+#     WHEN pesquiso um contrato com o filtro combobox "FILIAL" "Poupex" "Pesquisar"
+#     THEN o sistema exibe lista com o resultado da pesquisa combo "FILIAL" "POUPEX"
 
-CN02_CT05 – Filtrar por Filial - FHE
-    GIVEN que faça login no sistema    ${PERFIL.EXECUCAO_ANALISE}
-    WHEN pesquiso um contrato com o filtro combobox "FILIAL" "FHE"
-    THEN o sistema exibe lista com o resultado da pesquisa combo "FILIAL" "FHE"
+# CN02_CT05 – Filtrar por Filial - FHE
+#     GIVEN que faça login no sistema    ${PERFIL.EXECUCAO_ANALISE}
+#     WHEN pesquiso um contrato com o filtro combobox "FILIAL" "FHE" "Pesquisar"
+#     THEN o sistema exibe lista com o resultado da pesquisa combo "FILIAL" "FHE"
 
-CN02_CT06 – Filtrar por Filial - FHE/POUPEX
+# CN02_CT06 – Filtrar por Filial - FHE/POUPEX
+#     GIVEN que faça login no sistema    ${PERFIL.EXECUCAO_ANALISE}
+#     WHEN pesquiso um contrato com o filtro combobox "FILIAL" "FHE/POUPEX" "Pesquisar"
+#     THEN o sistema exibe lista com o resultado da pesquisa combo "FILIAL" "FHE/POUPEX"
+
+CN02_CT07 – Filtrar por Situação Especial - Pré Execução
     GIVEN que faça login no sistema    ${PERFIL.EXECUCAO_ANALISE}
-    WHEN pesquiso um contrato com o filtro combobox "FILIAL" "FHE/POUPEX"
-    THEN o sistema exibe lista com o resultado da pesquisa "FILIAL" "FHE/POUPEX"
+    WHEN pesquiso um contrato com o filtro combobox "SIT_ESPECIAL" "Pré-Execução" "Pesquisar"
+    THEN o sistema exibe lista com o resultado da pesquisa combo "SIT_ESPECIAL" "Pré-Execução"
+
+CN02_CT08 – Filtrar por Situação Especial - Execução Alienação Fiduciária - FHE
+    GIVEN que faça login no sistema    ${PERFIL.EXECUCAO_ANALISE}
+    WHEN pesquiso um contrato com o filtro combobox "SIT_ESPECIAL" "Execução Alienação Fiduciária - FHE" "Pesquisar"
+    THEN o sistema exibe lista com o resultado da pesquisa combo "SIT_ESPECIAL" "Execução Alienação Fiduciária - FHE"
+
+CN02_CT09 – Filtrar por Situação Especial - Execução Alienação Fiduciária - POUPEX
+    GIVEN que faça login no sistema    ${PERFIL.EXECUCAO_ANALISE}
+    WHEN pesquiso um contrato com o filtro combobox "SIT_ESPECIAL" "Execução Alienação Fiduciária - POUPEX" "Pesquisar"
+    THEN o sistema exibe lista com o resultado da pesquisa combo "SIT_ESPECIAL" "Execução Alienação Fiduciária - POUPEX"

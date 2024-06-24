@@ -54,8 +54,8 @@ dados Terceirizada
 
 clicar no botão
     [Arguments]    ${botao}
-    Run Keyword If    '${botao}' == "Pesquisar"    Click Button    Pesquisar
-    Run Keyword If    '${botao}' == "Limpar"       Click Button    Limpar
+    Run Keyword If    '${botao}' == 'Pesquisar'    Click Button    Pesquisar
+    Run Keyword If    '${botao}' == 'Limpar'       Click Button    Limpar
 
 filtrar pelo campo
     [Arguments]    ${filtro}
@@ -65,24 +65,28 @@ filtrar pelo campo
 
 filtrar pela combo
     [Arguments]    ${filtro_combo}
-    Run Keyword If    '${filtro_combo}' == 'FILIAL'    Click Element    ${filtro.combo_filial}
+    Run Keyword If    '${filtro_combo}' == 'FILIAL'          Click Element    ${filtro.combo_filial}
+    Run Keyword If    '${filtro_combo}' == 'SIT_ESPECIAL'    Click Element    ${filtro.combo_sit_especial}
 
 selecionar opcao   
     [Arguments]    ${opcao}
     Set Suite Variable    ${opcao}
-    Run Keyword If    '${opcao}' == 'Poupex'
-    ...    Click Element    //span[text()="Poupex"]
-    ...  ELSE IF    '${opcao}' == 'FHE'
-    ...    Click Element    //span[text()="FHE"]
-    ...  ELSE
-    ...    Click Element    //span[text()="FHE/POUPEX"]
-    # Run Keyword If    '${opcao}' == 'Poupex'        Click Element    //span[text()="Poupex"]
-    # Run Keyword If    '${opcao}' == 'FHE'           Click Element    //span[text()="FHE"]
-    # Run Keyword If    '${opcao}' == 'FHE/POUPEX'    Click Element    //span[text()="FHE/POUPEX"]
+    # Run Keyword If    '${opcao}' == 'Poupex'
+    # ...    Click Element    //span[text()="Poupex"]
+    # ...  ELSE IF    '${opcao}' == 'FHE'
+    # ...    Click Element    //span[text()="FHE"]
+    # ...  ELSE
+    # ...    Click Element    //span[text()="FHE/POUPEX"]
+    Run Keyword If    '${opcao}' == 'Poupex'                                     Click Element    //span[text()="Poupex"]
+    Run Keyword If    '${opcao}' == 'FHE'                                        Click Element    //span[text()="FHE"]
+    Run Keyword If    '${opcao}' == 'FHE/POUPEX'                                 Click Element    //span[text()="FHE/POUPEX"]
+    Run Keyword If    '${opcao}' == 'Pré-Execução'                               Click Element    ${combo_sit_especial.pre_execucao}
+    Run Keyword If    '${opcao}' == 'Execução Alienação Fiduciária - FHE'        Click Element    ${combo_sit_especial.alienacao_fhe}
+    Run Keyword If    '${opcao}' == 'Execução Alienação Fiduciária - POUPEX'     Click Element    ${combo_sit_especial.alienacao_poupex}
 
 filtrar numero contrato
     Wait Until Element Is Visible    //*[@class="dt-card"]
-    ${CONTRATO}    Get Text          (//span[@class='tabular text-xs font-semibold'])[1]
+    ${CONTRATO}    Get Text          (//span[@class='tabular text-xs font-semibold'])[2]
     Set Suite Variable               ${CONTRATO}
     Log                              ${CONTRATO}
     Input Text                       ${filtro.contrato}    ${CONTRATO}
@@ -110,7 +114,8 @@ resultado da pesquisa
 resultado da pesquisa combo
     [Arguments]    ${coluna}    ${item_pesquisa}
     Sleep    2s
-    Run Keyword If    '${coluna}' == 'FILIAL'                  validar pesquisa filial    ${opcao}
+    Run Keyword If    '${coluna}' == 'FILIAL'                  validar pesquisa filial               ${opcao}
+    Run Keyword If    '${coluna}' == 'SIT_ESPECIAL'            validar pesquisa situacao especial    ${opcao}  
 
 validar pesquisa contrato
     Wait Until Element Contains    (//span[@class='tabular text-xs font-semibold'])[1]    ${CONTRATO}
@@ -135,3 +140,15 @@ validar pesquisa filial
     Run Keyword If    '${opcao}' == 'FHE/POUPEX'
     ...    Page Should Contain Image        ${logo.fhe}
     ...    Page Should Contain Image        ${logo.poupex}
+
+validar pesquisa situacao especial
+    [Arguments]    ${opcao} 
+    Run Keyword If    '${opcao}' == 'Pré-Execução'
+    # ...    Wait Until Element Contains    (//span[@class='text-xs'][contains(.,'Pré-Execução')])[1]
+    ...    Wait Until Element Contains    (//span[@class='text-xs'])[2]   Pré-Execução
+
+    Run Keyword If    '${opcao}' == 'Execução Alienação Fiduciária - FHE'
+    ...    Wait Until Element Contains    (//span[@class='text-xs'])[2]    Execução Alienação Fiduciária - FHE
+
+    Run Keyword If    '${opcao}' == 'Execução Alienação Fiduciária - POUPEX'
+    ...    Wait Until Element Contains    (//span[@class='text-xs'])[2]    Execução Alienação Fiduciária - POUPEX

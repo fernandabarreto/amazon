@@ -19,15 +19,14 @@ o sistema exibe os dados do usuário com o perfil "${dados}"
     validar dados perfil    ${dados}
     
 #################################### CT's CENÁRIO 02 ####################################
-pesquiso um contrato com o filtro "${filtro}”
+pesquiso um contrato com o filtro "${filtro}” "${botao}"
     filtrar pelo campo    ${filtro}
-    clicar no botão    "Pesquisar"
+    clicar no botão       ${botao}
 
-
-pesquiso um contrato com o filtro combobox "${filtro_combo}" "${opcao}"
+pesquiso um contrato com o filtro combobox "${filtro_combo}" "${opcao}" "${botao}"
     filtrar pela combo    ${filtro_combo}
     selecionar opcao      ${opcao}
-    clicar no botão       "Pesquisar"
+    clicar no botão       ${botao}
 o sistema exibe lista com o resultado da pesquisa "${coluna}"
     resultado da pesquisa    ${coluna}
 
