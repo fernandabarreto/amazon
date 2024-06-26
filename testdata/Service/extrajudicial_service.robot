@@ -27,9 +27,16 @@ pesquiso um contrato com o filtro combobox "${filtro_combo}" "${opcao}" "${botao
     filtrar pela combo    ${filtro_combo}
     selecionar opcao      ${opcao}
     clicar no botão       ${botao}
+
+pesquiso um contrato com o filtro combobox status "${filtro_combo}" "${opcao}" "${combo_status}" "${opcao_status}" "${botao}"
+    filtrar pela combo        ${filtro_combo}
+    selecionar opcao          ${opcao}
+    filtrar pela combo        ${combo_status}
+    selecionar opcao status   ${opcao_status}
+    clicar no botão           ${botao}
 o sistema exibe lista com o resultado da pesquisa "${coluna}"
     resultado da pesquisa    ${coluna}
 
-o sistema exibe lista com o resultado da pesquisa combo "${coluna}" "${opcao}"
+o sistema exibe lista com o resultado da pesquisa combobox "${coluna}" "${opcao}"
     resultado da pesquisa combo    ${coluna}    ${opcao}
     

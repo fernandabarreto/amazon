@@ -29,7 +29,7 @@ class filtro:
     cpf_cnpj            =   "id:cpfCnpj"
     combo_filial        =   "//span[contains(.,'Todas as filiais')]"
     combo_sit_especial  =   "//span[contains(.,'Todas as situações')]"
-
+    combo_status              =   "//span[contains(.,'Todos os status')]"
 
 class logo:
     poupex              =   "(//img[@alt='Logo Poupex'])[1]"
@@ -39,3 +39,10 @@ class combo_sit_especial:
     pre_execucao        =   "//span[@class='ng-star-inserted'][contains(.,'Pré-Execução')]"
     alienacao_fhe       =   "//span[@class='ng-star-inserted'][contains(.,'Execução Alienação Fiduciária - FHE')]"
     alienacao_poupex    =   "//span[@class='ng-star-inserted'][contains(.,'Execução Alienação Fiduciária - POUPEX')]"
+
+class combo_status:
+    em_analise          =   "//span[@class='ng-star-inserted'][contains(.,'Em análise')]"
+    em_andamento        =   "//span[@class='ng-star-inserted'][contains(.,'Em andamento')]"
+    em_aprovacao        =   "//span[@class='ng-star-inserted'][contains(.,'Em aprovação')]"
+    aprovado            =   "//span[@class='ng-star-inserted'][contains(.,'Aprovado')]"
+    indeferido          =   "//span[@class='ng-star-inserted'][contains(.,'Indeferido')]"

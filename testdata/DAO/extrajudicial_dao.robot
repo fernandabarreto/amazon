@@ -67,22 +67,26 @@ filtrar pela combo
     [Arguments]    ${filtro_combo}
     Run Keyword If    '${filtro_combo}' == 'FILIAL'          Click Element    ${filtro.combo_filial}
     Run Keyword If    '${filtro_combo}' == 'SIT_ESPECIAL'    Click Element    ${filtro.combo_sit_especial}
+    Run Keyword If    '${filtro_combo}' == 'STATUS'          Click Element    ${filtro.combo_status}
 
 selecionar opcao   
     [Arguments]    ${opcao}
     Set Suite Variable    ${opcao}
-    # Run Keyword If    '${opcao}' == 'Poupex'
-    # ...    Click Element    //span[text()="Poupex"]
-    # ...  ELSE IF    '${opcao}' == 'FHE'
-    # ...    Click Element    //span[text()="FHE"]
-    # ...  ELSE
-    # ...    Click Element    //span[text()="FHE/POUPEX"]
     Run Keyword If    '${opcao}' == 'Poupex'                                     Click Element    //span[text()="Poupex"]
     Run Keyword If    '${opcao}' == 'FHE'                                        Click Element    //span[text()="FHE"]
     Run Keyword If    '${opcao}' == 'FHE/POUPEX'                                 Click Element    //span[text()="FHE/POUPEX"]
     Run Keyword If    '${opcao}' == 'Pré-Execução'                               Click Element    ${combo_sit_especial.pre_execucao}
     Run Keyword If    '${opcao}' == 'Execução Alienação Fiduciária - FHE'        Click Element    ${combo_sit_especial.alienacao_fhe}
     Run Keyword If    '${opcao}' == 'Execução Alienação Fiduciária - POUPEX'     Click Element    ${combo_sit_especial.alienacao_poupex}
+
+selecionar opcao status  
+    [Arguments]    ${opcao_status}
+    Set Suite Variable    ${opcao_status}
+    Run Keyword If    '${opcao_status}' == 'Em análise'                          Click Element    ${combo_status.em_analise}
+    Run Keyword If    '${opcao_status}' == 'Em andamento'                        Click Element    ${combo_status.em_andamento}
+    # Run Keyword If    '${opcao_status}' == 'Em aprovação'                        Click Element    ${combo_status.em_aprovacao}
+    # Run Keyword If    '${opcao_status}' == 'Aprovado'                            Click Element    ${combo_status.aprovado}
+    # Run Keyword If    '${opcao_status}' == 'Indeferido'                          Click Element    ${combo_status.indeferido}
 
 filtrar numero contrato
     Wait Until Element Is Visible    //*[@class="dt-card"]
@@ -112,11 +116,16 @@ resultado da pesquisa
     Run Keyword If    '${coluna}' == 'CPF_CNPJ'                validar pesquisa cpf_cnpj
 
 resultado da pesquisa combo
-    [Arguments]    ${coluna}    ${item_pesquisa}
-    Sleep    2s
+    [Arguments]    ${coluna}    ${opcao}
+    Sleep    1s
     Run Keyword If    '${coluna}' == 'FILIAL'                  validar pesquisa filial               ${opcao}
-    Run Keyword If    '${coluna}' == 'SIT_ESPECIAL'            validar pesquisa situacao especial    ${opcao}  
+    Run Keyword If    '${coluna}' == 'SIT_ESPECIAL'            validar pesquisa situacao especial    ${opcao}
+    Run Keyword If    '${coluna}' == 'STATUS'                  validar pesquisa status               ${opcao}
 
+resultado da pesquisa combo status
+    [Arguments]    ${coluna}    ${opcao_status}
+    Sleep    1s
+    Run Keyword If    '${coluna}' == 'STATUS'                  validar pesquisa status               ${opcao_status}
 validar pesquisa contrato
     Wait Until Element Contains    (//span[@class='tabular text-xs font-semibold'])[1]    ${CONTRATO}
     Log     ${CONTRATO}
@@ -152,3 +161,12 @@ validar pesquisa situacao especial
 
     Run Keyword If    '${opcao}' == 'Execução Alienação Fiduciária - POUPEX'
     ...    Wait Until Element Contains    (//span[@class='text-xs'])[2]    Execução Alienação Fiduciária - POUPEX
+
+validar pesquisa status
+    [Arguments]    ${opcao_status} 
+    Run Keyword If    '${opcao_status}' == 'Em análise'          Wait Until Element Contains    ${STATUS}    Em análise
+    Run Keyword If    '${opcao_status}' == 'Em andamento'        Wait Until Element Contains    ${STATUS}    Em andamento
+    # Run Keyword If    '${opcao_status}' == 'Em aprovação'        Wait Until Element Contains    ${STATUS}    Em aprovação
+    # Run Keyword If    '${opcao_status}' == 'Aprovado'            Wait Until Element Contains    ${STATUS}    Aprovado
+    # Run Keyword If    '${opcao_status}' == 'Indeferido'          Wait Until Element Contains    ${STATUS}    Indeferido
+    

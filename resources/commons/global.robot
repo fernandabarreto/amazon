@@ -11,6 +11,7 @@ Library    ../../testresource/pageobjects/extrajudicial_po.py
 ...                         GERENTE_DIVISAO=01075947146
 ...                         TERCEIRIZADA=03485932108
 ...                         SEMACESSO=00000000000
+${STATUS}                   //table//tr[1]/td[7]/span[2]
 # ${ANALISTA}                NOME=ALYSSON Vicuna de Oliveira
 # ...                        CPF="712.259.191-34"
 # ...                        EMAIL="alysson.oliveira@poupex.com.br"
