@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.2.2 (Python 3.13.3 on win32)" generated="2025-10-13T21:00:40.137762" rpa="false" schemaversion="5">
+<suite id="s1" name="Amazon" source="C:\amazon\testcase\amazon.robot">
+<test id="s1-t1" name="CT004 - remover Produto do Carrinho" line="29">
+<kw name="Abrir navegador" owner="global" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-10-13T21:00:41.019322" level="INFO">Opening browser 'Chrome' to base url 'https://www.amazon.com.br/'.</msg>
+<arg>${url.amazon}</arg>
+<arg>${url.BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-10-13T21:00:41.017706" elapsed="4.789093"/>
+</kw>
+<status status="PASS" start="2025-10-13T21:00:41.015419" elapsed="4.791762"/>
+</kw>
+<kw name="GIVEN que estou na home page da Amazon.com.br" owner="amazon_service">
+<kw name="home page da Amazon" owner="amazon_dao">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-13T21:00:45.883649" level="INFO">Clicking element '//input[@id='twotabsearchtextbox']'.</msg>
+<arg>${pesquisaproduto.buttonTexto}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-13T21:00:45.881773" elapsed="0.946809"/>
+</kw>
+<status status="PASS" start="2025-10-13T21:00:45.881011" elapsed="0.948189"/>
+</kw>
+<status status="PASS" start="2025-10-13T21:00:45.880038" elapsed="0.949671"/>
+</kw>
+<kw name="AND pesquisar pelo produto &quot;Xbox Series S&quot;" owner="amazon_dao" source_name="pesquisar pelo produto &quot;${pesquisaproduto.adicionarText}&quot;">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-13T21:00:46.834960" level="INFO">Typing text 'Xbox Series S' into text field '//input[@id='twotabsearchtextbox']'.</msg>
+<arg>${pesquisaproduto.adicionarTexto}</arg>
+<arg>${pesquisaproduto.adicionarText}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-13T21:00:46.833101" elapsed="0.477664"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-13T21:00:47.314262" level="INFO">Clicking element '//input[@id='nav-search-submit-button']'.</msg>
+<arg>${pesquisaproduto.buttonPesuisa}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-13T21:00:47.312397" elapsed="3.668353"/>
+</kw>
+<status status="PASS" start="2025-10-13T21:00:46.831760" elapsed="4.149343"/>
+</kw>
+<kw name="THEN adicionar no carrinho de compras" owner="amazon_dao">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-13T21:00:50.985461" level="INFO">Clicking element '//span[text()='Console Xbox Series S']'.</msg>
+<arg>${comprarProduto.buttonCarrinho}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-13T21:00:50.983941" elapsed="6.166497"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-10-13T21:00:57.152602" level="INFO">Clicking button '//input[@id='add-to-cart-button']'.</msg>
+<arg>${comprarProduto.buttonAdcCarrinho}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-13T21:00:57.150945" elapsed="1.004043"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${comprarProduto.buttonProtecao}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-10-13T21:00:58.155675" elapsed="0.411450"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-13T21:00:58.569100" level="INFO">Clicking element '//input[@type='submit' and contains(@class, 'a-button-input') and @aria-labelledby='attachSiNoCoverage-announce']'.</msg>
+<arg>${comprarProduto.buttonProtecao}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-13T21:00:58.567621" elapsed="0.504973"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-13T21:01:04.074085" level="INFO">Slept 5 seconds.</msg>
+<arg>05</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-13T21:00:59.073090" elapsed="5.001183"/>
+</kw>
+<status status="PASS" start="2025-10-13T21:00:50.983004" elapsed="13.091458"/>
+</kw>
+<kw name="AND remover Produto do Carrinho" owner="amazon_dao">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-13T21:01:04.077072" level="INFO">Clicking element '//span[@id='nav-cart-count']'.</msg>
+<arg>${limparproduto.buttonCarrinho}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-13T21:01:04.075905" elapsed="1.575471"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-13T21:01:05.652778" level="INFO">Clicking element '//button[@class='a-declarative' and @data-action='a-stepper-decrement' and @data-a-selector='decrement' and @aria-label='Excluir Console Xbox Series S']'.</msg>
+<arg>${limparproduto.buttonClear}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-13T21:01:05.651739" elapsed="0.553115"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-13T21:01:11.206393" level="INFO">Slept 5 seconds.</msg>
+<arg>05</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-13T21:01:06.205299" elapsed="5.001523"/>
+</kw>
+<status status="PASS" start="2025-10-13T21:01:04.075131" elapsed="7.132022"/>
+</kw>
+<kw name="Take Screenshot" owner="Screenshot" type="TEARDOWN">
+<msg time="2025-10-13T21:01:11.366567" level="INFO" html="true">&lt;a href="screenshot_112.jpg"&gt;&lt;img src="screenshot_112.jpg" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot in JPEG format and embeds it into the log file.</doc>
+<status status="PASS" start="2025-10-13T21:01:11.208076" elapsed="0.158754"/>
+</kw>
+<tag>dup</tag>
+<status status="PASS" start="2025-10-13T21:00:41.013041" elapsed="30.354291"/>
+</test>
+<status status="PASS" start="2025-10-13T21:00:40.142023" elapsed="31.227491"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">dup</stat>
+</tag>
+<suite>
+<stat name="Amazon" id="s1" pass="1" fail="0" skip="0">Amazon</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-10-13T21:00:40.250130" level="WARN">Imported library 'C:\amazon\testresource\pageobjects\amazon_po.py' contains no keywords.</msg>
+</errors>
+</robot>

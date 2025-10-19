@@ -1,2 +1,4 @@
 class url:
-    extrajudicial = "https://extrajudicialhomologa.hml.cloud.poupex/"
+    amazon = "https://www.amazon.com.br/"
+    BROWSER = "Chrome"
+   
